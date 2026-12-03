@@ -1,12 +1,102 @@
 [
     {
+        "category": "Věda",
+        "title": "Brněnští archeologové objevili dvacet zlatých šperků",
+        "summary": "Tým archeologů z Brna odkrývá tajemství dávných zlatníků. Při výzkumu se mu podařilo objevit přes dvacet zlatých šperků. Jde o mimořádný nález, který nabízí vzácný pohled do života a umu lidí, kteří před dávnými časy pracovali se zlatem.",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX0lwX203UkR2YUc0M2tRZWwzR0NVUWg3eUNxdmU0aUZyOE1ZbUZiUHBGcnNjaEdTZTkwVFhvazJVMHBncDdpd2lLU3B0aHY3MXdzcFJoRGw4ZXoxcjV3NVhsUWtTUW9DdVk2dF90RE9YTEFXTVh3cG12bnRPM21abnFhRlo1WEN3TEo1MFdrNFBiSzJsOEN4VEQ1T2pPcGw5NzNPblUtQVpVTWJyM0tTQVVxZEdQSHpoY0d0S2t4RlhaUEwxbkRaMExNOWJmeFBMaUR4NTFBcw?oc=5",
+        "timestamp": "2026-12-02T19:36:00",
+        "timestamp_display": "02. 12. 2026 19:36",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "Octavia má nový pohon, Škoda rozjíždí výrobu",
+        "summary": "Škoda zahájila výrobu svého bestselleru s novým pohonem. Model Octavia tak dostává náhradu za dosavadní diesel. Jde o další krok v proměně nabídky pohonů u nejprodávanějšího modelu značky, jehož produkce se rozbíhá s novou technikou.",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN0I3RmhHOXNZRmc5cWJ5b3lZSXlSNjBXaGRqY2xXT0owZ3RKY1FiZ3J3UXJET2RWSTg1c2taX3hWSlN3bGtDbE1KQlNCYzgyb2h5VGU5SHRZNlNXYVNScWtDWkZkT3R4dnFaaWwyckRTUWZQV1ZCVW94NW1NX19qVVFrM0VuaHl5ZFNVejhDbkRzMXBRM2FNRXRibEk5WnhCd0RBRk1CZGJtMy1aTERmTWhmUW5Na0RUOFZTTWtocHBDenZpNDQ0UkxyR0Vrem5ic3Nka00xTjE2X3RWdjAydFhXb2ZqblE?oc=5",
+        "timestamp": "2026-12-02T15:08:00",
+        "timestamp_display": "02. 12. 2026 15:08",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Startup exmanažerů Boltu kupuje miliardové Siko",
+        "summary": "Bývalí manažeři Boltu rozjeli startup s ambicí objednat řemeslníka stejně snadno jako taxi. Jejich firma nyní kupuje miliardové Siko. Z původního nápadu na rychlé shánění řemeslníků se tak posunula k akvizici, která výrazně mění měřítko jejího podnikání.",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQmlUMGtpaXFBNWZzbDl3aDVSZjZsUTd5aVBUUUlhMXQ4OWp1QURWSXNXTFJINmY0VUVGUWM4cURWdjdrbDdyYUlQWDhPbmYxVWRBdERxUzQ0UDNxdkQ0dUVhd0loZXJPR3U4SnR4MlRiM3lLaXBxOU5xMWF0M2tOMDJ0ZkEyb0ptNmZEeVdqNTJRLU5fa1MwQ05nMTR5VmVwV19UaDFocXJsS0thaXFmNERIT0JTUHJL?oc=5",
+        "timestamp": "2026-12-02T13:15:22",
+        "timestamp_display": "02. 12. 2026 13:15",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Siko kupuje Adam, usnadní hledání řemeslníků",
+        "summary": "Společnost Siko získává platformu Adam, která propojuje zákazníky s řemeslníky. Akvizicí chce firma výrazně zjednodušit a zrychlit hledání kvalitních odborníků pro domácí opravy i rekonstrukce. Jde o další krok k digitalizaci služeb v Česku.",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYlhoU08wVldiSi1ZMmdUUVhmdTJyOTNjZXQ0TktMczhQbDYyMDBwbkFVOUN1c0ExY3lnQU1JOUNWSDRJSkhGQURraWE4M3ZYdUdweEV4ZVQxLWcxVjZCYWhma3VnZHhlem1Nbml5aTBIdnZUNnJUMGpwd0lNSmpkWWY1cVZNcElPRFZr?oc=5",
+        "timestamp": "2026-12-02T12:44:51",
+        "timestamp_display": "02. 12. 2026 12:44",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "ČEZ rozděluje skupinu. Tři firmy nově pod ČEZ Energy",
+        "summary": "Skupina ČEZ zahájila rozdělení. Tři dceřiné firmy nově spadají pod ČEZ Energy. Struktura skupiny se tak mění, ČEZ Energy přebírá část dceřiných společností. Rozdělení navazuje na dříve oznámený plán. Bližší podrobnosti o jeho podobě a dopadech zatím nejsou k dispozici.",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnkwOS1Nd0VJVWFwYWZxRzM4anF5cVNXUnNuaGN6Tmh1ajdxRnpsWnhOMm8yRjV5NjljOG5ZeUhnMjlGWEViYWNFWEU0bWR3Y2RHYnl6MmtaWDQ5bG5rX0FOeWp4RFBqRFNzX0hKUGJnMEp2N09zZmlpMkJFRndnQ0VwM3lZUU5PWURveGtDOXBCLXYzc0hEUGZR?oc=5",
+        "timestamp": "2026-12-02T09:24:40",
+        "timestamp_display": "02. 12. 2026 09:24",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Buffettova japonská sázka vydělala 20 miliard",
+        "summary": "Podle CNBC Warren Buffett vydělal 20 miliard dolarů sázkou na Japonsko, které jiní přehlíželi. Příběh ukazuje, že správně odhadnutá příležitost může přinést obrovský byznysový úspěch. Zpráva neuvádí další podrobnosti, ale potvrzuje výrazný zisk z investice do Japonska, které jiní přehlíželi.",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NcGdWdkNqUEF1dTB3MGZ3dnpXbHgtUzlXUmdLNGJibEhTTE9ReVVhWFdaN1F2d2M3QkY3X2JwZkJLZFlDd21NcXdlNVlIMGhkVG5Z?oc=5",
+        "timestamp": "2026-12-02T08:59:00",
+        "timestamp_display": "02. 12. 2026 08:59",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "Chytré návleky poletí do vesmíru zkoumat svaly",
+        "summary": "Chytré návleky pro zkoumání lidských svalů poletí do vesmíru — vezme si je s sebou Aleš Svoboda. Technologie má sledovat, co se se svaly děje ve stavu beztíže. Jde o netradiční spojení nositelné elektroniky a výzkumu lidského těla v extrémních podmínkách.",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVTFZWXVHV2c2TXpsWVl6VjQ5XzZaVHJTc2JnQmRrZ0FDNGJNMUdiQktkN3gteW9hWE1vcHRycXU1UlVpUWxWQTlJdWtmZnVIbWQ4MVRuRlJGMklRNVRCd3lKQmhxQUZIc1dlODRRWEFraHNEcEVXRXFObW1RVFRhUWdRaHRtUjlCRmJKcm9sSzN3c2oxUDRfYVNaWU1qbkF5OFRCNl9GZWlQSHo3bXhSLWxqZHp5bkJHbTZjd1ZJT090N1VJSUtr?oc=5",
+        "timestamp": "2026-12-02T07:55:00",
+        "timestamp_display": "02. 12. 2026 07:55",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Český tým v USA: inženýři vydělávají půl milionu měsíčně",
+        "summary": "Český technický tým se přestěhoval do USA, kde dosáhl výrazně vyšších platů. Inženýři nyní vydělávají kolem půl milionu korun měsíčně, což je dvojnásobek českých mezd. Případ ukazuje globální poptávku po českém technickém talentu a výhodu mezinárodní expanze.",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYU0yNVg5aWVWRFpzdWMtVEZMM0dBTXZDVDFDa1FtMlJLSF9YR3A5cl8yYU01NXZFRTVBU3dZVk9sRUFLSDh3UmtuQ0xOTllOTFV1SnhNVFMtdlJwNWU3Si1LZUUzenNsZnhNUjJ2RHVTdkVocEljQ3ZfMFJ1cEFGcDF5dDRpNW5wSGlWYW5WVks2SFZVVmJ6bkhLWnQ3STRKb1J3RktmV2FReFRUa05wNG40UEo?oc=5",
+        "timestamp": "2026-12-02T06:08:16",
+        "timestamp_display": "02. 12. 2026 06:08",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Dvě firmy prodal, vsadil na jedinou",
+        "summary": "Podnikatel prodal dvě firmy a vsadil vše na jedinou – Děkovačku. Podle Forbesu Česko začíná tam, kde ostatní končí. Je to příběh o odvaze opustit dřívější jistoty a soustředit veškeré úsilí na jediný projekt. Podrobnosti přinese celý článek.",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbzVxVkdfaEFWWU1jcTFHbmNDeVFVbjlXN0NPOTYxU3ZpUVBhVTV5OVhqVzFLaGJicU52cE9nbnFScFc0dVl6SUh4bmd6Y1NTWEg0RVZiNDJQVXdEQ0VkTnpZV210WVVTVXR4Umw1bVJ6WWZhWV9WSjRVVjd3ZW9nellvVWJ4NTdPR1FLUFR4WjNRcGtDbWpvUXZR?oc=5",
+        "timestamp": "2026-12-01T06:05:58",
+        "timestamp_display": "01. 12. 2026 06:05",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Český projekt SHIFTS poprvé míří za hranice do Bratislavy",
+        "summary": "SHIFTS, který dosud vystupoval pouze v Česku, poprvé míří do zahraničí. V Bratislavě se na jeho pódiu představí Taleb, Tkáč i Haščák. Rozšíření za hranice Česka je prvním krokem akce mimo domácí scénu.",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZV9lTGVJNGdsTHM1MHlYeUhfSUlkZWlNSHlSZ0dMUVQyb0pNeFJhbFY3ZVFhU2pYbUZXN08zQ3BWZ3Y3X196V0s5RUY1bFJ0djI5V1FVdDl4NWc0TkVEWWxyMVJWMFFJam10djg3VkdJQWkyeVpyTkpHVlN1MFB6c0haRHFKN3hSTlZLNUFrd18xUnJwSTE4OGpLZ24yWkxuY3EySkI5aUxmMThpSk9TMQ?oc=5",
+        "timestamp": "2026-12-01T04:30:00",
+        "timestamp_display": "01. 12. 2026 04:30",
+        "is_new": true
+    },
+    {
         "category": "Byznys",
         "title": "Evropa zažívá technologický boom. Investice lámou rekordy",
         "summary": "Evropa zažívá technologický boom. Investice do odvětví rapidně rostou a překonávají rekordy, což vyvrací dosavadní obraz „ztraceného“ kontinentu. Rostoucí příliv kapitálu naznačuje, že evropský technologický sektor získává zpět ztracenou dynamiku i důvěru investorů.",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUDVQUzRzSlYyS09MbFhOeW1FZHp2X2g5clFOdmcyLWtDV2FVdVVkWEllaTNhMUw0eWpDaklDOEF0dTh5SFF0czg5Y2hrcnhPTXRGSVFpM2F1dTRlVEsxN216LTdKN1dDQjEwcXlfajltQlNXanRwWXM2eVcwVUhIWHkzdGdQZV9NVGUwM2E4cEFTRTFVQ05kSXlnWnRHWlNnQjZGcWJOeFJ6dllfS2M5LQ?oc=5",
         "timestamp": "2026-12-01T15:11:33",
         "timestamp_display": "01. 12. 2026 15:11",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -15,7 +105,7 @@
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZFhlRS1ONFpOUmpPZF9kSjZhb2tBM0cxZWhpVW5QTVpSM3dkTG12LS1sU0RyeDFzdDR6Zzg5Ny0ydEZNbU1fSXNYOEJ5Rnh5cklKeHgxRER5bk9pRUJsQ0lOY0twV2VCWnphS2pad3J0X29ON2JLbFBIY3ViRUQ1UUdaWkYwTnJtR1R1THFB?oc=5",
         "timestamp": "2026-12-01T13:47:31",
         "timestamp_display": "01. 12. 2026 13:47",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Společnost",
@@ -24,7 +114,7 @@
         "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWXFINllZYVBHbWlRRUYyaHNqdnlTdWFPWHV6RmJ3dEVBNEJkVF9kMHo2dFFEeHYyb25BY3U4dXpiMHU4bXhtLU81VUs4dmsyT296UHRTdmladVFuT2hyMENHWUI1TzU2Q0F3YUM1b09QbTE1UkRNUGZocHRnbUIwU3RUaHhWdWNUdDZvUmI3QzJSNUtLLXJYQXA4akwyRDhrbGFmZzdzZ3BVaEowUGV1LTU2YU5CeGpVUXpMTmwzbHQyNzZmRkhaYWticHh1c2s3Z0ZMRHFZcnU?oc=5",
         "timestamp": "2026-12-01T11:15:00",
         "timestamp_display": "01. 12. 2026 11:15",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -33,7 +123,7 @@
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdUpxVDdlTTkwaFNNcVRyMktqbVlTdUhlVXNEbFlVUUNDU09FSi0xc1lRdEE3TWFBNXd5Tm1Eb0pCRm1xNjg5SS16UUZfY3FvVlRhQzU2TTAxR004b1ZWdGZ4ZVc2akFHMHZOTHlSbnpvdTZXVWtxaUE0QmFUekh0R2NwWENmekw3em9mOWxjVER5dTZXdGVUUW1LcWNnaFdDMHV4VHVkdw?oc=5",
         "timestamp": "2026-12-01T11:12:18",
         "timestamp_display": "01. 12. 2026 11:12",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -42,7 +132,7 @@
         "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQXNtUkpRNTNYTTJvdFNBcHA4cVQ0U1RxNFN6UDkyZ1Njd2U5b3VrS2dkT3FwR0RCMnNnbDNhMEdVLTFLaW1qVDBnc3lCSk8tUHlkQ1hoUDFJVXJQOHRKMUhSV1NDYy1LRHhkZlRRME1KQVFpODQwYXFzVDNydl9kTmJXbjZIS1hTUDVYenFLRzE5M19sVUJDSEVFWVlTZnpOS3dBd0xuMzBYR3RLR2d6SFlkRUl5aVR3QWpqY1FaTzg3RHNwYzkzWW5ack5QUU93bkhoQ3JMWXo?oc=5",
         "timestamp": "2026-12-01T09:30:00",
         "timestamp_display": "01. 12. 2026 09:30",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Věda",
@@ -51,7 +141,7 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qN1JHQ1kyc1JpVjVMX0hOcHl2YWpiMjZ0UWN5TXFJNjZRRWI5SS1SaWRnaS1lc2t1MWhjN1hQNTUzTWwzZWNIMzF1SE05dDVTb1Zr?oc=5",
         "timestamp": "2026-12-01T06:58:00",
         "timestamp_display": "01. 12. 2026 06:58",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -60,7 +150,7 @@
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRjRBS1BMd3VGTUU4NmRybHN1NWo5dWhuS1VMaVRXS1ZoVGhsN2ZfNVFGeUkwczVnbzBhM0dsa2pUUVkxeUt4bTRMTzMzbUVhOVZPUFVZQzZXckhqYXFnS3Zqck9qZHhrUURaQlhabWNwX0Q0WmRldjVJZVc0bzUtZUdqRHUwUE91R3N2Q3FMMnFlVWExX1lNTlRqUHFlbjRjR0Y3VXk5TlBIb1ZmOFhzWWktRmpVaHhNQWpEV3R3?oc=5",
         "timestamp": "2026-11-30T18:00:10",
         "timestamp_display": "30. 11. 2026 18:00",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Technologie",
@@ -69,25 +159,7 @@
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2hmVHY0bkVHeTFDV213N2l6ZlBKRUZ2eGw1ZkR2c294UmlyanNycUlKeTl6OTAtdDdRNUxTSy1EMzdEcFBhcFd4b0VkVlNlRUZkZ3hzU2FVZkZRU0VWVjZPekV2QW1hMGpDRnk2X3VRaEs1ZmlLel82UGZjVnVIVVRsVFpVM1plWGZMX00wWjVIeWVpSlNVMjNPY2IwUV9JcFZpSkpyRmtOdGtfRnpUOU43SnNXaWZIbk1wTXNyTnJuNFFEUTJPSmdKZGl3eXVRQ0Y1NDFR?oc=5",
         "timestamp": "2026-11-30T17:00:00",
         "timestamp_display": "30. 11. 2026 17:00",
-        "is_new": true
-    },
-    {
-        "category": "Technologie",
-        "title": "Na Slovensku má vyrůst největší spalovna odpadu",
-        "summary": "Český miliardář plánuje největší spalovnu odpadu na Slovensku. Odpad z ní má podle záměru živit jeho chemičku, a proměnit se tak ve využitelný vstup pro průmyslovou výrobu. Zatím jde o připravovaný projekt, nikoli o dokončenou stavbu.",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc0ZxUW1vV0FCNEhVa3EyR2V4M1VKckZVVWluLVpmZ01nQkFuM0RiTnhuQUdNcjA3YWk1TGgyc2xjMWExNFdLU0tEUDdQRS1NdlhJZVZDM2hVNjVyQTE3QWtITk53UDBicXNtRGVuMkNqNmFJLVR6QXlRd0FtVW5RZlBNaTBPd05ZVkcwSUdjaXJwTFotemxpOFAydjE0cnY4LVVZalh2b1ZaSUZON3NHdGM4eWlMUUowdDR0ZklfaG9Fak4xR2txcHdMNkJsdGJUWHdlcU1LQ3B3MGZSMWJ5RFFB?oc=5",
-        "timestamp": "2026-11-28T14:56:00",
-        "timestamp_display": "28. 11. 2026 14:56",
-        "is_new": true
-    },
-    {
-        "category": "Věda",
-        "title": "Vědci v CERNu pátrají po tajemství hmoty ve vesmíru",
-        "summary": "Vědkyně ve výzkumném centru CERN zkoumá v továrně na antihmotu příčiny, proč ve vesmíru převládá hmota. Pátrá po odpovědi na jednu ze zásadních otázek fyziky, která by mohla objasnit vznik a složení našeho vesmíru.",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCZ0JiSU12bHFnWGxZbVhFMnNTaGctakhuQjRQeElkQjMzRVhpX3dXT3pTWG9Nd1BnWUMtUk8yaWNpVzR3UDVYMmRUMUxGTEtjU3FZ?oc=5",
-        "timestamp": "2026-11-28T07:10:00",
-        "timestamp_display": "28. 11. 2026 07:10",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -190,11 +262,29 @@
     },
     {
         "category": "Technologie",
+        "title": "Na Slovensku má vyrůst největší spalovna odpadu",
+        "summary": "Český miliardář plánuje největší spalovnu odpadu na Slovensku. Odpad z ní má podle záměru živit jeho chemičku, a proměnit se tak ve využitelný vstup pro průmyslovou výrobu. Zatím jde o připravovaný projekt, nikoli o dokončenou stavbu.",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc0ZxUW1vV0FCNEhVa3EyR2V4M1VKckZVVWluLVpmZ01nQkFuM0RiTnhuQUdNcjA3YWk1TGgyc2xjMWExNFdLU0tEUDdQRS1NdlhJZVZDM2hVNjVyQTE3QWtITk53UDBicXNtRGVuMkNqNmFJLVR6QXlRd0FtVW5RZlBNaTBPd05ZVkcwSUdjaXJwTFotemxpOFAydjE0cnY4LVVZalh2b1ZaSUZON3NHdGM4eWlMUUowdDR0ZklfaG9Fak4xR2txcHdMNkJsdGJUWHdlcU1LQ3B3MGZSMWJ5RFFB?oc=5",
+        "timestamp": "2026-11-28T14:56:00",
+        "timestamp_display": "28. 11. 2026 14:56",
+        "is_new": false
+    },
+    {
+        "category": "Technologie",
         "title": "Laser s AI zabíjí komáry: 30 zásahů za sekundu",
         "summary": "Nový systém využívající umělou inteligenci a laser dokáže identifikovat a zneškodnit komáry v reálném čase. Technologie slibuje rychlost až třiceti zásahů za sekundu a nabízí bezchemickou ochranu před hmyzem.",
         "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQWczcGlNYWdHclJwdkFzbzFpQVQ2Vm9LLXdFRXpTSWczelBDNFRPNWlvMTlFRWxNZWZZSnlaRWJDeWZoQ1JhOFU1SU1BdGJqd2M2bmtLOXBGRDdlYnNkQ3VVOHZoa0pfR215ZFUweE13dkFvOGE5ZWw0WFlDOTlVSHd4Z0UtQmhoSFNKRG56VGxYenNmUEloa215T1BsVnlpQWZTNElEQWl1cTBvQzczZzgzUk1qVXc4Q3VQSUpfMHVMaFBWejE2MTNNYjVCYU0xNkFqWDMzVElnUDNYZ0djaXlSNHlWMTJw?oc=5",
         "timestamp": "2026-11-28T10:45:00",
         "timestamp_display": "28. 11. 2026 10:45",
+        "is_new": false
+    },
+    {
+        "category": "Věda",
+        "title": "Vědci v CERNu pátrají po tajemství hmoty ve vesmíru",
+        "summary": "Vědkyně ve výzkumném centru CERN zkoumá v továrně na antihmotu příčiny, proč ve vesmíru převládá hmota. Pátrá po odpovědi na jednu ze zásadních otázek fyziky, která by mohla objasnit vznik a složení našeho vesmíru.",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCZ0JiSU12bHFnWGxZbVhFMnNTaGctakhuQjRQeElkQjMzRVhpX3dXT3pTWG9Nd1BnWUMtUk8yaWNpVzR3UDVYMmRUMUxGTEtjU3FZ?oc=5",
+        "timestamp": "2026-11-28T07:10:00",
+        "timestamp_display": "28. 11. 2026 07:10",
         "is_new": false
     },
     {
