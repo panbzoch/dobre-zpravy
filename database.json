@@ -1,12 +1,39 @@
 [
     {
+        "category": "Věda",
+        "title": "Olomoučtí vědci popsali dva nové druhy světlušek",
+        "summary": "Vědci v Olomouci popsali dva nové druhy světlušek. V muzejních sbírkách přitom čekaly přes sto let — teprve nyní je odborníci poznali jako dosud neznámé druhy. Objev ukazuje, jak cenné informace se mohou skrývat v dlouholetých přírůstcích muzejních institucí.",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUlh2el9YRU5OalM5RmZ3MVNNVV9hMzBubUxXVWxkQmRtc1p3cEtrckJ4UzlhRjZ3bm5FVUFTbXRQVmhIMnVOcnZ2QXZpOHdudGV6ZFN6eUlVR1dsZGNaaXh6VmVGOEo0ZkYyOWQ0OXNvRFA1Tmt5YlNiS1ZZS3o0T0d2MUhFVWl3b1RwazNEN3B6V3JsNTZMUEJoeXV3Y0RDckZldlZwc1BZYzdqckFRTGJNNWhqbW1zaGhzRFEyYjBfS3FvRFBXa2N3UkkyZ0pKOFZPR0lhcw?oc=5",
+        "timestamp": "2026-12-05T12:00:00",
+        "timestamp_display": "05. 12. 2026 12:00",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "Národní divadlo topí teplem z Vltavy",
+        "summary": "Ukryté energetické centrum v rákosí dodává teplo Národnímu divadlu přímo z Vltavy. Využití říční vody pro vytápění představuje moderní ekologické řešení a další instituce již plánují tento inovativní systém následovat.",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbjJMeE1Oc01ydWtRNG90SlE2ZHVfZUpxbVRuMkc0UUxONkwtdWdNRGx4ME1qMzdPZVdVc2dXbWNQdnh3ZTlxQ0VpZVNqLXR2cXhxbnJ1dnk4UUtlS0YwbkVBM0JFRG5tTk02eF8zNjl3RHlvUFZqSURUZDJlU043ekRZakFqaU56SzQ5eTI5OW0yTXhYY3llQS1CSFBUSGtmWVpwVVpfcEdwMUFGUzY5TjEtZjAzRlZBSHF6UnRXWUxwV1FoZGNzSnZzTUwxMG82MHBqb3QtaFdjcmlibENUT3hlcnAzMncta2stTA?oc=5",
+        "timestamp": "2026-12-04T10:00:00",
+        "timestamp_display": "04. 12. 2026 10:00",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Od San Francisca dělí Prahu devět měsíců",
+        "summary": "Startupová ambasadorka v rozhovoru pro CzechCrunch tvrdí, že Prahu a San Francisco nedělí devět hodin časového posunu, ale devět měsíců. Rozdíl mezi oběma startupovými scénami je podle ní dán jejich vývojem, nikoli vzdáleností mezi městy.",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2FkOVQyYzFfNDIycWxLR2RnR0l4UEIzNzNLcm5Cdkc1N3pOenJQdm1EWjFOc1VSMjR0Z0RGd2JYT3k2MGtuVU15V1RMdkhNdEhnbEt1OFFrRkxsc2VTMUF1N2ZwS1E3NUJKc3ppeW14SFl2UUt2RmotdkV6SU5RS0UyODlKVW9fUmlMalBpNTZxa1JzbTB5b2lqR05WUWRYRXRhUE9EZ1cxUF9Od1pWVzJn?oc=5",
+        "timestamp": "2026-12-03T05:31:51",
+        "timestamp_display": "03. 12. 2026 05:31",
+        "is_new": true
+    },
+    {
         "category": "Byznys",
         "title": "Miliardářů je poprvé přes tři tisíce",
         "summary": "Počet dolarových miliardářů na světě letos poprvé překonal hranici tří tisíc. Jejich celkový majetek vzrostl téměř o čtvrtinu, což ukazuje výrazný růst kapitálu v letošním roce. Informaci přinesl server iROZHLAS.",
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnNKdDJfd3lWd2ZnOTBGY3FfRWdxUF8zeEU3NWtmLS01OXpZdEg3MWFSY2hQVHM3UjZzVTF4R1NWdGNra2tzR3hQaFN3X2FMWWw0QW9rcV8ybE9zX2w3MWREcHRndzZTN3duaVVwUWZ1MTBXbjhDQlFnSWhLMV9UaVdHUHpYTjFVRXl0ZTZlc0pSVFU1blNOTDgwWDJoRThWa0c3M2pzNzNVcmtxQnlBbmFjdDl5WFRVa0VCTm82WG1NbjdZM1pPdg?oc=5",
         "timestamp": "2026-12-03T20:20:00",
         "timestamp_display": "03. 12. 2026 20:20",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Společnost",
@@ -15,7 +42,7 @@
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd0U1T3Y1SURjWTE1dnJFTVZwMGZ6VGRVaWZINGE2dGZzY0xjNkxOZndZeDhyelVZSWtVeTJPQ1VwZVU4bzNjYVRiajZsX0R0R0xlYW1ERVBZUGlxS2tQZjZsaEh1U0JZR29VczFEMDNvRExDeXV0eXV2TUdxajh2X29mZWFEOFNZYXZQaHByVl9CTGI3aDVUVmpUVmRiTWZlLXVhNFNNdGFZdzJ0SEtqdXlhM2g1aEFMbnJ3RmtPa0dSQkE?oc=5",
         "timestamp": "2026-12-03T12:03:00",
         "timestamp_display": "03. 12. 2026 12:03",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Medicína",
@@ -24,7 +51,7 @@
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNalR1N1hydUFkZVJ6Z2J0VzI4UWcxdjc5Y3lCbmJfRnBXc3ZORVluV18zRzlTZmV2T01iR0Z2Z0F1enA1aU9aMmpIUURvSE1ITDY3Zlh6U0tvbG5FaVBPX09PcnJpU0VPWjlIUUc1MjFrdzlhZ2x0OWFfY3Rvc3lzTUo1bjJaTlJ2NFRKTmU5TUVmVkJLS2NzX2tzZTE2TjZ5dVQwMzhIQ09oQ244WFZDNFc0Z3RVb3VxbjFIU3o0eGZfWlk?oc=5",
         "timestamp": "2026-12-03T10:49:00",
         "timestamp_display": "03. 12. 2026 10:49",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Technologie",
@@ -33,7 +60,7 @@
         "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeGlIZHFTUmJZRTJ2V2xEdVlER2lCNjBkMkc5OE5vdk51NWpFZ3ZSRTdsZkt5LVg2aTBzNG1YZDQzaG1MX0F5SGJZUjRTd2kwRDNVaTQxYXJ5NXZSeWlRN2l5TzV4TkVLXzBIM3BjdXpCU0RSUHc2dVNlbU10ZGE3T0dKMDRHVDJEWTNfNjVabTRfZXVNTkJ6SXFKMFZGZEdDU0VVV3NITWtpSnRlbjFoVnlsLUdiR2QzUEdRU014LV90ZGVVUU1tNzlQMDEwZlBMOEV4UlVXSERXRGxyLTV2T2RVbmVrT2M?oc=5",
         "timestamp": "2026-12-03T10:45:00",
         "timestamp_display": "03. 12. 2026 10:45",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -42,7 +69,7 @@
         "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWlJ0cHZVSHo5c2lDTDluUHdXODNsNTA4dUI3UzNOSFBiMXIwNHJ6WkxQTWxaTnZiUEhNbTVtMVFsb3l2SHhtc3UwTW82SnB3N20tQzRDNGZ4UFBRdUZBamNtRl9aa1RQdGlGRnVzSlNtelJBRHhRMXFISU1iWnhrM3N0T0FpOW5vX1k3eTNHRnhuU2hwVTdkS0dBRm1nOUd1YW9NUE9wZC04dGtWMXY3Qkp6UGtmc19OeXEzdms3LUVoZjMwbWlKMXFqT2NvUEI2Yl9xS2NZNkJoeG8?oc=5",
         "timestamp": "2026-12-03T10:33:00",
         "timestamp_display": "03. 12. 2026 10:33",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -51,34 +78,7 @@
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVndSUFl5S0MtUnQycHdVV3hJNHZmRzRCeW1aX25QalphMVJyMXZISHpTV0U1R0JVeU1STXBCM3IxQWh6UWVWUW5MWnY5QkpOeTlVZFVqVEtCSFJZeW4xYU1JdWJXYno0LW5HbFE4Ri14QWFwSVJUTDFCS3VlU3hEY2szWk1WN0V3TFNFSWNsWUJZd19CQS10czNORGFPN3V3ZHhF?oc=5",
         "timestamp": "2026-12-03T05:36:38",
         "timestamp_display": "03. 12. 2026 05:36",
-        "is_new": true
-    },
-    {
-        "category": "Byznys",
-        "title": "Buffettův investiční fenomén se už nezopakuje",
-        "summary": "Forbes Česko se zamýšlí nad investičním úspěchem Warrena Buffetta a vysvětluje, proč se podobný fenomén už nejspíš nebude opakovat. Jde o pohled na okolnosti, které jeho mimořádné výsledky umožnily, a na důvody, proč je další takový příběh nepravděpodobný.",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMXB6ZzFHRmJsOThka0s4a3BlbUY5aHBQT04yejJ2OTcta0JfWE9wZ1Z2eXZJTEppRnljRUEydHdmSXVKMm9qYnBVcllPT2ZaQjZaTzdPNmVraFZZNFNNdVFmbkgtaHk2SEo4bkU4dlo5T3QwT2NJcFJBZGlPbURKSmFMRlcyaXZYZFpKYkc2MFdTN1J3aW1Z?oc=5",
-        "timestamp": "2026-12-02T16:30:35",
-        "timestamp_display": "02. 12. 2026 16:30",
-        "is_new": true
-    },
-    {
-        "category": "Medicína",
-        "title": "Americký startup prodává lék na hubnutí jako čokoládu",
-        "summary": "Americký startup posouvá lék na hubnutí z podoby jehly do podoby čokolády. Místo injekce nabízí léčbu jako sladkost, což by mohlo usnadnit pravidelné užívání i lidem, kteří se injekcí obávají.",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaG1LV05XQVMyLXphaG8yRXp3czllR1dkalpobF9wOUVmYnZKQzE2Nk9mWXR1cmI2bTNfS0JQemY0LWQwMmtzNVdrUVRlTjktc19xTXRKMXA0T0JlaFc1TVF3Q29GTGxDV2FMMGJaT2RzMU55RU9OeHJkU0lhWmNDOVU4cFRubXNfRlh2aUdHSGVxWDZwaHMxVlVnMA?oc=5",
-        "timestamp": "2026-12-02T14:02:04",
-        "timestamp_display": "02. 12. 2026 14:02",
-        "is_new": true
-    },
-    {
-        "category": "Byznys",
-        "title": "Buffettův japonský tah vydělal 20 miliard USD",
-        "summary": "Investor Buffett proměnil sázku na japonský trh, který ostatní přehlíželi, v zisk 20 miliard USD. Jeho schopnost vidět příležitost tam, kde druzí váhali, potvrzuje, že trpělivost a odvaha jít proti proudu mohou přinést mimořádné výsledky.",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUHF5RnJkWURmZHZQVDBnU0gzYkhTQ09RZDVycG9wNVRGcDdtcGpqa19LUkZlMWtYZUdSWTNXSlRxSkNVTWd4RnlhZzA5UkVGUjVVWmlqaTlZcHd5WXhscUN5bFRCTWVOREs1TnF5emhTeVY1MGpLNkN5ZXBmeWhYVjhXSUpvSjlQVDU3TlFibjJZakswV0kwYWlNT0hrWEEwTU9QOGJ0TER0UV91dnotTC04R0FET000TlE?oc=5",
-        "timestamp": "2026-12-02T08:59:00",
-        "timestamp_display": "02. 12. 2026 08:59",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Věda",
@@ -90,12 +90,30 @@
         "is_new": false
     },
     {
+        "category": "Byznys",
+        "title": "Buffettův investiční fenomén se už nezopakuje",
+        "summary": "Forbes Česko se zamýšlí nad investičním úspěchem Warrena Buffetta a vysvětluje, proč se podobný fenomén už nejspíš nebude opakovat. Jde o pohled na okolnosti, které jeho mimořádné výsledky umožnily, a na důvody, proč je další takový příběh nepravděpodobný.",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMXB6ZzFHRmJsOThka0s4a3BlbUY5aHBQT04yejJ2OTcta0JfWE9wZ1Z2eXZJTEppRnljRUEydHdmSXVKMm9qYnBVcllPT2ZaQjZaTzdPNmVraFZZNFNNdVFmbkgtaHk2SEo4bkU4dlo5T3QwT2NJcFJBZGlPbURKSmFMRlcyaXZYZFpKYkc2MFdTN1J3aW1Z?oc=5",
+        "timestamp": "2026-12-02T16:30:35",
+        "timestamp_display": "02. 12. 2026 16:30",
+        "is_new": false
+    },
+    {
         "category": "Technologie",
         "title": "Octavia má nový pohon, Škoda rozjíždí výrobu",
         "summary": "Škoda zahájila výrobu svého bestselleru s novým pohonem. Model Octavia tak dostává náhradu za dosavadní diesel. Jde o další krok v proměně nabídky pohonů u nejprodávanějšího modelu značky, jehož produkce se rozbíhá s novou technikou.",
         "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN0I3RmhHOXNZRmc5cWJ5b3lZSXlSNjBXaGRqY2xXT0owZ3RKY1FiZ3J3UXJET2RWSTg1c2taX3hWSlN3bGtDbE1KQlNCYzgyb2h5VGU5SHRZNlNXYVNScWtDWkZkT3R4dnFaaWwyckRTUWZQV1ZCVW94NW1NX19qVVFrM0VuaHl5ZFNVejhDbkRzMXBRM2FNRXRibEk5WnhCd0RBRk1CZGJtMy1aTERmTWhmUW5Na0RUOFZTTWtocHBDenZpNDQ0UkxyR0Vrem5ic3Nka00xTjE2X3RWdjAydFhXb2ZqblE?oc=5",
         "timestamp": "2026-12-02T15:08:00",
         "timestamp_display": "02. 12. 2026 15:08",
+        "is_new": false
+    },
+    {
+        "category": "Medicína",
+        "title": "Americký startup prodává lék na hubnutí jako čokoládu",
+        "summary": "Americký startup posouvá lék na hubnutí z podoby jehly do podoby čokolády. Místo injekce nabízí léčbu jako sladkost, což by mohlo usnadnit pravidelné užívání i lidem, kteří se injekcí obávají.",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaG1LV05XQVMyLXphaG8yRXp3czllR1dkalpobF9wOUVmYnZKQzE2Nk9mWXR1cmI2bTNfS0JQemY0LWQwMmtzNVdrUVRlTjktc19xTXRKMXA0T0JlaFc1TVF3Q29GTGxDV2FMMGJaT2RzMU55RU9OeHJkU0lhWmNDOVU4cFRubXNfRlh2aUdHSGVxWDZwaHMxVlVnMA?oc=5",
+        "timestamp": "2026-12-02T14:02:04",
+        "timestamp_display": "02. 12. 2026 14:02",
         "is_new": false
     },
     {
@@ -123,6 +141,15 @@
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnkwOS1Nd0VJVWFwYWZxRzM4anF5cVNXUnNuaGN6Tmh1ajdxRnpsWnhOMm8yRjV5NjljOG5ZeUhnMjlGWEViYWNFWEU0bWR3Y2RHYnl6MmtaWDQ5bG5rX0FOeWp4RFBqRFNzX0hKUGJnMEp2N09zZmlpMkJFRndnQ0VwM3lZUU5PWURveGtDOXBCLXYzc0hEUGZR?oc=5",
         "timestamp": "2026-12-02T09:24:40",
         "timestamp_display": "02. 12. 2026 09:24",
+        "is_new": false
+    },
+    {
+        "category": "Byznys",
+        "title": "Buffettův japonský tah vydělal 20 miliard USD",
+        "summary": "Investor Buffett proměnil sázku na japonský trh, který ostatní přehlíželi, v zisk 20 miliard USD. Jeho schopnost vidět příležitost tam, kde druzí váhali, potvrzuje, že trpělivost a odvaha jít proti proudu mohou přinést mimořádné výsledky.",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUHF5RnJkWURmZHZQVDBnU0gzYkhTQ09RZDVycG9wNVRGcDdtcGpqa19LUkZlMWtYZUdSWTNXSlRxSkNVTWd4RnlhZzA5UkVGUjVVWmlqaTlZcHd5WXhscUN5bFRCTWVOREs1TnF5emhTeVY1MGpLNkN5ZXBmeWhYVjhXSUpvSjlQVDU3TlFibjJZakswV0kwYWlNT0hrWEEwTU9QOGJ0TER0UV91dnotTC04R0FET000TlE?oc=5",
+        "timestamp": "2026-12-02T08:59:00",
+        "timestamp_display": "02. 12. 2026 08:59",
         "is_new": false
     },
     {
