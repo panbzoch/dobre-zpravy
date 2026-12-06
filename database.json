@@ -1,12 +1,75 @@
 [
     {
         "category": "Věda",
+        "title": "Vědci popsali, jak nanoplasty působí ve střevech",
+        "summary": "Nová studie popsala možný mechanismus, jímž nanoplasty přispívají ke vzniku rakoviny tlustého střeva – přes střevní mikrobiom. Zjištění rozšiřuje poznání o vlivu mikroplastů na lidské zdraví a může usměrnit další výzkum i prevenci. Jde zatím o možný mechanismus, nikoli o potvrzenou příčinu.",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdFZCbkVJUHRCQVEyUXp0amJRMktaMy1iWDB0ejh2RE9fTW1zYnRSMnN5ZEtLZ0lWZGtVNzRKR1NoYjdIUmFyWHoxU0xZdDYxckgtY3A5TTFCazBJREg0clc2dkxONTVNQWU2Sjdla2hseWIwX1kxTHdGY2YwNUxPVmZuSlRIeC1XTEMxb3g0V1ktY2dmYmVYN2xPQXp2VDZTcnVyLWxDQ2c3SVdmdnJveGpWM3AxaW1PMU43VXJjXzU4ZS1rMUkyQ2x0UlJrV2JlcjVuOG9KR00xRy1QRnNsaWVydzg2RklVY2NN?oc=5",
+        "timestamp": "2026-12-06T06:45:00",
+        "timestamp_display": "06. 12. 2026 06:45",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Clipping: reklama desetkrát levnější",
+        "summary": "Clipping je podle Forbesu reklamní model, který má být desetkrát levnější než klasická reklama. Text přibližuje jeho ekonomiku a naznačuje, proč by mohl být pro reklamní zadavatele zajímavou novou alternativou.",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGlWcDRhTU5helZjS2c4cFV3ZXNSUnB5WVl1Q0JtY0pMUmg3TTNjb3pnbzhLVHJiMTBYY3VLTk1LNENpcUxES3g4MnNmZ0NFWlJ6cHJHV2xiVHVFVkh2NVdaYW1uZ2oyRy1oSEN1V0E0c2dUdUtOeVlMcXJ5VF9ZWDA1a3hJOEtuWGpZWjRwWGtEQnFn?oc=5",
+        "timestamp": "2026-12-06T05:22:03",
+        "timestamp_display": "06. 12. 2026 05:22",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Wall Street spouští téměř nepřetržité obchodování",
+        "summary": "Wall Street zavádí téměř nepřetržité obchodování, což investorům umožňuje reagovat na tržní dění prakticky kdykoliv. Nový model slibuje větší flexibilitu a širší přístup k trhům. Otázkou zůstává, kdo z této změny nakonec profituje nejvíce.",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbkl4UmtYNHhlSWlPMWxvc3VRbnVJUUNtWnFycHZSMV9EM3J5ZVA1LVdfZDByTHpOaUZjWlNvX2FxZkt2dkFqNXhUbzdsZ1lIUkJWY2d0cnRlSU5mZUJHVm1OWmJDQ0pOQjhvX2YtZkoyQ0dpc29lTUU4QUNadVFxYmdHMlBkYzV0Zl9DYjFIbw?oc=5",
+        "timestamp": "2026-12-05T11:25:53",
+        "timestamp_display": "05. 12. 2026 11:25",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Český kapitál převzal štafetu od Američanů",
+        "summary": "Skupiny CEIP, J&T a podnikatel Kurka spojily síly a společně přebírají aktivy po odcházejících amerických investorech. Tento krok posiluje pozici českého soukromého kapitálu na trhu a ukazuje jeho schopnost realizovat velké transakce nezávisle na zahraničních partnerech.",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRkE0M1NHQmtlY0hZYjlqakhpd0RFQVU1X0xaVXFtY3J2cEM3WG9EQlNqakhlV1FaRGdwQmdRVW9aOW1nZzNWc1VoN1ZDSFFBelNWUUMta0cwR0JyNTFFR3ZZVEFtS0dhWjNLZktNNE03TW1STENsMlludzdtSi1RSFM2d1dENlg4SHNkT1c2VEE3TzFXa25XQkEtMmcxYTJVWTRZcXVJbDBNZ0RDamc?oc=5",
+        "timestamp": "2026-12-04T04:30:00",
+        "timestamp_display": "04. 12. 2026 04:30",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Byznysová ikona: Vzpomínky na Warrena Buffetta",
+        "summary": "Vedoucí českých podnikatelů a investorů vzpomínají na životní dílo a moudrost Warrena Buffetta. Článek mapuje jeho vliv na globální finance a inspirativní přístup k investování, který formoval generace byznysových elit.",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSHJrOUM1d2hsMncxU25xN05qblYyb2JJMUZpR3d4c2VYbGxoZlJMUWNhNHdIaHJiZUJMYnpiXzE2c3ctZEJBRENIZm9ES21fUThyU0lnMFhqSEpfMkhCckZ6ZzVHZllDYnVvYWFMVWdyQldscGkzUWFmeWE1VGcxLVlQSWtCS29TNUp2ZFdkM20tb0dl?oc=5",
+        "timestamp": "2026-12-03T10:22:23",
+        "timestamp_display": "03. 12. 2026 10:22",
+        "is_new": true
+    },
+    {
+        "category": "Společnost",
+        "title": "Evropa i Česko se připravují na ochlazení klimatu",
+        "summary": "Evropa se připravuje i na možnost prudkého lokálního ochlazení, nikoli pouze na oteplování. Česko proto řeší adaptační opatření na nejbližší roky. Pozornost se soustředí na přípravu na klimatické změny a ochranu lidí i běžného fungování společnosti.",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ1ZUS3NMankySTF1N0dpd3NKRzcxM3JrUmRoZjdQM0NXQXN5Q2JJaGMtakZOR3Z6c0g5Q3lES2xxVXFmM09BRDkzRGxmMW50d1VSZS1mTmxOd3FVVDd6YmlTeUhuenBYamVPbVBqQ1ZhTHhDMGhvTy1La3ppWmFfSmZub1NYdjl6QnlVdFNCXzN3YXdOSV9obTNjSnBGdnRMN2d2Q2FxS29MVUE4MGQ2dGFYcUNwelMzM09FM1Fhdm9nLXFNWmJF?oc=5",
+        "timestamp": "2026-12-03T08:40:00",
+        "timestamp_display": "03. 12. 2026 08:40",
+        "is_new": true
+    },
+    {
+        "category": "Věda",
+        "title": "Tříletý výzkum odhalil příčiny úbytku šumavských jelenů",
+        "summary": "Tříletý výzkum přinesl vysvětlení, proč z Šumavy ubývají jeleni. Podle závěrů studie za poklesem nestojí jen vlci, kteří jeleny vytlačují z lesa, ale především samotní lidé. Výsledky nabízejí nový pohled na šumavskou přírodu.",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTFQtbnVxbGpnNjgzMjBZdV9JVmJOZzVPMlpneXp0b0NqcFlReDFMZ1FEdmNadHFfWF9SbnJVTVczdFFWd25hdm0zUGV5RzB4QXFTcHFhOVo4eDlrTlRvcjU5SHhTLWlBMGU2b0VGdlh1TUVPNEExcXctaEpsajhIYmRYMTM3amRCUndON2piVFJMb0xRZGFFMTVKTWJxT3F2TE1XNGw5cEZMVlp0SnZxZHdzanVwVzJ4OG9WdHZ5WTJOUDVaV3JR?oc=5",
+        "timestamp": "2026-11-29T16:19:00",
+        "timestamp_display": "29. 11. 2026 16:19",
+        "is_new": true
+    },
+    {
+        "category": "Věda",
         "title": "Olomoučtí vědci popsali dva nové druhy světlušek",
         "summary": "Vědci v Olomouci popsali dva nové druhy světlušek. V muzejních sbírkách přitom čekaly přes sto let — teprve nyní je odborníci poznali jako dosud neznámé druhy. Objev ukazuje, jak cenné informace se mohou skrývat v dlouholetých přírůstcích muzejních institucí.",
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUlh2el9YRU5OalM5RmZ3MVNNVV9hMzBubUxXVWxkQmRtc1p3cEtrckJ4UzlhRjZ3bm5FVUFTbXRQVmhIMnVOcnZ2QXZpOHdudGV6ZFN6eUlVR1dsZGNaaXh6VmVGOEo0ZkYyOWQ0OXNvRFA1Tmt5YlNiS1ZZS3o0T0d2MUhFVWl3b1RwazNEN3B6V3JsNTZMUEJoeXV3Y0RDckZldlZwc1BZYzdqckFRTGJNNWhqbW1zaGhzRFEyYjBfS3FvRFBXa2N3UkkyZ0pKOFZPR0lhcw?oc=5",
         "timestamp": "2026-12-05T12:00:00",
         "timestamp_display": "05. 12. 2026 12:00",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Technologie",
@@ -15,16 +78,7 @@
         "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbjJMeE1Oc01ydWtRNG90SlE2ZHVfZUpxbVRuMkc0UUxONkwtdWdNRGx4ME1qMzdPZVdVc2dXbWNQdnh3ZTlxQ0VpZVNqLXR2cXhxbnJ1dnk4UUtlS0YwbkVBM0JFRG5tTk02eF8zNjl3RHlvUFZqSURUZDJlU043ekRZakFqaU56SzQ5eTI5OW0yTXhYY3llQS1CSFBUSGtmWVpwVVpfcEdwMUFGUzY5TjEtZjAzRlZBSHF6UnRXWUxwV1FoZGNzSnZzTUwxMG82MHBqb3QtaFdjcmlibENUT3hlcnAzMncta2stTA?oc=5",
         "timestamp": "2026-12-04T10:00:00",
         "timestamp_display": "04. 12. 2026 10:00",
-        "is_new": true
-    },
-    {
-        "category": "Byznys",
-        "title": "Od San Francisca dělí Prahu devět měsíců",
-        "summary": "Startupová ambasadorka v rozhovoru pro CzechCrunch tvrdí, že Prahu a San Francisco nedělí devět hodin časového posunu, ale devět měsíců. Rozdíl mezi oběma startupovými scénami je podle ní dán jejich vývojem, nikoli vzdáleností mezi městy.",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2FkOVQyYzFfNDIycWxLR2RnR0l4UEIzNzNLcm5Cdkc1N3pOenJQdm1EWjFOc1VSMjR0Z0RGd2JYT3k2MGtuVU15V1RMdkhNdEhnbEt1OFFrRkxsc2VTMUF1N2ZwS1E3NUJKc3ppeW14SFl2UUt2RmotdkV6SU5RS0UyODlKVW9fUmlMalBpNTZxa1JzbTB5b2lqR05WUWRYRXRhUE9EZ1cxUF9Od1pWVzJn?oc=5",
-        "timestamp": "2026-12-03T05:31:51",
-        "timestamp_display": "03. 12. 2026 05:31",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -78,6 +132,15 @@
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVndSUFl5S0MtUnQycHdVV3hJNHZmRzRCeW1aX25QalphMVJyMXZISHpTV0U1R0JVeU1STXBCM3IxQWh6UWVWUW5MWnY5QkpOeTlVZFVqVEtCSFJZeW4xYU1JdWJXYno0LW5HbFE4Ri14QWFwSVJUTDFCS3VlU3hEY2szWk1WN0V3TFNFSWNsWUJZd19CQS10czNORGFPN3V3ZHhF?oc=5",
         "timestamp": "2026-12-03T05:36:38",
         "timestamp_display": "03. 12. 2026 05:36",
+        "is_new": false
+    },
+    {
+        "category": "Byznys",
+        "title": "Od San Francisca dělí Prahu devět měsíců",
+        "summary": "Startupová ambasadorka v rozhovoru pro CzechCrunch tvrdí, že Prahu a San Francisco nedělí devět hodin časového posunu, ale devět měsíců. Rozdíl mezi oběma startupovými scénami je podle ní dán jejich vývojem, nikoli vzdáleností mezi městy.",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2FkOVQyYzFfNDIycWxLR2RnR0l4UEIzNzNLcm5Cdkc1N3pOenJQdm1EWjFOc1VSMjR0Z0RGd2JYT3k2MGtuVU15V1RMdkhNdEhnbEt1OFFrRkxsc2VTMUF1N2ZwS1E3NUJKc3ppeW14SFl2UUt2RmotdkV6SU5RS0UyODlKVW9fUmlMalBpNTZxa1JzbTB5b2lqR05WUWRYRXRhUE9EZ1cxUF9Od1pWVzJn?oc=5",
+        "timestamp": "2026-12-03T05:31:51",
+        "timestamp_display": "03. 12. 2026 05:31",
         "is_new": false
     },
     {
