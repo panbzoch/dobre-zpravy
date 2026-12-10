@@ -1,12 +1,102 @@
 [
     {
+        "category": "Společnost",
+        "title": "Hrádek nad Nisou revitalizuje továrnu na bydlení",
+        "summary": "Město Hrádek nad Nisou transformuje areál bývalé textilky na nový bytový dům v družstevní vlastnictví. Projekt nabídne moderní bydlení a ožíví zanedbaný průmyslový prostor pro prospěch místních obyvatel.",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdnMzeTNtR0tldWRmbmVXaVNJZ2xBd0M4bkhUdW80UDRaQ0lRaVpmMXhrZkF0b3dYVUdMbmVKbzZIZ2lQNmEydWhPbEtYMVdaRFczcWRwaXNMOWpiRFhCQnk3QjYwaUc4eXotU0c0YXo1c0h4S3J6cVpZQXlSakpHVnc3MU4zM0k5OFlIRUtxN3Vscjh5b3JLM3FFay1rNnFIRUdoNW1vWEtxVTh5MUR3VVFpV0NTY2VXdVJycWFFUm9TWV83MTJyag?oc=5",
+        "timestamp": "2026-12-10T15:06:00",
+        "timestamp_display": "10. 12. 2026 15:06",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Tencent investuje do Ubisoftu, studio získá 448 milionů",
+        "summary": "Čínský technologický gigant Tencent investuje do francouzského vydavatele her Ubisoft, tvůrců série Assassin's Creed. Transakce přinese studiu 448 milionů eur, což posílí jeho finanční stabilitu a podporu vývoje budoucích herních projektů.",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTFBORGZTZFhpcTdXOFN5ei1uYkR0emM2TGRIX05IY3VlbVpZSkhqcld2dThYS3JJMmtrQXpoLVhDLWdoeTVDZDZ6RlFHaEJtWVBJWld1cjVDT1pDRU8zM2RNbU5FZnBKTTVBWTVCMXJIaE9meE5LLTNWVml2dHhOVEVhaWxiRUFCbXpTVXVkSmhQa0ozNU1v?oc=5",
+        "timestamp": "2026-12-10T14:48:00",
+        "timestamp_display": "10. 12. 2026 14:48",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "DeepSeek chystá IPO v Šanghaji za 250 miliard",
+        "summary": "Čínský startup DeepSeek podle médií plánuje vstup na šanghajskou burzu s cíleným oceněním přesahujícím 250 miliard dolarů. Tento krok by potvrdil obrovský růst a tržní důvěru v jednu z nejvýznamnějších konkurentů v globální soutěži o umělou inteligenci.",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZDI2TmR5VkhScllQa1REN2poSVZPUkxWZzczTERRcm1XRk9vdmx0NFNfRDh5X2R4WE5FTEVDM2hEeFF1QVpyM1ZlVmhsRkxYX3VlWXhQS0IzNGM3ZzRHX3dOT3FoanF6S21TZWNoa2piNllCeFRVenRDTjVlOHBSNW92VFdURFlHM3UzeGNPUi1mcXkyQUJoMEt5WUh2TjJ0WFpXQ1lCb3hCU2ZPVUNzblNvUQ?oc=5",
+        "timestamp": "2026-12-10T12:54:35",
+        "timestamp_display": "10. 12. 2026 12:54",
+        "is_new": true
+    },
+    {
+        "category": "Věda",
+        "title": "Brněnští vědci chtějí zachránit stromy kadidla",
+        "summary": "Vědci z Brna pracují na posílení ochrany kriticky ohrožených stromů, které jsou nelegálně káceny pro vzácnou smůlu a vůni kadidla. Nové vědecké přístupy by měly pomoci zachovat tyto vzácné druhy pro budoucí generace.",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbVoza2pub1B1MkZTQWN2WXV5R2doaFNYRzlPR3JGWEJ3bkYyWnBHMUNsclEzbjdud0xWeDhHZFN1Vm5TNzhWM1Z0X01xM0ttT1ZUT3A0cDd6VDFxX2R0akZhVW5lQjdyME1EWldxWWVHTmtUa19nN0VDNFNTT19Fb1BzSW5YOG1ZckVWTHpxOTZ4NGY5VTA4Vmxfb3NTZi1yQ3dDMTcyYzhmM05ZU3FvVFF1SGhPa3dONHhLelAyd0Vla1BzbVBuaUh3bVNGRlZsQTBmN1ZpeXI2REU?oc=5",
+        "timestamp": "2026-12-10T11:22:00",
+        "timestamp_display": "10. 12. 2026 11:22",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "Strnad investuje do obranného startupu testovaného na frontě",
+        "summary": "Vlastník Czechoslovak Group Jaroslav Strnad vkládá prostředky do technologického startupu specializovaného na neviditelné aspekty moderního boje. Společnost vyvíjí řešení ověřená v reálných podmínkách ukrajinské fronty, čímž posiluje obranné schopnosti a inovace v bezpečnostním sektoru.",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaElVSzVHVk0xbEM2RWUzWUVzM0ZKWEhVbEpBRDg1RE5kRmJGbEd6YjJFREtpNlVpS3dmbmlhSVZYX0k1V0Y4REE5dHd5b1ZxMXEtekRBVEd1aTVXaG9yQ0tTMU1FODh6TVptZENWTDB2cjE3M3ptelVlSDRCZHFvQkNUb2R3SExSdmpxRTlVc3ozUmFNMTFldVRrNXNaZGRyZ3RFejYyamtpUFZidmZEUlN2RmFYOXhNdTdLYnd1NkF5OS16UC1ISUx1TEhkaEZQLXpBeDA4UU1RUEpKUnR3V0NwMFpoOXA2bkh6OVhqQkJWd3E3SFFETkln?oc=5",
+        "timestamp": "2026-12-10T11:05:37",
+        "timestamp_display": "10. 12. 2026 11:05",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "EGAP pojišťuje český export za desítky miliard",
+        "summary": "Státní agentura EGAP ročně zabezpečuje český export v hodnotě desítek miliard korun. Pojištění politických a komerčních rizik umožňuje firmám bezpečně expandovat i do nestabilních trhů, čímž podporuje hospodářský růst a udržování pracovních míst v domovině.",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU3U5dzZKRGRnYURpT3hfbzJmMHpsWVpJRmROUF9xTnh0UVNheEtuYW9uRXE5WHh1QXpienZnbnZzUF8wTjJBSHVSQktIU09tcE9rNEtOakRkUXJlb2ZMUkx3SFFWZlF1c3dIbjBnV3JxZjVWa2JLMXpRX0xKYk4yV1FhWHRySW0zOGtBUGtsSkI1b0lWaWFzLTNoTVhWeERHWHZDLWhycjh5V0g3M2xibUFnU2JPTDViT3pXSEIzTQ?oc=5",
+        "timestamp": "2026-12-10T09:00:00",
+        "timestamp_display": "10. 12. 2026 09:00",
+        "is_new": true
+    },
+    {
+        "category": "Společnost",
+        "title": "Ondřej Vlček daruje 500 milionů na hospic",
+        "summary": "Český podnikatel Ondřej Vlček prodal startup Aisle za miliardy a slovil 500 milionů korun na výstavbu nového hospice. Rozšiřuje tak kapacity paliativní péče pro nemocné. Vynikající příklad byznysového úspěchu přeměněného na přímý přínos pro společnost.",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVll4VWJvMVhyMnZLM2J4c21ZdFhLZE1pQjFFcFQwYzVSQk9jc05aaEkzeHNwam1yUHF2Um9KekF4NG5wTHhNQ18xdTBISVRVYVV3bC1sWnBxclFSUWQzSmFKUFRCb2twRGpPRG0xZmtfTm9kRHhPUVcyazc0Znd4cy0zV3RtUkt2R240NWxpdnY3NWNIMzJJbUtGTDlFZ1I4TFlIWDY5NWVWZVlOQzZZLTQtX0ptNjJwYUlR?oc=5",
+        "timestamp": "2026-12-10T08:13:27",
+        "timestamp_display": "10. 12. 2026 08:13",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "Česká technologie loví signály, má 150 bojových misí",
+        "summary": "Společnost Strnad (skupina CSG) nasazuje své systémy pasivního lokování v reálných bojových podmínkách. Technologie dokázala svou efektivitu při přes 150 misích, kde úspěšně detekovala a lokalizovala nepřátelské radarové a komunikační vysílače, čímž zvyšuje bezpečnost vojenských jednotek.",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYjN0RkRQMkhYd0RBQWdQLWlhbFM2MUgxTzBydkg0VjNvTmVaWnFGcmVHVDNWclFlcXNjREZ5MWl6UkxyMHozMXgtT2Z0QTRqbTdHZU1rSVphR3ByalNyUjVxNFEzbngydEdtYW1VZnJnb20wd2xBN094V3JuU0VZdV9jRkF1T280TEZybnlsSXpacFZGNVBod3otZHVWT2dNTks3eU1hYjZUMk9FZGphRlByb1ZMTFBlanJ3RHAwbTBJWDcwV2NBSm9taDJlaEo3SkhYaUVqWERaZnUwM3BXNy1JYWU0T1NELTJ4LXR1WDk?oc=5",
+        "timestamp": "2026-12-10T07:14:00",
+        "timestamp_display": "10. 12. 2026 07:14",
+        "is_new": true
+    },
+    {
+        "category": "Věda",
+        "title": "Noční tep ovlivňuje reakce následujícího dne",
+        "summary": "Vědci u polárníků zjistili, že noční srdeční tep má vliv na rychlost reakcí a kognitivní výkonnost další den. Tato studie odhaluje důležitý vztah mezi kvalitou spánku a denní funkční schopností mozku.",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYUgzaTVsOXNDYzhTemJCVXJGSURDSGlQbEhnOVh2R1B0NGlzVlBIVkFfLWliQmpRaDV6bi1TZTcwVFMyWms3ZUlEbVI0SF9zb1NrQk0wOENnTjc5VXkzSE5kakktV3RyS1haS3ZxbjV5WjVWOWp5OGx1RmNNNlQxRmZXQUFnaTM0SlNKM0VHczk4VHBKcVUzMVczeUpTbm1sWDJkMTlnQkQ2YjNEU21oUmNyYkRTZw?oc=5",
+        "timestamp": "2026-12-10T07:02:00",
+        "timestamp_display": "10. 12. 2026 07:02",
+        "is_new": true
+    },
+    {
+        "category": "Společnost",
+        "title": "Kraj Zlínský zvýší dotaci na novou porodnici",
+        "summary": "Zastupitelé kraje schválili navýšení dotace na výstavbu nové porodnice ve Zlíně, která se zdražila. Rozhodnutí zajistí bezproblémové dokončení moderní zdravotnické infrastruktury pro matky a novorozence.",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTEZoeWNOMW5OTFNIVWpHVkdMVXpYNS16a0hmeEIxc1UwdFVtc0JaVnRiSjE5Q3I4dWRoLTVnOUh3YTV6MFJXWFlONEtaRmJwaUdVMXF2Rlpld2hrWFVBYWZPYTNURHAyZ2NSQVRTQ1laNjRUTlNqeHFiWnpRRmpGcS1iUzIyanhRMmhFRGRNWUNjbW5ZaVFDbDdJV2xDNDBPMWltWlh6S016S3UyT05Udm5oTjBXRUJKZE54T2p0cGZpV2hOVkRTUDRRQQ?oc=5",
+        "timestamp": "2026-12-07T18:15:00",
+        "timestamp_display": "07. 12. 2026 18:15",
+        "is_new": true
+    },
+    {
         "category": "Byznys",
         "title": "Česká firma 2JCP expanduje do Saúdské Arábie",
         "summary": "Kybernetická bezpečnostní společnost 2JCP, do které investoval miliardář Igor Fait, otevírá novou kapitolu v Saúdské Arábii. Expanze do bohatého trhu Blízkého východu potvrzuje růst české technologické firmy a důvěru velkých investorů do jejího mezinárodního potenciálu.",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd3dYRXpvbTdHSUNzWDRCWVpwWkJwZVdiblZCWUhHc0hRNl8tbDJ3OGxWWGpsUnpiTUFhU1BjNUJCRlBZa2V1Z3poNGpVRzdtTUxla0xIQU1mQVVKOEhkdFZkN0Nkbks1SVFVNnY1d3VfUDR2QktnMlh6TFBud1Bla2xXZFladWFRcWp6am1raTh0dVJFZE9J?oc=5",
         "timestamp": "2026-12-09T14:17:25",
         "timestamp_display": "09. 12. 2026 14:17",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Věda",
@@ -15,7 +105,7 @@
         "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOVJaWjFsMmhzTzZVVEozUlNnbllJN1ZacUhrN1dhV1RITEU3MTNTajFhb2c1RGpIRTFlSkx6alR6bWpERlF4Y2N1YXNGSUpIYWRLTk1sSjdzRkZqMC0yTmFiZkdjeElXVGphT2hSUEROYzhyOEI2R09rVWxSRC0wUC1XUVBvSHpPeFc3b0hoNXpCb0dULXYybTdGU1JNUDdRckZNeVBjY0o0UmpBdElxNTJzOGd5Z3Z2QUNvUnF0bTYyTTBaUHlhVUViTVQwMndUZm13Q1RFZU1EeEVz?oc=5",
         "timestamp": "2026-12-09T13:16:00",
         "timestamp_display": "09. 12. 2026 13:16",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -24,7 +114,7 @@
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0JINUlTMndhenRpaGFyZHliYnRoVmU0OHZ3OGZUdHhJTkJqd1Rqa0lpbkt4MW9Mb09sSlppYmRlV3JldDZ0OV9YVmdyUlE1NVoxOFpCWjlJM0ZudUlGaWh2M3BVRVV0V3lkU3ktYnpUR2puMVg0NFVxcHBBS1h5eWxPcGhobENIa3NPOU92QWRrQVQ5Qm1jRTBYRXo?oc=5",
         "timestamp": "2026-12-09T13:12:19",
         "timestamp_display": "09. 12. 2026 13:12",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -33,7 +123,7 @@
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEVFZ0E3TjZTTXh4R0JUbXBhcTFTNUVBTkZQSVVhM0QxVGt2SHB3dXppQ2d4UFBwN1RkWnV5RVp0YVprcWZRQWNKUVRJWHBoZm13MFVkWHZxQl94eVl2a3FMLXE4Nk9yVmFfWndMTWIwMl9JLVlxaVA1ZG1BbWRiNzg4R1AzaXlBLVNacnFGQWpEOW9LenU5bw?oc=5",
         "timestamp": "2026-12-09T11:17:10",
         "timestamp_display": "09. 12. 2026 11:17",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Věda",
@@ -42,7 +132,7 @@
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYjlNYTlYX0ZqRk1MbDFTSVgySzN6bDdVbW5GM0dhMTZKTmJsVmNyS1hjMy1NM3JKOUFuZkNKRGoxa3JLcFJ4aEp1SDMyaV9uMFQwMGNZaWxNSkNRZ3pUZXA3eDU3aE4xaVZtMlhDTVlaZVk2VFJ0SndkU1NRaWNPN1phZGhBZFk1b2dISnU1VV9DNkRjNjVEcDdFbGVFSVBmdjYwMWFaOElOelMxZ01DblA1Uk5wVGI1bEtMeTN5cFhzTGkzLVhvcmVaZ1lsUjlrSmc?oc=5",
         "timestamp": "2026-12-09T11:02:00",
         "timestamp_display": "09. 12. 2026 11:02",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Společnost",
@@ -51,7 +141,7 @@
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR05WNHhEMmhxYzJSSGFXemdlaXBpUzdzNlRUcE9WWngwdVVpVkJpZTRIc1FKRFRVLUVnNWVSa2pHdVcxanJaWFd1Z3FGbTBWMGoteEdMWGNJWFlfNVZhX09PUzlnSFFJSk96NGVCV0NFNXNfVjh1Q2lSeC1VdVJLSEdFZmVhMjRjRmFXRWtBZXV1VTc5ODNRNVp5T2JEZ3JQWGhMRklaNW1lTFk?oc=5",
         "timestamp": "2026-12-09T08:53:45",
         "timestamp_display": "09. 12. 2026 08:53",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -60,7 +150,7 @@
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ3p0d1l4XzgwLTVLb0VhVzVqQ2VsUS1QWi1UT0FCLWVjQzZBazU1UVlfbmZ0S18zdlJWWnowamRGdUp6bEtPYzlJYW93NFQwel9TX2xjSVdOX3J3Smp4SUlCMHNCckJOQWl1QU1uT3NadzI5dEQtVFdSLUpqRmV0dmpjM1pMa1l5bjMzeTFkRUMtWGpGQ0JJNWI0WlROVWVfOU8w?oc=5",
         "timestamp": "2026-12-09T06:31:55",
         "timestamp_display": "09. 12. 2026 06:31",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Technologie",
@@ -69,7 +159,7 @@
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ0hKQzlwUXhaQ1JYZHNoZGNHMUI4X2VBTG8zbl9XQXJDU2QxR19HRWxpWmxCdWVQa2IzLVMwc0ZWZzhQZUZDLVdHMS1nU3NtOXJ1WnJuZVp3YThfRXZlZTVGT3lMZXBhMUpnOUF4bGVXMDJ0cUNzNjdTY3VRYjMxbGNYeHpicndPU25HZHRueXRHMmUtTlJncEJsMGNYbXlHV3UyZjlFVVl6RGIxcE1WaHN4c3djQQ?oc=5",
         "timestamp": "2026-12-09T05:13:57",
         "timestamp_display": "09. 12. 2026 05:13",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Technologie",
@@ -78,7 +168,7 @@
         "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcHJWNENhLTZCNVFPeUhnaThUYmJDLXNmai12Q25maDV3ME1hQXZ3RExOTzZacUhKLUs5V3R4OXAyWk03TFVLbEk1ODNEMXFiOEo0MTdaajJELUNpNkExXzVzajJfSkRKYy1LdHlCeUlLX0FHODJHYU54UFh4cXJNd0x6ZDJNOWZVNEkxeC00WkF3VU1lajJKSXR2bVh2RzU4ZjBTcTEyQ3hHNUE2YmR4S2YzYTB6UHJQbzVOeS10REZsZTVtS24waTdDdUZmczdJVXNkdXAyemxSTWpMR1F0MFd6WW00THdsS3dqa2hjb044Qy1ELWNxTmRYejA?oc=5",
         "timestamp": "2026-12-08T18:28:35",
         "timestamp_display": "08. 12. 2026 18:28",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Věda",
@@ -87,7 +177,7 @@
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01Z0tPbGRXWGpIQlltTzlwbklHY01wVV9paHhORHItQTRidWstVVhVVUNXZFNCRll3SlNNeHJCYUh6WFduYXNsdEdEdHcwUW9vZkhNY1JB?oc=5",
         "timestamp": "2026-12-08T15:44:10",
         "timestamp_display": "08. 12. 2026 15:44",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
