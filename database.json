@@ -1,12 +1,93 @@
 [
     {
+        "category": "Věda",
+        "title": "Larvy hlubokomorských plžů putují proudy k novým oázám",
+        "summary": "Vědci zjistili, že milimetrové larvy plžů z hydrotermálních zdrojů vystupují k hladině oceánu. Tam je zachytí mořské proudy a roznesou je na velké vzdálenosti, čímž propojují izolované oázy života na dně.",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ3Q1ZV9HOGZCS3lPTUVvSm5sZk1BWHZ2bVU4VHlGbk9nX1c2YTNwRWtGVEJVS3lOdlNQZnBaSVN4Q3pBTVNJd3dGcV95MGNqZUFZeGlxZVBud1NrUlFCWkJfUnllNHB0MEhkTHhjU1RjU3dYc182TmNXel9TQkZZcEZ0Um1xcnJtLUtXWTZyQzZ6OFZKYzNzMUVnYUZ6ZG9ySVVkX0FFTFk3OGxXQUZCcWN2Nk5wZ2RZVV9vR2Q5cEFSOGVvQ3V3MnN1YzI3Zw?oc=5",
+        "timestamp": "2026-12-12T14:45:00",
+        "timestamp_display": "12. 12. 2026 14:45",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Německý gigant 127 let: Startup ducha, bez slevování",
+        "summary": "Sto dvacetisedmiletá německá společnost udržuje inovativní start-upovou mentalitu. Vedoucí odmítají konkurovat cenou a zaměřují se na kvalitu a přidanou hodnotu. Strategie zajišťuje dlouhodobou konkurenceschopnost a stabilitu i v náročných tržních podmínkách.",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONFNpbzF4OEx3Y0sxeEFSeHk4NmlySG1aTHpOV1V5Y2l0SkEwNmtlT1NibXhpQU53cndXbEtLYkNMN0l0ZEJKMlc1NlV1Nng0dXQ3SkVES2dDZ2ZVZXpPbmtlcEtjMF92RkhkWG81Y2E5eXZQOURyTmJqQldzczBPNGhILUV6cFBHM1M1SXk0Wm5YSndVazdVVjJnb2FUUzU0aTJv?oc=5",
+        "timestamp": "2026-12-12T11:18:05",
+        "timestamp_display": "12. 12. 2026 11:18",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Hyundai investuje 21 miliard do továrny v Nošovicích",
+        "summary": "Korejský gigant Hyundai potvrdil masivní investici do českého závodu. Dvědesát jedna miliard korun zajistí výrobu spalovacích i elektrických modelů, čímž chrání tisíce pracovních míst a posiluje český automobilový průmysl.",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSDI3WlR2bFB2OEJiekg5VHJLVnVHWkx4eEw4ZjEtRXUyZEprZ3hVd281NHpnemw4cHdLR3B2dTZEZlNRZ2pkYW96NDAyRXJjNkhzcE9SSlFfaWd1ZEU2YWhha3pWWTFreVB5MERwM28tUVBIN1lHYmMxSm9tcGdXTVlIU296d1BqTzBJWC1TMUxXZ2Y4ajRVR2E0V1kyUEJETzUzbS16NWpkY19CRGRlRTMtMmNSTC00V0Rxa3VGOGtGYXpuTU5kZG5ONUtLOVBpdFlHMm9lck51Zw?oc=5",
+        "timestamp": "2026-12-12T11:12:00",
+        "timestamp_display": "12. 12. 2026 11:12",
+        "is_new": true
+    },
+    {
+        "category": "Věda",
+        "title": "AI pomohla objevit trpasličí planetu za Neptunem",
+        "summary": "Astronom s pomocí umělé inteligence analyzoval data a identifikoval novou trpasličí planetu za oběžnou dráhou Neptunu. Objev ukazuje, jak moderní technologie zrychluje průzkum hranic slunečního systému a otevírá cestu k dalším podobným nálezům.",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZUM1TFBSNVR6NzhSdGZPcVlqd21VaVNiSFUtZ01Ib3dPWVNKdjBtaERNVDJqclpTUWxnMXhzZ2pDei10Q2RwcHpGYjRFMFV2SHhGZ19nWHdfVHBobjdia1JpMVNxN2dzcGJhWUp0WGJ5cjhJZElFRXNMMVZFaW42cWtlRHNsX1M3V0hFR0tBREtRUm9JNDNJd3Ntd2diQ1prQ2R3dVRPQWJ3bzY1aHZtdG9vYzFaWEt2RUM4S0ozYTZyTUZ0WUR2LUNIcVA?oc=5",
+        "timestamp": "2026-12-12T09:53:00",
+        "timestamp_display": "12. 12. 2026 09:53",
+        "is_new": true
+    },
+    {
+        "category": "Medicína",
+        "title": "Mozkový implantát pomáhá při těžké depresi",
+        "summary": "Nový mozkový implantát ukázal průlomové výsledky v léčbě odolné depresí. Ve klinické studii na stimulaci zareagovali pozitivně všichni pacienti, u kterých selhaly standardní metody. Tato neurotechnologie tak otevírá realnou naději pro tisíce nemocných bez dalších možností.",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeS00a1RqamphNU1mdXRXQnI0REFBVmpmN09pTzBMWlVMUTc2YVlCRlBKUXdIdkxQYVptak5tYlJIdjFNTzg4TC1yTmZicmFHTC1kY0lJaHdNZXJlQ01Xem9BZmN6d0plcjJlaE9IdFRybDl6X1RDT29jZXlHbERtRFBCNVdWT1RpLWpqOHg3YjVkclFnQkdZbElhS1BwVmlDNjREU1pNU1l2Z2t4b2RINF9KcHRVN01VLWxhcTlMb3REaS1fbWJpa1lXUTJBSWpEbmZjSzB1UUdvc2FxTU5TOHBWZnBJZw?oc=5",
+        "timestamp": "2026-12-12T06:45:00",
+        "timestamp_display": "12. 12. 2026 06:45",
+        "is_new": true
+    },
+    {
+        "category": "Společnost",
+        "title": "Přerov otevřel kavárnu na střeše magistrátu",
+        "summary": "Přerovské magistrátové využili nevyužité střechy pro novou veřejnou kavárnu. Návštěvníci si zde užijí kávu, domácí limonády i lehké obědy s výhledem na město. Projekt oživuje veřejný prostor a přináší místním i hostům příjemné místo pro setkávání a odpočinek u radnice.",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdDhFNnhZdXQ2cm8ySVNBVXVMckNodzgySkxmX2hpakZCVzNJV1hGblhUNnNWS1JQbHI3ZmE5aC1jbVBsaDdwZ0lETUt2eHhVaC1zdVB4aFZwdXhEYnpDLXZ3QzR6WlJyekMxb3NXYWxabW91ZnRRZ25vZ1dEbm9fR2kycVdCdmh0cFhEbUN4UkVkVWVpTU9hX05xUkphVnZfZzBmN1o2ZUVYa2lieGV6ZUVkZ3JUbW5yNmVtQjltSVB3dnJIRUlRQmxNMA?oc=5",
+        "timestamp": "2026-12-12T04:30:00",
+        "timestamp_display": "12. 12. 2026 04:30",
+        "is_new": true
+    },
+    {
+        "category": "Společnost",
+        "title": "Lednicko-valtický areál slaví výročí UNESCO",
+        "summary": "Lednicko-valtický areál oslavuje výročí zapsání na seznam UNESCO. Památková rezervace, která spojuje přírodu s architekturou, si připomíná mezinárodní uznání své výjimečné hodnoty. Akce připomíná úsilí o zachování tohoto unikátního kulturního dědictví pro budoucí generace.",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQXRsZllSQV9lYWk3OFJMOWRhUG9rc2VkbDZwalhvZzdqZVptV2FwQWJicXRROGFoMExNZUYxYm1qaWE2MjRtLWpNS2FRdVJGYVBxcWlLMHJfSjYwalBSRFAxb29iWTUwOU9PMTIxY0Y1T2lVNHoxQVEyRVlReTRLcldkalJ2S3g5Ymw0ekRiZld3eTFTbTNrOXgxVHc1N0NXMVoycldSc2p1M3ZMUjdXcWRhdmFXTW1nQlF6aw?oc=5",
+        "timestamp": "2026-12-10T16:30:00",
+        "timestamp_display": "10. 12. 2026 16:30",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Strnad investuje do obranného startupu testovaného na frontě",
+        "summary": "Vlastník Czechoslovak Group Jaroslav Strnad vložil prostředky do technologického startupu, jehož řešení byla ověřena v boji na Ukrajině. Investice zaměřená na \"neviditelnou stranu války\" má urychlit vývoj a nasazení moderních obranných technologií. Podpora startupů z obranného sektoru posiluje inovace i bezpečnost.",
+        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNV3hWbzdsRXQwRHBOOUJFTHZSdDJxTWFtV04wVG5GbGpab0ZVOW5BVXBjajlfODVVWjFKRkhDTzNUX0NCaDlnVFk0NkpKZWdaaHhUZzEyVTVkX0Q0cnJHNTJWYjRQaFkwQW1mam1RUmFWeTN6dE9kSFZGSmQzZ0paci1XZFlaOEJlbm54TExtdE1oSUlkLUs1SjhSMGtoeDZmTXpxVDBzOVR5QlI1bXo2MDFfN0k2XzhOMXNZbE5hN1dVTnZScU9qZngwc3Y4VlZEdHNRR05WNFN1eVRzRmFnNFl0dzdndWJ0d09rTTZpNTczYW5hLWh1X3hENTFVMHlETkxZ?oc=5",
+        "timestamp": "2026-12-10T12:17:50",
+        "timestamp_display": "10. 12. 2026 12:17",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Srovnání spořicích účtů: jak se vyhnout chybám",
+        "summary": "Článek detailně porovnává 12 spořicích účtů a varuje před chybou, která srazí úrokovou sazbu na nulu. Analyzuje případy, kdy je výhodnější nižší sazba s méně restriktivními podmínkami, a poskytuje čtenářům praktický návod, jak maximalizovat výnosy ze spoření.",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR3NMYl9EeG5YUTNGeDZUcXFzYnh4cFRNQ2NBS0xfaDkwc2JiWU5GQXRTb0tnc3ZHb1ZBUUJOQWtVYmI0Zk91ckRuVFFCN1BkdnVTd2hUNk9PSmpZZEJpQkgya2U3RVFJWFNUTmxTSFZPQlB0U1VYNzZMU0NSUkZ1bkkyVGxnaW9KM09QQ1dvaWc0VUF4cl8zMEJDRm5TR0dxRk5HdmdQVGVFbXBLUThIdlRvWk5HdWp6dll0Wnh3RHdicGdCR1FDNGNvcm1TREM2WTNYUzE5Zw?oc=5",
+        "timestamp": "2026-12-10T08:50:00",
+        "timestamp_display": "10. 12. 2026 08:50",
+        "is_new": true
+    },
+    {
         "category": "Byznys",
         "title": "Hyundai potvrzuje atraktivitu Česka pro investory",
         "summary": "Analytici hodnotí investici korejského giganta Hyundai jako silný signál důvěry v českou ekonomiku. Podle odborníků z Českých novin tento krok potvrzuje, že Česká republika nadále zůstává pro zahraniční investory velmi atraktivní destinací.",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOHZqMTNzRExOUnV1T1pXaVZqNmowM3AwRkVuYUROcUhOY1V0LVlxaDdKZk1WcDY0YWd6RkhXYUd4N1doWWpub0VNQ2FDa0xJd1N6dWstX09pekFJbXZ6NE1ieTZpSFlMV0M5LWVsSDhpMm9palEzZ0ZNSjFYNGV5eFNJUjRNd3p5WXBSVEZYbU1Kalp1OTFkSXFDbDByWDlXeTRwZnV2cWRZMkxCWFJvVXZ3cVNMcU0?oc=5",
         "timestamp": "2026-12-11T15:06:34",
         "timestamp_display": "11. 12. 2026 15:06",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -15,7 +96,7 @@
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQem8yOFpkTjJLazBfN09LYXVUWHdmbUhyNVdiNFJENWpOLTd2UkpkcGlIUy00akYzTFhSTExMdWd1aHlOcUg4M2xDendXWGRTYU5MWXVNNlJjMXI1WVlmSERmanFtQ1h3QVJsdTQtbkNzOU5HZVJNelN4amhiUVRvSndSeDBfUFJFbUE2V2FaQkhMOUtlWXo0bERXclM?oc=5",
         "timestamp": "2026-12-11T11:05:58",
         "timestamp_display": "11. 12. 2026 11:05",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -24,7 +105,7 @@
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOE1mMHhndlUyQ0FMY0lFRUkwX3JIS21FeFdBTzJwckFLSGNPWUF2WTNFRkVlTVR5b2JxSU5jUWhpSlRwcGxGMkxFTW04bW5EeFEtWVowWHRtN3pyanc1QnUzVE9nVGRRRnVycXVHTUdCSDluX1N6TzA5Tmw5MW9MQW5hUHNOMHpId0xkbnF0UVNoUU5tLW1lanFVWTNsaHh0YnFkU1BRVHBmYWI0NEhmNktnWVVkUkYtb09IbXV0cno?oc=5",
         "timestamp": "2026-12-11T09:25:00",
         "timestamp_display": "11. 12. 2026 09:25",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Technologie",
@@ -33,7 +114,7 @@
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNFN3R001b2xlZm5RTEp6ZEdWcDA0TVcwbGtBWDA4SXNGazF2aEQ3YVJjX2wwVVI3VGVoR2wzejJRMnlUSERiREFBQWFEdG5kZTJRUHl4X1JyMXlUNEFkSVhqSmYwMjNvcUF2T0U2SnRGeXctM055Uk9rOW9pcEpGQ1ZsMkZRRVNNQ2dqWHZyamFFR25BMGlhemdVTzB6QWZMYU50amxhbWQ3bW9paXhTOFl2U21aT19ndUwxcENtS1k4Zw?oc=5",
         "timestamp": "2026-12-11T09:04:56",
         "timestamp_display": "11. 12. 2026 09:04",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -42,7 +123,7 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTYlNiVk9GV1ZYMkVSN1JxVzZNbkxWSWJFQVgtb21sS3QzMHBVQmNiaHJ1RVFhcVlZb0dNNHpKeHV1LUQ1YnhnWkEzRVdVYXoxMXZj?oc=5",
         "timestamp": "2026-12-11T07:21:00",
         "timestamp_display": "11. 12. 2026 07:21",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -51,43 +132,7 @@
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzdQV2RiX0VSTEhpUVI2eE1pelR2VXFmUUk4RWpTOGhXd29wLXBZWF94WGUtQzJwdmZoWFJmZFM1UXpyZ3ZHTV9ocFNZeWdVRDRxUThvczNOU1hTSXBsRDNzdElGb3Z1SWpZNVNfZFRNSGFPaFhfcFc1dnNEbzh4V3hMbFFJVGZXSXU5REVyYkp4RFpZOWc?oc=5",
         "timestamp": "2026-12-11T06:35:39",
         "timestamp_display": "11. 12. 2026 06:35",
-        "is_new": true
-    },
-    {
-        "category": "Věda",
-        "title": "NASA odhalila první snímky z nového teleskopu",
-        "summary": "NASA zveřejnila úchvatné první snímky z nového vesmírného teleskopu, který podle odborníků překonává možnosti legendárního Hubble. Nový přístroj poskytuje neuvěřitelně detailní pohledy na vzdálené galaxie a hvězdné oblaky, otevírajíc éru hlubšího poznávání vesmíru.",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLTQ5RVJHcmxHSVdsQ1RZS0NncHI2Zml0X3V1MEMxdEZnN1N4T1JUa3pHaFZTdkZwTVVVeVZibk9Da2t0TWlFRUdndUtIRmU3LTRBZE9henBuZTZDSThHUURfdGp6TlJONk1RNklNeDh6amN5M0JFZ3JMUWQ0OGV3NWhNTk9ielYyWjNfTnhjRGMwMzdsempTMlZB?oc=5",
-        "timestamp": "2026-12-10T14:49:39",
-        "timestamp_display": "10. 12. 2026 14:49",
-        "is_new": true
-    },
-    {
-        "category": "Byznys",
-        "title": "Česká ekonomika překvapivě roste i v krizi",
-        "summary": "Článek analyzuje překvapivě dobrý stav české ekonomiky na pozadí globálních krizí. Nabízí stručný přehled klíčových makroekonomických ukazatelů a výhledů do příštího roku, zdůrazňující odlišnost českého trhu od světových negativních trendů.",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaTM3X2FnZ1o5MHoyV2lJYVRGWU1kM1Q0UG8wNi0ybi1Fd005NmNHdmJUUVNxcFYySDZrbVlYbFkwaWNYUi1zQWU5dU9LelUwWWF3MkFQZWRJRk5lRnJkNkFtc3d5bnlxWUlSY2p0R0Q3cHp5Z2dLbm1SRDUtdWhtRlVtQmdlUlFhUWlzSmtvU2xScVZtMW05RG5qSzd1R2V1djNJWkc0elhnVmtwb2o4ME1zWEpHTUx1Y0E?oc=5",
-        "timestamp": "2026-12-10T12:08:11",
-        "timestamp_display": "10. 12. 2026 12:08",
-        "is_new": true
-    },
-    {
-        "category": "Technologie",
-        "title": "Onsemi rozvíjí v Česku procesory pro Google",
-        "summary": "Americký gigant Onsemi mění strategii v Česku: namísto plánované továrny zde buduje centrum vývoje výkonných procesorů. Klíčovým partnerem je Google, společně pracují na nových typech čipů. Investice posiluje českou roli v polovodičové industrii a vytváří vysoce kvalifikovaná pracovní místa.",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT2pmUXUzb1JkV1BHaGNzWFNnT3p3Q0h2QURpckx4bzFFTzdGSWExcGtlR0MwdC04eHJGdWM5dTc0OVBxUmoxeThEN3pNRUJObENkcjBEM21kcXY0NjJidEdIRlF5Z3V5VE9rM1FXVVphTXN3RDQ3cDBDVWhiUERFRXVWZTM3TlBvNmdieE9hdC1wYzVsMHJvUWhjcGhrazN4UU9lekJQejhoZ0xRVWVCbUV3c1hWZjEzaFZuZmcxSlZsWVN2b2ljOA?oc=5",
-        "timestamp": "2026-12-10T04:00:00",
-        "timestamp_display": "10. 12. 2026 04:00",
-        "is_new": true
-    },
-    {
-        "category": "Společnost",
-        "title": "Podnikatelka zaměstná autisty v IT firmách",
-        "summary": "Podnikatelka zakládá most mezi autistickými lidmi a technologickými společnostmi, které hledají zaměstnance s unikátními dovednostmi. Iniciativa ukazuje, že neurodiverzita přináší do firem konkurenční výhodu a umožňuje lidem se autismem uplatnit svůj potenciál na trhu práce.",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSTZaWUZBZ0cxUmVwY1p0RjFqUTY0bTlvdUZnU3dueTA5a1l0Y29fbWhob0ttdVVsempPVGNlTXo5cXZDUDdXZnd2dXlMTjFLU0ZsZ19aTGFORWtod0NaX1hvQ21mZWl3R1hTbGduYlI4NldCZDIwR3RhRGMtZjkyOVhzaTl1WVRiS2NzRzg0R1lJSk1ucTVQb1BYMmN4T3Raejd2SHZiWG53QnpmQmVnTzY4NDc1bkxSMDBaV3FVZVVvYkNPWU9WdE5PeWNtZGdCVEtubXJlTC00SGxFcE00MA?oc=5",
-        "timestamp": "2026-12-09T23:10:00",
-        "timestamp_display": "09. 12. 2026 23:10",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Společnost",
@@ -96,6 +141,15 @@
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdnMzeTNtR0tldWRmbmVXaVNJZ2xBd0M4bkhUdW80UDRaQ0lRaVpmMXhrZkF0b3dYVUdMbmVKbzZIZ2lQNmEydWhPbEtYMVdaRFczcWRwaXNMOWpiRFhCQnk3QjYwaUc4eXotU0c0YXo1c0h4S3J6cVpZQXlSakpHVnc3MU4zM0k5OFlIRUtxN3Vscjh5b3JLM3FFay1rNnFIRUdoNW1vWEtxVTh5MUR3VVFpV0NTY2VXdVJycWFFUm9TWV83MTJyag?oc=5",
         "timestamp": "2026-12-10T15:06:00",
         "timestamp_display": "10. 12. 2026 15:06",
+        "is_new": false
+    },
+    {
+        "category": "Věda",
+        "title": "NASA odhalila první snímky z nového teleskopu",
+        "summary": "NASA zveřejnila úchvatné první snímky z nového vesmírného teleskopu, který podle odborníků překonává možnosti legendárního Hubble. Nový přístroj poskytuje neuvěřitelně detailní pohledy na vzdálené galaxie a hvězdné oblaky, otevírajíc éru hlubšího poznávání vesmíru.",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLTQ5RVJHcmxHSVdsQ1RZS0NncHI2Zml0X3V1MEMxdEZnN1N4T1JUa3pHaFZTdkZwTVVVeVZibk9Da2t0TWlFRUdndUtIRmU3LTRBZE9henBuZTZDSThHUURfdGp6TlJONk1RNklNeDh6amN5M0JFZ3JMUWQ0OGV3NWhNTk9ielYyWjNfTnhjRGMwMzdsempTMlZB?oc=5",
+        "timestamp": "2026-12-10T14:49:39",
+        "timestamp_display": "10. 12. 2026 14:49",
         "is_new": false
     },
     {
@@ -114,6 +168,15 @@
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZDI2TmR5VkhScllQa1REN2poSVZPUkxWZzczTERRcm1XRk9vdmx0NFNfRDh5X2R4WE5FTEVDM2hEeFF1QVpyM1ZlVmhsRkxYX3VlWXhQS0IzNGM3ZzRHX3dOT3FoanF6S21TZWNoa2piNllCeFRVenRDTjVlOHBSNW92VFdURFlHM3UzeGNPUi1mcXkyQUJoMEt5WUh2TjJ0WFpXQ1lCb3hCU2ZPVUNzblNvUQ?oc=5",
         "timestamp": "2026-12-10T12:54:35",
         "timestamp_display": "10. 12. 2026 12:54",
+        "is_new": false
+    },
+    {
+        "category": "Byznys",
+        "title": "Česká ekonomika překvapivě roste i v krizi",
+        "summary": "Článek analyzuje překvapivě dobrý stav české ekonomiky na pozadí globálních krizí. Nabízí stručný přehled klíčových makroekonomických ukazatelů a výhledů do příštího roku, zdůrazňující odlišnost českého trhu od světových negativních trendů.",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaTM3X2FnZ1o5MHoyV2lJYVRGWU1kM1Q0UG8wNi0ybi1Fd005NmNHdmJUUVNxcFYySDZrbVlYbFkwaWNYUi1zQWU5dU9LelUwWWF3MkFQZWRJRk5lRnJkNkFtc3d5bnlxWUlSY2p0R0Q3cHp5Z2dLbm1SRDUtdWhtRlVtQmdlUlFhUWlzSmtvU2xScVZtMW05RG5qSzd1R2V1djNJWkc0elhnVmtwb2o4ME1zWEpHTUx1Y0E?oc=5",
+        "timestamp": "2026-12-10T12:08:11",
+        "timestamp_display": "10. 12. 2026 12:08",
         "is_new": false
     },
     {
@@ -168,6 +231,24 @@
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYUgzaTVsOXNDYzhTemJCVXJGSURDSGlQbEhnOVh2R1B0NGlzVlBIVkFfLWliQmpRaDV6bi1TZTcwVFMyWms3ZUlEbVI0SF9zb1NrQk0wOENnTjc5VXkzSE5kakktV3RyS1haS3ZxbjV5WjVWOWp5OGx1RmNNNlQxRmZXQUFnaTM0SlNKM0VHczk4VHBKcVUzMVczeUpTbm1sWDJkMTlnQkQ2YjNEU21oUmNyYkRTZw?oc=5",
         "timestamp": "2026-12-10T07:02:00",
         "timestamp_display": "10. 12. 2026 07:02",
+        "is_new": false
+    },
+    {
+        "category": "Technologie",
+        "title": "Onsemi rozvíjí v Česku procesory pro Google",
+        "summary": "Americký gigant Onsemi mění strategii v Česku: namísto plánované továrny zde buduje centrum vývoje výkonných procesorů. Klíčovým partnerem je Google, společně pracují na nových typech čipů. Investice posiluje českou roli v polovodičové industrii a vytváří vysoce kvalifikovaná pracovní místa.",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT2pmUXUzb1JkV1BHaGNzWFNnT3p3Q0h2QURpckx4bzFFTzdGSWExcGtlR0MwdC04eHJGdWM5dTc0OVBxUmoxeThEN3pNRUJObENkcjBEM21kcXY0NjJidEdIRlF5Z3V5VE9rM1FXVVphTXN3RDQ3cDBDVWhiUERFRXVWZTM3TlBvNmdieE9hdC1wYzVsMHJvUWhjcGhrazN4UU9lekJQejhoZ0xRVWVCbUV3c1hWZjEzaFZuZmcxSlZsWVN2b2ljOA?oc=5",
+        "timestamp": "2026-12-10T04:00:00",
+        "timestamp_display": "10. 12. 2026 04:00",
+        "is_new": false
+    },
+    {
+        "category": "Společnost",
+        "title": "Podnikatelka zaměstná autisty v IT firmách",
+        "summary": "Podnikatelka zakládá most mezi autistickými lidmi a technologickými společnostmi, které hledají zaměstnance s unikátními dovednostmi. Iniciativa ukazuje, že neurodiverzita přináší do firem konkurenční výhodu a umožňuje lidem se autismem uplatnit svůj potenciál na trhu práce.",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSTZaWUZBZ0cxUmVwY1p0RjFqUTY0bTlvdUZnU3dueTA5a1l0Y29fbWhob0ttdVVsempPVGNlTXo5cXZDUDdXZnd2dXlMTjFLU0ZsZ19aTGFORWtod0NaX1hvQ21mZWl3R1hTbGduYlI4NldCZDIwR3RhRGMtZjkyOVhzaTl1WVRiS2NzRzg0R1lJSk1ucTVQb1BYMmN4T3Raejd2SHZiWG53QnpmQmVnTzY4NDc1bkxSMDBaV3FVZVVvYkNPWU9WdE5PeWNtZGdCVEtubXJlTC00SGxFcE00MA?oc=5",
+        "timestamp": "2026-12-09T23:10:00",
+        "timestamp_display": "09. 12. 2026 23:10",
         "is_new": false
     },
     {
