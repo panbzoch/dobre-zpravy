@@ -1,12 +1,39 @@
 [
     {
+        "category": "Byznys",
+        "title": "Zlatou klec vyměnili za startup: Podnikatelé nelitují riziko",
+        "summary": "Zakladatelé opustili stabilní a dobře placené pozice v technologickém unicornu Bolt, aby realizovali vlastní podnikatelské vize. Po fázi růstu nastaly propady a krize, přesto žádný z nich rozhodnutí neochoduje. Inspirační příběh o odvaze jít vlastní cestou a učit se z neúspěchů.",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM0h2LUYteDlCMTFYejhpUk5GZW91VXVMbGpVaHBZcTBYdUpuWUlzR05Qa2NkRFlRWGtjRzJuX0ItTy1xMkg0VzVDekVxVVdKS2MzMHNvVExvVnlPOGpQWFJ5MEhTZnVTTU81cTNGQmx6dUNBbkpuWmVZVGhZRE1tR2ttZ0RXQVlkMlk5aXZ2cFRnZmg1ZHBCcWd4d2N1eThGYi1RdWpWRzRnWkpqUTRmcUticUp4X2tnY2c?oc=5",
+        "timestamp": "2026-12-14T05:31:26",
+        "timestamp_display": "14. 12. 2026 05:31",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Startup Čuprovy skupiny expandoval díky AI na dva trhy",
+        "summary": "Startup z Čuprovy skupiny nahradil seniorní marketéry umělou inteligencí a s jedinou juniorní kolegyní úspěšně vstoupil na dva nové mezinárodní trhy. Automatizace procesů umožnila rychlou expanzi bez navýšení nákladů na personál.",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX0x4NmlVSmN5QVBrdVU1V2lyRkxXMlNtQ0MwLXVaOXp0Ui1CNHFOZ29tOThMYlgyNVd2SEp5ZkVScjBfYmxnVElmdFVuRmo2WG5oMVA5U25rUmlIOTBNZTNIRk41SmdzZHQtX2lKcWdIRGRZbEJhdGhEeWJuS1ZMczQ4TjdYZHhUcnhUS2RHcEh2MWtOd211Qmwtc25XNktZZFZFMTZ1bVp3Y0w1VlctZHVLSURuc2lNbkJ2Wldjdk54dw?oc=5",
+        "timestamp": "2026-12-14T05:30:50",
+        "timestamp_display": "14. 12. 2026 05:30",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Jiří Kejval investuje do kanadského lyžařského resortu Cape Smokey",
+        "summary": "Bývalý člen Mezinárodního olympijského výboru Jiří Kejval se stává majoritním majitelem lyžařského areálu Cape Smokey v Nové Skotské. Kejval tento projekt označuje za svůj životní cíl a chce resort rozvinout do celoročně atrativní destinace.",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeXUtVWJNUkZIVTB5WUVOXzZtcUFoWG5rMTc0UVY1V3FzSElxUmU5LWpvb3NfeE5vQmRjb3N0Uk5xOXhBdmJvWW5vVXJ0Zl95Zlp1WW9rUWxORTNJZE1tODVVQy1hTXdXU0YxS3dPNkRiTXpkVHF4cmVMWmpHMHhmcHY2bElQR2VUdjFDcjFQZmNOOTBFTmY0Vk4yRVRjVGxHVVBPLQ?oc=5",
+        "timestamp": "2026-12-14T05:06:33",
+        "timestamp_display": "14. 12. 2026 05:06",
+        "is_new": true
+    },
+    {
         "category": "Společnost",
         "title": "Harvardský genetik hlásí průlom v omlazování",
         "summary": "Genetik z Harvardu David Sinclair představuje výzkum naznačující možnost reverzace stárnutí u lidí. Nový přístup využívající genovou terapii má podle předběžných výsledků vraceť buňky do mladšího stavu, což otevírá perspektivu prodloužení zdravého života seniorů.",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNHY0RjVNZ1JBSGtNc1M3UWNpdW41WDFHT1JqZ0JZZzFJWV95TjVuTFBVaHhacW16TUZ2cmtBWjdSNm84cElMZHRLRzlZNEtpZnZzTHFYbXYyUWNzcEpaUHNSYW5rNFNId1Zxd3V1eU1taUdaaWo5WnVHV08zQWItTzNVb1ktc1lPY3JtSzRhUl9JOGVVSWpQenMtOFAtNW1EeWZ1UkowMTh6YTVXQl9wQmU0bzdUc0pIZ05V?oc=5",
         "timestamp": "2026-12-13T07:51:09",
         "timestamp_display": "13. 12. 2026 07:51",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Medicína",
@@ -15,16 +42,7 @@
         "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSWR5VkJuQXRjMEJ4Umc4czcxdGZKdmtqM3l0aUp4aHVMaVM4QTBMS0dxSDJtaU9vXzhUcC11cmE0V2pWNVRjLVhzQ2xxckQxRHVUX01aS3k1cWVlczlmSzA5a3p0UFlrQ1NsRFB3QWJVVlBzTUJmbmJJYWNla1FTVUdMOVlvd1hVRmhIV1lNNFZWUGl1X011bWwxem1nWnFfRklZTkg1VDNXQkNsQnVzQ0wxTHgwSkt3M2t5Tk9KZmF2bTRvZFlfczZpSE5pRmlrWkNYUUVHdmVLNnVZUjNocHFYclR2ZkcwemFUbg?oc=5",
         "timestamp": "2026-12-13T06:45:00",
         "timestamp_display": "13. 12. 2026 06:45",
-        "is_new": true
-    },
-    {
-        "category": "Společnost",
-        "title": "Litoměřice investují 894 milionů do silnic a škol",
-        "summary": "Město Litoměřice schválilo rozpočet s rekordními investicemi téměř 894 milionů korun. Hlavní prostředky směřují do oprav místní komunikace a rekonstrukce základních škol, což zlepší kvalitu života obyvatel a bezpečnost dopravy.",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYTM0T1Zfa0RkRFQzT3VFZllWWmRPYktGcEVZazJEQ0hQNko1Y0p6c0ZWR0J6eGNkV01NaVg4MGpic0lGbGxJZWN4VTYyVnd0WUFVV1RKTGc4Ymk3MVd5SmJkeFhRc2xtZEJEclJFM201cWJ5OEFxSzZXRThzTXBkNkVKMS0zdjZvQlZ4S2IxeWxMMXlfLUlxZDR2bmFoVS1yOFpodXphXzdEZUlWeEFjQlpzV1ctaDZ4V1RnMTlzc1VIUjNwVWpR?oc=5",
-        "timestamp": "2026-12-11T07:12:00",
-        "timestamp_display": "11. 12. 2026 07:12",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Věda",
@@ -123,6 +141,15 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTYlNiVk9GV1ZYMkVSN1JxVzZNbkxWSWJFQVgtb21sS3QzMHBVQmNiaHJ1RVFhcVlZb0dNNHpKeHV1LUQ1YnhnWkEzRVdVYXoxMXZj?oc=5",
         "timestamp": "2026-12-11T07:21:00",
         "timestamp_display": "11. 12. 2026 07:21",
+        "is_new": false
+    },
+    {
+        "category": "Společnost",
+        "title": "Litoměřice investují 894 milionů do silnic a škol",
+        "summary": "Město Litoměřice schválilo rozpočet s rekordními investicemi téměř 894 milionů korun. Hlavní prostředky směřují do oprav místní komunikace a rekonstrukce základních škol, což zlepší kvalitu života obyvatel a bezpečnost dopravy.",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYTM0T1Zfa0RkRFQzT3VFZllWWmRPYktGcEVZazJEQ0hQNko1Y0p6c0ZWR0J6eGNkV01NaVg4MGpic0lGbGxJZWN4VTYyVnd0WUFVV1RKTGc4Ymk3MVd5SmJkeFhRc2xtZEJEclJFM201cWJ5OEFxSzZXRThzTXBkNkVKMS0zdjZvQlZ4S2IxeWxMMXlfLUlxZDR2bmFoVS1yOFpodXphXzdEZUlWeEFjQlpzV1ctaDZ4V1RnMTlzc1VIUjNwVWpR?oc=5",
+        "timestamp": "2026-12-11T07:12:00",
+        "timestamp_display": "11. 12. 2026 07:12",
         "is_new": false
     },
     {
