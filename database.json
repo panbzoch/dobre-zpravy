@@ -1,12 +1,84 @@
 [
     {
+        "category": "Medicína",
+        "title": "Nová německá léčba rakoviny střev pomáhá seniorům",
+        "summary": "Německý výzkumný tým vyvinul inovativní metodu léčby rakoviny střev, která je vhodná i pro starší pacienty. Tato skupina dosud měla často omezené možnosti terapie. Objev otevírá cestu k mírnějším a účinnějším postupům pro ohroženou skupinu populace.",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONzQtNlpIRjVZQi1KUVVOVUVZRF95MU1uSkMtSHpTcGFCSU1sNkF4Nkp0a3F1TE04SE5TbjdVc25lbl9oanJjNU00TmNFXzBpTGlYbFRxUUg4TWJWQ1VySkNLWHFjY0Z6R0wyTUJkS0w2VGREdk1uSk1jYVFRZ0ZOWEE3cDZoSThINTJXaGZ3M2k1MnA3Zzc0UFZHcTROZElyc2t2cEVLMFdZcHBhZHlSa1hPcUxuTm1xelcxVzFfYlk0RHlkd09UMGNod0lteVc3MGJZYw?oc=5",
+        "timestamp": "2026-12-15T22:13:00",
+        "timestamp_display": "15. 12. 2026 22:13",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "České laboratorní maso vstupuje na EU trh",
+        "summary": "České startupové maso pěstované v laboratoři získalo schválení pro prodej v EU. První dávky míří do obchodů jako prémiové krmivo pro psy, což otevírá cestu k budoucímu prodeji pro lidskou spotřebu.",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSzhaRlZrNnlzMDZ4LTBsU1FLZW5JQ1ZlT0ZNOXp2MndTRTdmMVQ5eENDV1dqamZwQ3I1eDZyVy1WQ2lyTDRzV3BnUmxmS250dWNzVV9tWmRVWlpjb3IwdWRheU51VXY0REJPSGZYX1pUWU1QR1ZCcFRFR0VDRFV1SDBULW5fUHFuQktmUmNxalJROVRnSG9GeHFieDF4TEpZTTZ2a2dyY3k4LVFHSzAwZ0o2UTBLZVhKc1RocQ?oc=5",
+        "timestamp": "2026-12-15T15:15:00",
+        "timestamp_display": "15. 12. 2026 15:15",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Čeští investoři vkládají miliony do startupu",
+        "summary": "Čeští investoři posílají desítky milionů korun do technologického startupu, který vyvíjí inovace pro zlom asijské výrobní výhody. Nové financování urychlí vývoj produktu a mezinárodní expanzi, čímž posiluje českou inovativní ekonomiku a technologickou nezávislost.",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeGRteEJtOC12ODZmNWtUcVYwRnZqZlZkcXRNbkNraWlFek1ydm5UUmdvTGVDbTZZblV2TVVjTnhtUE1ZbG1HV0NEY2VBS1lQcFY2cFR5Wl9GRENRNXRiOTFKaUJLQ0dFcHNLY3FrME9uZDc3Z0kxTE1wd091b1JNdm1FcnZZNVBFYTNVYUtrZ293bzhJbGlRajBjT2dnSzZUR25VUjlucGV5UnVDajN6cXhfRGlIdmM2REFMSTJuRGRPbGtReEE0SFNFcDBBdXNvTmFybkR3?oc=5",
+        "timestamp": "2026-12-15T13:00:00",
+        "timestamp_display": "15. 12. 2026 13:00",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "Tesla rozšiřuje asistované řízení do EU",
+        "summary": "Tesla plánuje zavést své systémy asistovaného řízení do zemí Evropské unie. Po tomto oznámení reagovaly akcie firmy nárůstem kurzu, což signalizuje důvěru investorů v rozvoj autonomních technologií na evropském trhu.",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWjlFSmZrUGU1eWFqTHlEczdUdXVBQ0hmSUlhb0Z1WHJ4UDYyVExMUm1zRkpXRVVabVh4RXdVd3MtWEJNSVVrcXZFUHdlUTlQa29xVXItTHJ0N0Q4QUlIMTZxUXA1TVNYc1dGWm1iY3oxM3dyMEFsRDdRWEVrWDFxbGdjWGNnTURNRVdiOGRlVXNoN3NCclFvNDFHTXRaQjRhOXNscC1zbUE4dw?oc=5",
+        "timestamp": "2026-12-15T12:33:36",
+        "timestamp_display": "15. 12. 2026 12:33",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "ABB investuje 200 milionů do rozšíření výroby v Česku",
+        "summary": "Technologický koncern ABB vloží 200 milionů dolarů do modernizace evropských továren, významná část připadaje na Českou republiku. Investice podpoří výrobu robotů a automatizačních technologií, vytvoří nové pracovní místa a posílí českou průmyslovou základnu pro budoucí růst.",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTFliSlFuZUNEOW05UHFFVmdJMTJ6bFNERFFIUHhEU0ZMS1NsS2ZmejJDdU1ocFZYa05LZ1oyM194SWdvd3c2ZTlybUlvTmlOR3pyclkweWlELW1WaDZwbzVkYU9SclpOUFlEQ19FUkJRVDBMWHZRQnBLdVJyQ0c0a042RVpTemRQdkRQLXhaN0RqZzlBakZXMl9sYm5rRVE?oc=5",
+        "timestamp": "2026-12-15T09:18:23",
+        "timestamp_display": "15. 12. 2026 09:18",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "Nemocnice na Jižní Moravě posilují kyberbezpečnost",
+        "summary": "Nemocnice v regionu investují do posílení počítačových systémů a systematického školení zaměstnanců. Cílem je zvýšit odolnost zdravotnické infrastruktury proti kybernetickým útokům a chránit citlivá data pacientů oraz kontinuitu péče.",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWkktMVh5dElpaGh3OW50a1RRZU9yd01uZEQ5WHpfSTJESTJsaEMxOUFYMnpvbjNXNWV1czdSNFQ3REpFSXJpb2lvbmNxS0RKbTBsaWlvZjVsbXFsZnpDSW9EM19tN2hSaTFJOXNrdGxrUVBMUDRvQllSeGp2VFcyejdzQlpsV2Y3M3FJQzc5cDJZckJsa1U1dVp3YlUzRG82T3pjRWc1RFhiUi1wX1E2dUdMRllJLUItWk03RDdudHZnbVZ1dXc?oc=5",
+        "timestamp": "2026-12-15T07:54:00",
+        "timestamp_display": "15. 12. 2026 07:54",
+        "is_new": true
+    },
+    {
+        "category": "Věda",
+        "title": "Nejstarší pták Wisdom znovu spatřen u Havajů",
+        "summary": "Sedmdesátiletá albatros Wisdom, považovaná za nejstarší známého divokého ptáka světa, byla znovu pozorována na Midwayském atolu u Havajských ostrovů. Její návrat dává naději pro výzkum longevity a migrace mořských ptáků.",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pWEplQnk5TU9IZWVtZUxFMW9fODlBMDFqSjV5LXF6dzdWUUVqX2UwQVIzM2FwUmJ0Q2RXc1JacGFtVDBTUHR5R0dpZnF2aEJadzJj?oc=5",
+        "timestamp": "2026-12-15T06:57:00",
+        "timestamp_display": "15. 12. 2026 06:57",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Češka rozběhla byznys po zranění, míří do světa",
+        "summary": "Po závažném zranění, které jí znemožnilo hrát tenis i absolvovat stáž na Harvardu, česká podnikatelka založila vlastní firmu. Nyní se chystá expandovat na zahraniční trhy, čímž proměnila osobní neúspěch v profesní vítězství.",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbWRhclFoQ0xENFVCbk1ZdkN6NTUzOExza04zTk02aUZ3N3BEY2xvcDV3eV9ZNEFpU1BsbERNeDNjeXlKRjFNWUN5bzZqTy1JTkltQ3ZxVnVIV2VYOXdyNHRwbHU0VFloLUtfbzc2OTJ3LTdYVmVrenFvMloySHdPMS04TkRwZ29hMl9lSEZXNVczLVJJNW5uUGdHMHhSY01FWVdlR2lON0R6UFRKQ0dOUEtCbDUtUm1neDVGSEFqdWpOVExR?oc=5",
+        "timestamp": "2026-12-15T05:39:44",
+        "timestamp_display": "15. 12. 2026 05:39",
+        "is_new": true
+    },
+    {
         "category": "Byznys",
         "title": "Zlatou klec vyměnili za startup: Podnikatelé nelitují riziko",
         "summary": "Zakladatelé opustili stabilní a dobře placené pozice v technologickém unicornu Bolt, aby realizovali vlastní podnikatelské vize. Po fázi růstu nastaly propady a krize, přesto žádný z nich rozhodnutí neochoduje. Inspirační příběh o odvaze jít vlastní cestou a učit se z neúspěchů.",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM0h2LUYteDlCMTFYejhpUk5GZW91VXVMbGpVaHBZcTBYdUpuWUlzR05Qa2NkRFlRWGtjRzJuX0ItTy1xMkg0VzVDekVxVVdKS2MzMHNvVExvVnlPOGpQWFJ5MEhTZnVTTU81cTNGQmx6dUNBbkpuWmVZVGhZRE1tR2ttZ0RXQVlkMlk5aXZ2cFRnZmg1ZHBCcWd4d2N1eThGYi1RdWpWRzRnWkpqUTRmcUticUp4X2tnY2c?oc=5",
         "timestamp": "2026-12-14T05:31:26",
         "timestamp_display": "14. 12. 2026 05:31",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -15,7 +87,7 @@
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX0x4NmlVSmN5QVBrdVU1V2lyRkxXMlNtQ0MwLXVaOXp0Ui1CNHFOZ29tOThMYlgyNVd2SEp5ZkVScjBfYmxnVElmdFVuRmo2WG5oMVA5U25rUmlIOTBNZTNIRk41SmdzZHQtX2lKcWdIRGRZbEJhdGhEeWJuS1ZMczQ4TjdYZHhUcnhUS2RHcEh2MWtOd211Qmwtc25XNktZZFZFMTZ1bVp3Y0w1VlctZHVLSURuc2lNbkJ2Wldjdk54dw?oc=5",
         "timestamp": "2026-12-14T05:30:50",
         "timestamp_display": "14. 12. 2026 05:30",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -24,7 +96,7 @@
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeXUtVWJNUkZIVTB5WUVOXzZtcUFoWG5rMTc0UVY1V3FzSElxUmU5LWpvb3NfeE5vQmRjb3N0Uk5xOXhBdmJvWW5vVXJ0Zl95Zlp1WW9rUWxORTNJZE1tODVVQy1hTXdXU0YxS3dPNkRiTXpkVHF4cmVMWmpHMHhmcHY2bElQR2VUdjFDcjFQZmNOOTBFTmY0Vk4yRVRjVGxHVVBPLQ?oc=5",
         "timestamp": "2026-12-14T05:06:33",
         "timestamp_display": "14. 12. 2026 05:06",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Společnost",
