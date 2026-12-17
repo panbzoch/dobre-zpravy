@@ -1,12 +1,66 @@
 [
     {
         "category": "Byznys",
+        "title": "Česká skupina SCF investuje do Polska již čtvrté",
+        "summary": "Česká investiční skupina SCF letos již počtvrté posiluje svou přítomnost na polském trhu. Další akvizice nebo investice potvrzuje úspěšnou expanzi společnosti do sousední země a důvěru v regionální růst.",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzUzZW81QXY4aDRMMnhYOGszZkhEUE5XR2tHeWNpRE5kVGVXSkZYUGVxaTRHYzhGZHVYVGNqQU4tVmszeEtaejNCczZFek9wUGZENFUyLW5OQ28xNHpfX3c1Wm5Bb2NGMzYwSE5vM3FyVkxQY05ELUdva3BmRDVka3hlTGNCVEpSb2RXaGliS0VSa1o4bUxmV25QWkxNSi1vZDZRc3pVMUZuSHJwWEd3VDJIUVRDUQ?oc=5",
+        "timestamp": "2026-12-17T11:11:00",
+        "timestamp_display": "17. 12. 2026 11:11",
+        "is_new": true
+    },
+    {
+        "category": "Společnost",
+        "title": "Hlučín opravil desátku bytů, příští rok stovky",
+        "summary": "Město Hlučín úspěšně zrekonstruovalo první desetinu bytů odkoupených od soukromého majitele Heimstaden. Do příštího roku plánuje opravit dalších sto nemovitostí, čímž zlepší dostupnost kvalitního obecního bydlení pro své občany.",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQW05YklwaTJPa1VmRk9UcWRlbFRQRXphX3RNZTJBeWFiWU9HbGZYaU9xbkc1eVB5Sy15NEZTdkFyelMzUFNGR0RiTVVzcGRLZlB4eVlTTTNfYW96bkpycWtuZ05iRFdoaEZQekdpVFBEOUVVTXl3bEt5dFowbzhEajM2ZlhRZ3JORERFWnU4T193LXcxLXh1QlRCWUF4NG8zeHR1Z3NEZmhBRmJPRlpxcjJBX1JIQnlVb24tdlhVb2o2cDh2S2JNODRFZjg1OXpfSVB3eTJHaEI?oc=5",
+        "timestamp": "2026-12-17T06:46:00",
+        "timestamp_display": "17. 12. 2026 06:46",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "Český AI startup srazil náklady desetkrát",
+        "summary": "Český startup nahradil drahé americké modely otevřenou čínskou alternativou a dosáhl desetinásobného snížení provozních nákladů. Tato strategická změna umožnila firmě efektivně škálovat své AI řešení bez závislosti na drahých proprietárních technologiích.",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbHcyYzBIc0VXNFRKa1RMQU0wVEVXYTZOdUZxZGlsbnJQYW5iNXFIMTdtNDVzalRlTDA4Y1hYa2tWaVB4a1JuQjdMNFdYQzAxb3NRNlZjaU8wSDl3VjY1SGNQU2IyaUtfNHVuSXB0amZYaUQweFl6SUFXUUViN2dtM3lPTXNLX09MYUxXaFFTd2Q1cUlCZ2RsenAwaFN2bXc2QU1sWVU4RVNUV2lEeFVyNDZ0a1hEdWRQS0NNVVoxZGNDRDB4eWc1ZDZZUUltY3MwV2VNSQ?oc=5",
+        "timestamp": "2026-12-16T16:00:00",
+        "timestamp_display": "16. 12. 2026 16:00",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Bankovní zisky stouly na 105 miliard",
+        "summary": "Česká bankovní za první tři čtvrtletí roku zaznamenala čistý zisk 105,4 miliardy korun, což je meziroční nárůst. Hlavním motorem růstu zůstávají vysoké úrokové sazby zvalující úrokové příjmy. Sektor tak potvrzuje svou silnou rentabilitu a stabilitu.",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92SlROejh5bkJ0US1ZYm9yNjZwSFY0OXEtYzY0TlR2RXdmeWRNOWxPQUFBX09HMzIyYVdSQ1dEekpWS3dya1FNNEJlYTFoM0JRTmZz?oc=5",
+        "timestamp": "2026-12-16T11:17:00",
+        "timestamp_display": "16. 12. 2026 11:17",
+        "is_new": true
+    },
+    {
+        "category": "Společnost",
+        "title": "Pardubický kraj chrání porodnic před uzávěrami",
+        "summary": "Pardubický kraj se odhodlal rušit porodnic pouze na základě nízkého počtu porodů. Radní dali přednost stability a dostupnosti péče pro matky a novorozence před surovou statistikou. Rozhodnutí zajišťuje, že ženy v regionu nebudou muset jezdit k porodu daleko od domova.",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaU1kdHlZVm9QSkdtX05BTW1hdkZycUdMMW9rckZwUlVIMWVsX3Z2WDdsdmNjMEc1TXhNYmlfNk5IQTNabWhnNzktNmlYcVVwZWpyRDg4X1ctV0tBWEQ4aUhpQlh3TUlGQlBvQ0pxWkNtQUxmakJMLUNmSW5kMFZPWHJzUGluT01yQnh2T0NsS0NEYk95VUROWjh6aC1QUHpPWVZHR3ZhX1BTSl9lUlozQ3o4bTVRb0dDRnM2UUQtVTk2aE00YlE?oc=5",
+        "timestamp": "2026-12-13T16:15:00",
+        "timestamp_display": "13. 12. 2026 16:15",
+        "is_new": true
+    },
+    {
+        "category": "Věda",
+        "title": "Čeští vědci testují DiaSkóre pro lepší orientaci v jídele",
+        "summary": "Tým vědců ověřuje funkčnost DiaSkóra, nového nástroje pro hodnocení kvality stravy. Cílem je zjednodušit lidem výběr zdravějšího jídla a pomoci tak prevenci civilizačních onemocnění. Výzkum probíhá v reálných podmínkách.",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMjVqcDlhRmVQbkEyN1hkSXRKcnZERFhTZXdpQ1g4UHMzZ1c3SmlpUXlObkhmY3ZZNVRYUGtnSHkyWFptRVhQWWJrcjV2M3I4dEQ5QjYyZm10LWJGdFllZVFUY2x0U3JJQmNhV1h1REZXdmFHaTlNVmg0bkZZYWVqQnlrdnJMT2NDanJ5MlBZMTJ5WlExZnJ1RXVIU1NGeG9oS3p1X21hR2JwLVNmRFVmampPN0p4WmFXSjJjSm9uYV9JcXc2VWZMSUNFRWx1MF9zTUVzek9HRQ?oc=5",
+        "timestamp": "2026-11-12T08:00:00",
+        "timestamp_display": "12. 11. 2026 08:00",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
         "title": "Bankovní zisky stouly na rekordních 105 miliard",
         "summary": "Český bankovní sektor zaznamenal za první tři čtvrtletí ročního nárůst čistého zisku o pět miliard korun. Celkový zisk dosáhl 105,4 miliardy, potvrdila Česká národní banka. To svědčí o stabilitě a silné rentabilitě finančního sektoru.",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZE9tTGE4LVByazY5RnBZQkdwWmppS2pyV3ExOEV2LWtTcy13dldFbjZpZnNYRGkzd1FLaEpmb3NReHppOGk0alpjMng5UmpQWkhRZ0lDeXJBbG9BbEpSQmdsZnFZbE1zU0hGZTVfMFpBalluSzdXeTgxU1I3akpoMnh4Y0tXaDFseE40R0M1N1FaeEtWOVZKMkJnaTJKaHBIMzA2aXhiMGMtdDY2MDFTZjJjTHhQN1NsSTdaakxUY2M1WS1M?oc=5",
         "timestamp": "2026-12-16T14:29:00",
         "timestamp_display": "16. 12. 2026 14:29",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -15,7 +69,7 @@
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPak9RXzVjdmt4U01kM2lXcDFnQnJEZ0h2Qk0tLV9qSDhNWTYwRkx6cWVZYXhxaWg2M0ZhamVnU2xhZnhXOWlzRDgzNkJwSGxUd19wbWVGcjV4S05uc3RjdFVHYzlablpCNXpkV3BjNDBRTFBOTC1XVmhUVXZ4OHVwalBMZnJLTFphdExKWU5NaFg?oc=5",
         "timestamp": "2026-12-16T11:51:58",
         "timestamp_display": "16. 12. 2026 11:51",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -24,7 +78,7 @@
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRE9JMnJvek1BTlN1ZXM0V0ZMMHpSR3BYWFNmeE1fWDYyYWZSYThGRlVDY01HaTVGaWRNNkVsSWo2WVBpeEVxaFBtQzkybnZPR1Q3WEc0akFzVVltek91WThCRGFqclZkUEhrVERTcVg0cmhaNEkwWWtCMmpJSHU5a0VWYl9CWlB3b3p4Vks0STU2RDByNnZGNzJ5c2JpZF9YSnR3QjN2YmkwNHMyV3c0Z0FlRm1zNTU5ZGFQRDZkN211dw?oc=5",
         "timestamp": "2026-12-16T04:35:00",
         "timestamp_display": "16. 12. 2026 04:35",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Společnost",
@@ -33,16 +87,7 @@
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLUpnMUducFo0TEhLbE1MNEdBcTNyNTZGVlhvUFNlaDBKbzF2eDJ6QWVhVUVaRG01UGdaUW45aGdoRGxzQTctaWxiSXlTTW54V0tYUWNHbjVGS2VjdFpMaVhYeXZsUG5ZNjlqMWNaQ3BFSGNubk1SbU9wWHAxN21pcGYyclNPS1lVVXRPNFI2VV9uX2hlTnFPUHNHWU9nbm5wcEhLanFRTHJxV0x1aFBHcmFPMUdoWXNKWVpSTXRBeVRvR0k1UEE?oc=5",
         "timestamp": "2026-12-16T04:00:00",
         "timestamp_display": "16. 12. 2026 04:00",
-        "is_new": true
-    },
-    {
-        "category": "Technologie",
-        "title": "Robotický box automatizuje údržbu autonomních taxíků",
-        "summary": "Nový robotický box umožňuje autonomním vozidlům plně automatizované nabíjení a úklid interiéru. Celý proces údržby trvá maximálně třicet minut, což výrazně zvyšuje provozní efektivitu a dostupnost bezřídících taxíků bez nutnosti lidské zásahy.",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNS19LbkhNWmF6VlN0Y2k3d3JHSVJkSUxkZWhteVhtVzdWVnoyMHdRbC1hb2dpblQ5OU5sNC01V1BLNVp6c3NxTTJJSGFVd1p3UFpPU2cyNGJqSk90Q1RTUDhMVUVKVjBUbHdpR2psX0xjNExOM3pjblVNR1N2YlY3VHI2WE9UeE5ZTjliejR1UGRDc2hXUy1SOUtCSW9BNWRGNmFmYm1YRVIxSXl0UHVEdXZiLWR3M3RCZnhHRWVFeVJiZ1RlODZrTHZiZndnX0NLelZneGxzZDhLakNWY2Z3cWZOSElic2VKS3IwNktFcjk?oc=5",
-        "timestamp": "2026-12-15T06:45:00",
-        "timestamp_display": "15. 12. 2026 06:45",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Medicína",
@@ -105,6 +150,15 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pWEplQnk5TU9IZWVtZUxFMW9fODlBMDFqSjV5LXF6dzdWUUVqX2UwQVIzM2FwUmJ0Q2RXc1JacGFtVDBTUHR5R0dpZnF2aEJadzJj?oc=5",
         "timestamp": "2026-12-15T06:57:00",
         "timestamp_display": "15. 12. 2026 06:57",
+        "is_new": false
+    },
+    {
+        "category": "Technologie",
+        "title": "Robotický box automatizuje údržbu autonomních taxíků",
+        "summary": "Nový robotický box umožňuje autonomním vozidlům plně automatizované nabíjení a úklid interiéru. Celý proces údržby trvá maximálně třicet minut, což výrazně zvyšuje provozní efektivitu a dostupnost bezřídících taxíků bez nutnosti lidské zásahy.",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNS19LbkhNWmF6VlN0Y2k3d3JHSVJkSUxkZWhteVhtVzdWVnoyMHdRbC1hb2dpblQ5OU5sNC01V1BLNVp6c3NxTTJJSGFVd1p3UFpPU2cyNGJqSk90Q1RTUDhMVUVKVjBUbHdpR2psX0xjNExOM3pjblVNR1N2YlY3VHI2WE9UeE5ZTjliejR1UGRDc2hXUy1SOUtCSW9BNWRGNmFmYm1YRVIxSXl0UHVEdXZiLWR3M3RCZnhHRWVFeVJiZ1RlODZrTHZiZndnX0NLelZneGxzZDhLakNWY2Z3cWZOSElic2VKS3IwNktFcjk?oc=5",
+        "timestamp": "2026-12-15T06:45:00",
+        "timestamp_display": "15. 12. 2026 06:45",
         "is_new": false
     },
     {
