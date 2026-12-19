@@ -1,12 +1,48 @@
 [
     {
+        "category": "Společnost",
+        "title": "Děti z Moravské Třebové rozveselily rodiče vánočním programem a jarmarkem",
+        "summary": "Žáci základní školy v Moravské Třebové připravili rodičům bohatý adventní program plný koled a divadelních výstupů. Součástí akce byl i benefiční jarmark s ručně vyrobenými dárky, jehož výtěžek pomůže škole i rodinám v potřebě.",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZGRxc2pMNEx6UUpDZmR6QkhuRnJPa2NoNVRxaVJ4VlNwZTRTcmRIVEhkQ3VjTUVQTVNGU3oxRjAyT2FsdEtlanoxT0dNem9WbTd3eHFfa1hjUFppRXo5LUtmN2Q2VEJ4eU41bWljcmdEYU94SWZMSkhYQ2NUR3FnMmo2MWZNRVlZdWlYUjU0Y2J0S3Zwa1QxQkNTVFA5cVR6alZFM09GZFBhMjVxOHoyd2psOUstMzd0MVdlM3piRndLdkRQVkZDRg?oc=5",
+        "timestamp": "2026-12-19T08:42:00",
+        "timestamp_display": "19. 12. 2026 08:42",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "Mistral vydal výkonný otevřený AI model",
+        "summary": "Francouzská startup Mistral uvolnila nový otevřený model, který podle testů překonává soupeře. Společnost tak posouvá hranice dostupnosti pokročilé umělé inteligence pro vývojáře a firmy po celém světě.",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWnVVWEhWcU9Nek5zUWdXX1RKSGl3NjBiVGxpTWh3M0NoeWhDdXVfR1BVcWNNNnJYSWhmNk8ycl9jQV9IenVvRUNMaGEyMTE0ODhOVDhweTVQZV9tRjF2cHZiM0gxU2FKUkcxV1pNNTNMWHBUQmFyRVV4N3gxaXBrQTFCdzE5YkQtWUFOOWNmaXN2LUF0NGsyS0c5eUx6MVd6SlRlU3JXZXM1d21oUmlNNU5R?oc=5",
+        "timestamp": "2026-12-18T19:00:32",
+        "timestamp_display": "18. 12. 2026 19:00",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Majitelé Slevomatu vybrali rekordních 7,4 miliardy",
+        "summary": "Zakladatelé Slevomatu úspěšně uzavřeli svůj první investiční fond výšky 7,4 miliardy korun. Kapitál přišel od nejbohatších českých rodin a bank, i když se původně setkali s odmítnutím zájemců. Jde o rekordní objem pro první fond v regionu.",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZmFNbFZzSHlFZjBROTFIRnJyUTU5Z1VtcHBxZHZ6XzZITzQ4UVc5NVo4YzVRZDJqcnY4cDhIVWEyQXM0X2Uxa0s1a20tenY1cVJ1bFJLekpHQ0c2S2l5bjRZMFVkSW51T0ZMMmVxc0JtbzhwQWxJeHJOOEhZODcxM0RMakUtdnFtYlZnZnFuUzhYNzNlbk5laG8zUUZHY09zQXFxclhSOWNxc21OWlNxbzlGalp5dw?oc=5",
+        "timestamp": "2026-12-17T05:21:17",
+        "timestamp_display": "17. 12. 2026 05:21",
+        "is_new": true
+    },
+    {
+        "category": "Medicína",
+        "title": "Čeští vědci vyvinuli nový léčivý kandidát na cholesterolu",
+        "summary": "Český vědecký tým vytvořil slibnou látku snižující cholesterol, která působí úplně novým mechanismem oproti stávajícím léčivům. Objev otevírá cestu k léčbě pacientů, u kterých současné terapie selhávají nebo vyvolávají nepříjemné vedlejší účinky.",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQak5WUWhWRUZmanJESlJnMEVHaEl0NFRxVlh3MG5zT1U5UUV2Q0hpcDVEUGVxUVZmRTY4RlJsbWJOTjNhaElmNTZJUDhlREN6YllXYUdmUW8wcHFLb2ZERDZKb3JlZmk0SXR0bkRacUNTeVR3Z3VhRkw0SlNabmlpSG5uc2JQaW9qVWJVblVudWZkeTV0bFRia09wRHRnem4wVlFkMVM3cGR3N0ZxM3hNMVJxNlJJMXp0TGYwVnBFcTFnTWJ1aTN0QUVEWWxDY2lCSGhtd2FtSUJxbTBnQm1Qd2E3My1WZlhRS3BjT2Fmcl9ZUURCczZMbkxCX0dEalU?oc=5",
+        "timestamp": "2026-12-13T20:21:00",
+        "timestamp_display": "13. 12. 2026 20:21",
+        "is_new": true
+    },
+    {
         "category": "Byznys",
         "title": "Jižní Čechy získají 10 nových vlaků Siemens za 2 miliardy",
         "summary": "Kraj Jižní Čechy investuje více než dvě miliardy korun do nákupu deseti moderních elektrických souprav Siemens. Nové vlaky nahrazují zastaralé vozy a zlepší kvalitu a spolehlivost regionální dopravy pro cestující.",
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZmI5TjhXcHhySHN6VlJ1eFh3WFN4VlRUSE5NMUZiTTg4eFI4WTFJZ3ViQXlPdExHS09yaGFTcGNLTjBXZTBVcjc0bDF5cDA3aXgxVE5pMmx2U2pzYWExeG1ncWR0bGk0RUhERlM5aGhtejlpU2JwR0lUaDRZMHpSTDU0R2RYbDJ5NVNQd3ZqWURtcjd2bmtfMzNuRWdRV1h0c05aRVE5MHJITDJtdUNVRVlRVjYyWmd5MzBvdHdjN2M4UUU2X01yRGtlXzRFd1Y1VDY0?oc=5",
         "timestamp": "2026-12-18T10:30:00",
         "timestamp_display": "18. 12. 2026 10:30",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Technologie",
@@ -15,7 +51,7 @@
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUTFfRTAwekVfLTBnMGZFbUg3dnpqcHh1MXVQcDNHaHdqZEhlTHQxcnJKaUNVaWFUUDhnZHBXMlZlOFRsZW1hZWZNTWpjY2xDRzlWUVEwQnQzdTZ3MmhaWUVHZ25RU2gwQzBoME5wNGJOeWwtNk0wQmJRRFhWZDh3cFYycFlrdVNtRV9KSGFXQTVhYTNVaHYyenViTWVLMFV1cl9LU2huQ1g4MnJma294aG5GSkdnVkQwd1FBdUNCMjM3cFBYUVE2Z1ozdGZXS1k3ZlV6eU9R?oc=5",
         "timestamp": "2026-12-18T09:35:00",
         "timestamp_display": "18. 12. 2026 09:35",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -24,7 +60,7 @@
         "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZnltRXhJMGhPbUZRQWk3bUhSc29DbVhLQUFmTlM1dDgzSUVIYWg0amp1aEFmMFlHck5mSkpYd3FhNUFPSUFveS02THNPUWJzZGJYenlCQk9MMUNJRmRlanMzVE1iVXk4RFBNZmptVkZ3T3lDM2JlNmZSR2E3elUtazlyc2lLQ25xZ1JHbXBLQ3Rld3JEY3hJdzFXa2FWQXBheWs0djZlTDdjb2M5U0pfU2dVa0RHNHRaZmZibVhmV0lnYmJ5Ni1ZLTlZR251WGJwcDIwdGlEY2VzVW5yRzNv?oc=5",
         "timestamp": "2026-12-18T06:55:00",
         "timestamp_display": "18. 12. 2026 06:55",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -33,7 +69,7 @@
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVjB0NWl2UjV0U2loeHVrTTBmTFlxdzVTdTB1RmwwRjNvbmxLblEyYkl1RzU5Q0tEb3Q2YXlod0NfR1dKbk5td3ktUk9zSDhfWG1wVk1CaEZuMWhxcWZPMzJScnhnNGRwSTM1NjBRMGY3M1I4ZnplNkRobXRLWWswWV9TNjMySmJyUkZSOURFTlBvdFZ4anRnZlRxLThIRzJQOU9IT1RkQjZBRW9TSzQ4ZEhfZnE1a3M3?oc=5",
         "timestamp": "2026-12-18T05:29:13",
         "timestamp_display": "18. 12. 2026 05:29",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Technologie",
@@ -42,16 +78,7 @@
         "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSllGcDFOWFNIcVdJR3JsTW9fbERIck5NWTY5Y0RRcUlmTExEOTFFa3BjOHU5enJEZEtQLWdqUXlsRkFsbk5qQU02ZnlGS01zZkdrSXpJR090T0FGbkdCaVVnRG9Da0Y1NjhMVzktcmVWRGU5eDJDNVRHclVMbC1pR0NQUW03UGJDV013NUpJUUQ5LWZ0RHhTb0djWFdOTTV4UkF6MjZ5TGZCWXlyd1dQMm84d0J3dWVzMWVZNmxtVkNXaUlzTjBLa2w1SXE5dnVxLTNIMktaTnlnRm5r?oc=5",
         "timestamp": "2026-12-17T18:42:00",
         "timestamp_display": "17. 12. 2026 18:42",
-        "is_new": true
-    },
-    {
-        "category": "Byznys",
-        "title": "Web Summit roste bez investorů na miliony",
-        "summary": "Technologická konference Web Summit generuje výnosy v řádu milionů eur a dosahuje výrazného růstu výhradně ze vlastních zdrojů, bez externího kapitálu. Tento model ukazuje silnou tržní pozici a udržitelný byznys v tech sektoře.",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSlljRi1pNlFHZnFGaXA2cHR1OG54eW8wRVJYNHB0MDhjdW00a3JrR0UtOG5HWUxTNHA4cXhjYUZCZ0lPeEdJVHBQZ2pWdjN6Y2V3aDM2ZXM4SnJrT0pNTWdwX0R3TDljVTR2WV9lRS1ZaHFGd3ZPcWhxUGt4RWMtejdfQXRDX3BLVnd4NTBQSWhyWnJHTmc?oc=5",
-        "timestamp": "2026-12-17T09:59:04",
-        "timestamp_display": "17. 12. 2026 09:59",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -60,6 +87,15 @@
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzUzZW81QXY4aDRMMnhYOGszZkhEUE5XR2tHeWNpRE5kVGVXSkZYUGVxaTRHYzhGZHVYVGNqQU4tVmszeEtaejNCczZFek9wUGZENFUyLW5OQ28xNHpfX3c1Wm5Bb2NGMzYwSE5vM3FyVkxQY05ELUdva3BmRDVka3hlTGNCVEpSb2RXaGliS0VSa1o4bUxmV25QWkxNSi1vZDZRc3pVMUZuSHJwWEd3VDJIUVRDUQ?oc=5",
         "timestamp": "2026-12-17T11:11:00",
         "timestamp_display": "17. 12. 2026 11:11",
+        "is_new": false
+    },
+    {
+        "category": "Byznys",
+        "title": "Web Summit roste bez investorů na miliony",
+        "summary": "Technologická konference Web Summit generuje výnosy v řádu milionů eur a dosahuje výrazného růstu výhradně ze vlastních zdrojů, bez externího kapitálu. Tento model ukazuje silnou tržní pozici a udržitelný byznys v tech sektoře.",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSlljRi1pNlFHZnFGaXA2cHR1OG54eW8wRVJYNHB0MDhjdW00a3JrR0UtOG5HWUxTNHA4cXhjYUZCZ0lPeEdJVHBQZ2pWdjN6Y2V3aDM2ZXM4SnJrT0pNTWdwX0R3TDljVTR2WV9lRS1ZaHFGd3ZPcWhxUGt4RWMtejdfQXRDX3BLVnd4NTBQSWhyWnJHTmc?oc=5",
+        "timestamp": "2026-12-17T09:59:04",
+        "timestamp_display": "17. 12. 2026 09:59",
         "is_new": false
     },
     {
