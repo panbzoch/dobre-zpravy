@@ -1,12 +1,102 @@
 [
     {
+        "category": "Byznys",
+        "title": "Orlen prodá síť boxů Poště za miliardy",
+        "summary": "Orlen se rozhodl prodeji své sítě devíti tisíc výdejních boxů polské Poště. Transakce v řádu miliard korun mu umožní soustředit se na energii a raffinérství, zatímco Pošta posílí logistickou páteř pro rostoucí e-commerce.",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjFoZjJqWVhOdWh2RWMycHJJMk9TdWJ0aVZLOExCOTBXTFBTdk5KMHl4d2lROFdpRWRYU3B2azBwOHlSTlNfam5XQWJxcDJlLXlYY2ptdVhRTGdlYjEtRmt3ODJpd1dYeTV4NXBELXJaR0JBbHlQeDFaeHdvZnZobi1DZS1rUlJaUkR4ajZrcFpXTUtpZlAzQk5KZXJ2d25YZWNPTW8zOE1tWUFTQTEwakxZLUVkdw?oc=5",
+        "timestamp": "2026-12-22T11:25:00",
+        "timestamp_display": "22. 12. 2026 11:25",
+        "is_new": true
+    },
+    {
+        "category": "Společnost",
+        "title": "Opravená přehrada chrání Brušperk před povodněmi",
+        "summary": "Město investovalo 80 milionů korun do opravy přehrady, která nyní spolehlivě chrání obyvatele před povodními. Z bezpečnostních důvodů se však v areálu už neobnoví koupaliště.",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZHF6Wnc5S1BIbWpKZjNMeC1aWkt6TlZycDJOSFV3TWlEUzN0UkxnZEZaTWxnXzdRNXdYS1dhQUJwRHBlWlVLQ0MyQThORTR1TkZleGthYW9HRnlxMFdlWDNmYXFpYUVtdEpaZEJlaGx1UzBRSGl0RWtZN1JiRXVZVk9vMnh4b3hEMzBSWHd1MTliSTlPdHprb3hzb0ZxWEFpVmZBVGtNMEtVYTRFWWpCd2hENW5TaFhmNWZNbDRqeDQzbFpxUW1tTlB5OXk?oc=5",
+        "timestamp": "2026-12-22T07:33:00",
+        "timestamp_display": "22. 12. 2026 07:33",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "Starship absolvoval první část klíčového testu",
+        "summary": "SpaceX úspěšně dokončil první fázi náročného zkušebního letu rakety Starship. Tento pokrok představuje důležitý krok směrem k historickému úspěchu v rozvoji plně znovupoužitelného kosmického dopravního systému pro mise na Měsíc a Mars.",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdUlhZjJqcm45OUtzUUt1NE5BT3NMa3NCQ3FpSmRYT05DM0U3VWNuZFNwWHdxS2NjcXI5ZjZyUXBTVnF2VWIxNk5OeHBMdzNOcUZmaHBMRmhPTTRFUU55WDdub1ZxMnJOV2FhSG0wZ0p6Mi1rXzJ4MWs0emdLRkZSREYtTDJZVFpVal8tWGJpR3gwUkp6ZGJtZW1idTY2SlI1dUtWY2RMeC1lQXI2aVBrZjFYSVlIVVk5ZDd0clpoQzFTNkhUNktGU0hZNzQtQnFlSGZEd1BZaw?oc=5",
+        "timestamp": "2026-12-22T06:30:00",
+        "timestamp_display": "22. 12. 2026 06:30",
+        "is_new": true
+    },
+    {
+        "category": "Společnost",
+        "title": "Youth klub v Brně pomáhá mladým Ukrajincům",
+        "summary": "Brněnský Youth klub vytváří bezpečný prostor pro mladé uprchlíky z Ukrajiny, kde sdílejí příběhy a budují vztahy. Cílem je překonat traumy, předcházet izolaci a xenofobii a nabídnout jim podporu při začleňování do české společnosti.",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMHBqS0hZbzV6NTc5Z1pkeFY2bF9DX0pxRVZKOTlyYVFYemoybF8zR2ZHSlhJZzdwRURvOFNqUy1kUzlNNHFmdWxwTUo0V2RRMEVIbnRkdmNGWWxnV0NUM2UwY19wZHdkelJkRmhURGJoRWpJSk5mNnF6VmNvaEZwa1lxd0ZaT0g0N0FvZGtnT3NuQmlVc05GNlA5dy1BMVRNTWVIX2hSN2xJV0JmR2ZPb2hYRDVPaEsyT251NjU0Ynd5Mnc?oc=5",
+        "timestamp": "2026-12-22T06:18:00",
+        "timestamp_display": "22. 12. 2026 06:18",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "Správa železnic vybrala projektanty trati Plzeň – jih Čech",
+        "summary": "Správa železnic oznámila výběr projektantů pro modernizaci trati z Plzně do jihočeských Veselí nad Lužnicí. Po dokončení stavby budou vlaky na úseku dosahovat rychlost až 160 km/h, což výrazně zkrátí dobu cestování a zlepší dostupnost regionu.",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYmF4ZWltZHZlWncyT3Bqb1lBaDZndGpkM2F3eW5kcEVCaHZJdFJVUlh5MmRHU2dHdGU5X0F1MEdxMWZiQUJtOEhxX1REQ2FxTnFyZ1g3ZjZ0SV9nRVFBXzFvZDc0MV9CdEVKaGFyZmpYQkZCN3Rqel9ySFl5S09scUZzVktHZlZhLUtaRnVKbWtua01tNUVJemVQR1FyRXlMQXZldUJpaFNuc1VrSVBqb2lrZC05eFRrMmJNbUYxZHY2b2s?oc=5",
+        "timestamp": "2026-12-22T04:05:00",
+        "timestamp_display": "22. 12. 2026 04:05",
+        "is_new": true
+    },
+    {
+        "category": "Společnost",
+        "title": "Nemocnice Dvůr Králové zmodernizovala stravování za 42 milionů",
+        "summary": "Nemocnice ve Dvoře Králové dokončila rekonstrukci stravovacího provozu za 42 milionů korun. Investice zlepší kvalitu jídla pro pacienty i zaměstnance a modernizuje kuchyňské technologie.",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR1V3c1VWQV82SXlpTl9ESTVieDZyQ2VIWllEMmdOUWZyWkNXVV96dXdGcGtlOWJGUE1ram10alFOM2Jja0ZwQUItVkprSUtTaHloRklKajQyT0hTRG16dGJwTFN3X1hjb1E2dDBnNVowdVQ4LVBJUDZhaG9vbzMtbzQtREV3ZHN0TXBuMk1fTmFfRmFCTEVQc1QzUmQtYUVzM1N0N1lIdVI3blpXcm0wUzZTaVpLRm1CLXIxaXhIVUVoc2xndW92QVlmb3U?oc=5",
+        "timestamp": "2026-12-21T19:08:00",
+        "timestamp_display": "21. 12. 2026 19:08",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Wellness investice zvyšují ziskovost hotelů ve Špindleruvi",
+        "summary": "Článek z magazínu Forbes Česko analyzuje strategii investic do wellness center jako klíč k maximalizaci ziskovosti hotelových podniků. Ukazuje, jak proměnit ubytovací kapacitu v jednu z nejvýdělečnějších adres v regionu Špindlerůva Mlýna díky zaměření na zdraví a relaxaci.",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV3VzTl9GSENaaUVoS196MzI3dkh2SWs1dXdtdzJUdTZEX2JEbTA1S3lSajk4ckJsMmVxVjFZWk1fVTFjVWhNMjgwMUFqSi1pTnRkZE9DbFhaOTJLMWQzeFNIYW9hcTZWVVp5MGVKVVZ0eWdnbWRud3lnSUdwY2ZxOW14Y05tb2Z3WVlzc0dMVWZLMmhKc2ZEMWtLSQ?oc=5",
+        "timestamp": "2026-12-21T07:10:17",
+        "timestamp_display": "21. 12. 2026 07:10",
+        "is_new": true
+    },
+    {
+        "category": "Společnost",
+        "title": "Rožnov staví rekordní dřevěné kulturní centrum",
+        "summary": "Rožnov pod Radhoštěm realizuje největší investici své historie. Vzniká moderní kulturní centrum v dřevostavbě, které posílí kulturní život regionu a ukazuje směřování k udržitelné architektuře ve veřejných zakázkách.",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcDNpck5Td1pjY0JFR1ZmeWtibUp5OG11M2RpZDVwdUV2aEx1cU9qMnNCQWNpRUZfS3JlRGtLQ2NWNkxucWdTN2lmQ0ExSGZUWk5JZmJIWWZlUmk4V1d5QTdwTXkwMWZNLTZvWE5LaHB4SVB3WXZjWlRpTmI3QUh4enpWVWQwMU1Ka2d5ZHBhRWdQQndIVFg2TERaS0FqRktDNUczQkNxZDI0Z2ItV0RmRldNOGdnM3AzTWdCdjMzeHZuMURa?oc=5",
+        "timestamp": "2026-12-21T04:35:00",
+        "timestamp_display": "21. 12. 2026 04:35",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "AI pomůže lékařům najít onkologické snímky",
+        "summary": "Vítězný projekt hackathonu Rakathon využívá umělou inteligenci k rychlejšímu a přesnějšímu vyhledávání snímků onkologických pacientů. Nástroj zefektivňuje práci lékařů a urychluje diagnózu rakoviny.",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWFZlVUFkbk9NanlzQzJLN0dKMUlJMzR0bmlIYmVSd3E4M0dOTnBjay1DQnIzbHAyYVNYclM5dURKTGZVdF9XdjNrZ1NyZEs4bWF1WUhzYUhuNVFjME9kNDJvckZ4SkVEMG1FMFhkTzY0MldEQ01wODdhQjUzRmtwUDlBYThUSzR5X0lMZnhxXy1ieWNKcklhanZ0V3dsMndoZTZxUzlMNzRvUjVFNzF5RkdoNmNuX1IyZ1I0VFplNmQtWWVrUmRoaHZrb29uUUZPUUk5U3hEQkRlX1psUmc?oc=5",
+        "timestamp": "2026-12-19T23:10:00",
+        "timestamp_display": "19. 12. 2026 23:10",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "KB, Upvest a RSJ spouštějí investice do Westfield Černý Most",
+        "summary": "Komercní banka společně s investičními platformami Upvest a RSJ Capital přichází s novou příležitostí investovat do nákupního centra Westfield Černý Most. Nabídka otevírá dveře malým investorům k participaci na vlastnictví klíčového pražského obchodního majetku.",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMmZ4S0I5SGpNRVZhWmd1RHpEZmdiNjBsQlZ2NlhXbDR2UEpIb3RQcnNSMnNwSENxQW80cWNqalRJV09xQ2g1c2FsNXg4Y05iUTBuXzRhb3puU0w5dFN0VG9qSjlhNGFXR1l1ZlB2LVcyZ081cy1fNzdsUnpoRUhQZERvYzNuTjZCdVdvdVNOYTgyTkFwWHBWZVY5TEt6MzFVcy1WM282TmJINHBmeG0zdUg2WVFVODJXSEY0dVliSDd4cEppU0xmcE54RjBpMENtemJBb0xFT0JrUQ?oc=5",
+        "timestamp": "2026-11-18T08:00:00",
+        "timestamp_display": "18. 11. 2026 08:00",
+        "is_new": true
+    },
+    {
         "category": "Společnost",
         "title": "Děti z Moravské Třebové rozveselily rodiče vánočním programem a jarmarkem",
         "summary": "Žáci základní školy v Moravské Třebové připravili rodičům bohatý adventní program plný koled a divadelních výstupů. Součástí akce byl i benefiční jarmark s ručně vyrobenými dárky, jehož výtěžek pomůže škole i rodinám v potřebě.",
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZGRxc2pMNEx6UUpDZmR6QkhuRnJPa2NoNVRxaVJ4VlNwZTRTcmRIVEhkQ3VjTUVQTVNGU3oxRjAyT2FsdEtlanoxT0dNem9WbTd3eHFfa1hjUFppRXo5LUtmN2Q2VEJ4eU41bWljcmdEYU94SWZMSkhYQ2NUR3FnMmo2MWZNRVlZdWlYUjU0Y2J0S3Zwa1QxQkNTVFA5cVR6alZFM09GZFBhMjVxOHoyd2psOUstMzd0MVdlM3piRndLdkRQVkZDRg?oc=5",
         "timestamp": "2026-12-19T08:42:00",
         "timestamp_display": "19. 12. 2026 08:42",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Technologie",
@@ -15,25 +105,7 @@
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWnVVWEhWcU9Nek5zUWdXX1RKSGl3NjBiVGxpTWh3M0NoeWhDdXVfR1BVcWNNNnJYSWhmNk8ycl9jQV9IenVvRUNMaGEyMTE0ODhOVDhweTVQZV9tRjF2cHZiM0gxU2FKUkcxV1pNNTNMWHBUQmFyRVV4N3gxaXBrQTFCdzE5YkQtWUFOOWNmaXN2LUF0NGsyS0c5eUx6MVd6SlRlU3JXZXM1d21oUmlNNU5R?oc=5",
         "timestamp": "2026-12-18T19:00:32",
         "timestamp_display": "18. 12. 2026 19:00",
-        "is_new": true
-    },
-    {
-        "category": "Byznys",
-        "title": "Majitelé Slevomatu vybrali rekordních 7,4 miliardy",
-        "summary": "Zakladatelé Slevomatu úspěšně uzavřeli svůj první investiční fond výšky 7,4 miliardy korun. Kapitál přišel od nejbohatších českých rodin a bank, i když se původně setkali s odmítnutím zájemců. Jde o rekordní objem pro první fond v regionu.",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZmFNbFZzSHlFZjBROTFIRnJyUTU5Z1VtcHBxZHZ6XzZITzQ4UVc5NVo4YzVRZDJqcnY4cDhIVWEyQXM0X2Uxa0s1a20tenY1cVJ1bFJLekpHQ0c2S2l5bjRZMFVkSW51T0ZMMmVxc0JtbzhwQWxJeHJOOEhZODcxM0RMakUtdnFtYlZnZnFuUzhYNzNlbk5laG8zUUZHY09zQXFxclhSOWNxc21OWlNxbzlGalp5dw?oc=5",
-        "timestamp": "2026-12-17T05:21:17",
-        "timestamp_display": "17. 12. 2026 05:21",
-        "is_new": true
-    },
-    {
-        "category": "Medicína",
-        "title": "Čeští vědci vyvinuli nový léčivý kandidát na cholesterolu",
-        "summary": "Český vědecký tým vytvořil slibnou látku snižující cholesterol, která působí úplně novým mechanismem oproti stávajícím léčivům. Objev otevírá cestu k léčbě pacientů, u kterých současné terapie selhávají nebo vyvolávají nepříjemné vedlejší účinky.",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQak5WUWhWRUZmanJESlJnMEVHaEl0NFRxVlh3MG5zT1U5UUV2Q0hpcDVEUGVxUVZmRTY4RlJsbWJOTjNhaElmNTZJUDhlREN6YllXYUdmUW8wcHFLb2ZERDZKb3JlZmk0SXR0bkRacUNTeVR3Z3VhRkw0SlNabmlpSG5uc2JQaW9qVWJVblVudWZkeTV0bFRia09wRHRnem4wVlFkMVM3cGR3N0ZxM3hNMVJxNlJJMXp0TGYwVnBFcTFnTWJ1aTN0QUVEWWxDY2lCSGhtd2FtSUJxbTBnQm1Qd2E3My1WZlhRS3BjT2Fmcl9ZUURCczZMbkxCX0dEalU?oc=5",
-        "timestamp": "2026-12-13T20:21:00",
-        "timestamp_display": "13. 12. 2026 20:21",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -105,6 +177,15 @@
         "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQW05YklwaTJPa1VmRk9UcWRlbFRQRXphX3RNZTJBeWFiWU9HbGZYaU9xbkc1eVB5Sy15NEZTdkFyelMzUFNGR0RiTVVzcGRLZlB4eVlTTTNfYW96bkpycWtuZ05iRFdoaEZQekdpVFBEOUVVTXl3bEt5dFowbzhEajM2ZlhRZ3JORERFWnU4T193LXcxLXh1QlRCWUF4NG8zeHR1Z3NEZmhBRmJPRlpxcjJBX1JIQnlVb24tdlhVb2o2cDh2S2JNODRFZjg1OXpfSVB3eTJHaEI?oc=5",
         "timestamp": "2026-12-17T06:46:00",
         "timestamp_display": "17. 12. 2026 06:46",
+        "is_new": false
+    },
+    {
+        "category": "Byznys",
+        "title": "Majitelé Slevomatu vybrali rekordních 7,4 miliardy",
+        "summary": "Zakladatelé Slevomatu úspěšně uzavřeli svůj první investiční fond výšky 7,4 miliardy korun. Kapitál přišel od nejbohatších českých rodin a bank, i když se původně setkali s odmítnutím zájemců. Jde o rekordní objem pro první fond v regionu.",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZmFNbFZzSHlFZjBROTFIRnJyUTU5Z1VtcHBxZHZ6XzZITzQ4UVc5NVo4YzVRZDJqcnY4cDhIVWEyQXM0X2Uxa0s1a20tenY1cVJ1bFJLekpHQ0c2S2l5bjRZMFVkSW51T0ZMMmVxc0JtbzhwQWxJeHJOOEhZODcxM0RMakUtdnFtYlZnZnFuUzhYNzNlbk5laG8zUUZHY09zQXFxclhSOWNxc21OWlNxbzlGalp5dw?oc=5",
+        "timestamp": "2026-12-17T05:21:17",
+        "timestamp_display": "17. 12. 2026 05:21",
         "is_new": false
     },
     {
@@ -267,6 +348,15 @@
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeXUtVWJNUkZIVTB5WUVOXzZtcUFoWG5rMTc0UVY1V3FzSElxUmU5LWpvb3NfeE5vQmRjb3N0Uk5xOXhBdmJvWW5vVXJ0Zl95Zlp1WW9rUWxORTNJZE1tODVVQy1hTXdXU0YxS3dPNkRiTXpkVHF4cmVMWmpHMHhmcHY2bElQR2VUdjFDcjFQZmNOOTBFTmY0Vk4yRVRjVGxHVVBPLQ?oc=5",
         "timestamp": "2026-12-14T05:06:33",
         "timestamp_display": "14. 12. 2026 05:06",
+        "is_new": false
+    },
+    {
+        "category": "Medicína",
+        "title": "Čeští vědci vyvinuli nový léčivý kandidát na cholesterolu",
+        "summary": "Český vědecký tým vytvořil slibnou látku snižující cholesterol, která působí úplně novým mechanismem oproti stávajícím léčivům. Objev otevírá cestu k léčbě pacientů, u kterých současné terapie selhávají nebo vyvolávají nepříjemné vedlejší účinky.",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQak5WUWhWRUZmanJESlJnMEVHaEl0NFRxVlh3MG5zT1U5UUV2Q0hpcDVEUGVxUVZmRTY4RlJsbWJOTjNhaElmNTZJUDhlREN6YllXYUdmUW8wcHFLb2ZERDZKb3JlZmk0SXR0bkRacUNTeVR3Z3VhRkw0SlNabmlpSG5uc2JQaW9qVWJVblVudWZkeTV0bFRia09wRHRnem4wVlFkMVM3cGR3N0ZxM3hNMVJxNlJJMXp0TGYwVnBFcTFnTWJ1aTN0QUVEWWxDY2lCSGhtd2FtSUJxbTBnQm1Qd2E3My1WZlhRS3BjT2Fmcl9ZUURCczZMbkxCX0dEalU?oc=5",
+        "timestamp": "2026-12-13T20:21:00",
+        "timestamp_display": "13. 12. 2026 20:21",
         "is_new": false
     },
     {
