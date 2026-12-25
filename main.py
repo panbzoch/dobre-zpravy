@@ -16,11 +16,11 @@ OUTPUT_FILE = "index.html"
 TEMPLATE_FILE = "template.html"
 DELAY_SECONDS = 3.5  # free modely na OpenRouteru: max 20 požadavků/min
 
-# Pouze :free modely => vždy zdarma. OpenRouter dovolí max 3 modely v poli "models"
+# Pouze bezplatné modely a router openrouter/free. Pole "models" má nejvýše 3 položky.
 # (při nedostupnosti prvního automaticky zkusí další).
 OPENROUTER_MODELS = [m.strip() for m in os.getenv(
     "OPENROUTER_MODELS",
-    "baidu/ernie-5.5-flash-preview:free,google/gemma-4-31b-it:free,nvidia/nemotron-3-ultra-550b-a55b:free",
+    "liquid/lfm-3-1.7b:free,openrouter/free",
 ).split(",") if m.strip()][:3]
 MAX_ATTEMPTS = 3          # pokusy na jeden článek
 FATAL_HTTP_CODES = ("401", "402", "403")  # špatný klíč / kredit / zákaz -> run musí selhat
@@ -133,7 +133,7 @@ def analyze_article_with_ai(title, description, link):
             chat_completion = client.chat.completions.create(
                 messages=messages,
                 model=OPENROUTER_MODELS[0],
-                extra_body={"models": OPENROUTER_MODELS},  # fallback jen mezi :free modely
+                extra_body={"models": OPENROUTER_MODELS},  # fallback jen mezi bezplatnými modely
                 temperature=0.1,
             )
             text = (chat_completion.choices[0].message.content or "").strip()
