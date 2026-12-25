@@ -1,3 +1,6 @@
+from concurrent.futures import ThreadPoolExecutor
+import subprocess
+import sys
 import os
 import time
 
@@ -20,9 +23,8 @@ messages = [
         "ODKAZ: https://example.com/solarni-clanek"
     )},
 ]
-models = ["google/gemma-4-31b-it:free","nvidia/nemotron-3-ultra-550b-a55b:free","google/gemma-4-26b-a4b-it:free","nvidia/nemotron-3.5-lightning:free","z-ai/glm-5.3:free","openrouter/free"]
-passed = 0
-for model in models:
+
+def probe(model):
     started = time.monotonic()
     try:
         response = client.chat.completions.create(
@@ -33,12 +35,29 @@ for model in models:
         )
         answer = (response.choices[0].message.content or "").strip()
         valid = all(label in answer for label in ("KATEGORIE:", "TITULEK:", "SHRNUTÍ:"))
-        passed += int(valid)
         print(f"PROBE {model} HTTP 200 valid={valid} served={response.model} seconds={time.monotonic() - started:.1f}", flush=True)
+        return 0 if valid else 1
     except APIStatusError as error:
-        print(f"PROBE {model} HTTP {error.status_code} {error.message[:220]}", flush=True)
+        print(f"PROBE {model} HTTP {error.status_code}", flush=True)
     except Exception as error:
         print(f"PROBE {model} {type(error).__name__}", flush=True)
-    time.sleep(3.5)
+    return 1
+
+
+def run_probe(model):
+    try:
+        return subprocess.run([sys.executable, __file__, model], timeout=45).returncode
+    except subprocess.TimeoutExpired:
+        print(f"PROBE {model} timeout after 45 seconds", flush=True)
+        return 1
+
+
+if len(sys.argv) > 1:
+    raise SystemExit(probe(sys.argv[1]))
+
+models = ["nvidia/nemotron-3.5-lightning:free","z-ai/glm-5.3:free","openrouter/free","liquid/lfm-3-1.7b:free","nvidia/nemotron-3.5-super-vl:free","prime-intellect/intellect-4:free"]
+with ThreadPoolExecutor(max_workers=3) as executor:
+    results = list(executor.map(run_probe, models))
+passed = results.count(0)
 print(f"PROBE passed={passed}/{len(models)}", flush=True)
 raise SystemExit(0 if passed else 1)
