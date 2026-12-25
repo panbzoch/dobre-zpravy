@@ -20,7 +20,7 @@ DELAY_SECONDS = 3.5  # free modely na OpenRouteru: max 20 požadavků/min
 # (při nedostupnosti prvního automaticky zkusí další).
 OPENROUTER_MODELS = [m.strip() for m in os.getenv(
     "OPENROUTER_MODELS",
-    "liquid/lfm-3-1.7b:free,openrouter/free",
+    "nvidia/nemotron-3.5-super-vl:free",
 ).split(",") if m.strip()][:3]
 MAX_ATTEMPTS = 3          # pokusy na jeden článek
 FATAL_HTTP_CODES = ("401", "402", "403")  # špatný klíč / kredit / zákaz -> run musí selhat
