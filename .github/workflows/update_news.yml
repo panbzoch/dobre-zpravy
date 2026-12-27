@@ -2,7 +2,7 @@ name: Denní aktualizace zpráv
 
 on:
   schedule:
-    - cron: '0 5 * * *' # Spustí se v 5:00 UTC (cca 6:00 nebo 7:00 našeho času)
+    - cron: '17 5 * * *' # Spustí se v 5:17 UTC (mimo celou hodinu kvůli frontě na GitHub Actions)
   workflow_dispatch: # Umožní ti to spustit i ručně tlačítkem
 
 permissions:

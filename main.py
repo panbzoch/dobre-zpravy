@@ -1,5 +1,8 @@
 import feedparser
+import gzip
+import urllib.error
 import urllib.parse
+import urllib.request
 from openai import OpenAI
 import time
 import os
@@ -210,6 +213,60 @@ def generate_html_from_template(articles):
         f.write(output_html)
     print(f"\n✅ Web vygenerován: {os.path.abspath(OUTPUT_FILE)}")
 
+RSS_MAX_ATTEMPTS = 3
+RSS_TIMEOUT_SECONDS = 30
+
+def fetch_rss_feed(url):
+    """Stáhne a naparsuje RSS feed s retry, timeoutem a diagnostickým logováním."""
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+            "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        ),
+        "Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+        "Accept-Language": "cs-CZ,cs;q=0.9",
+    }
+    last_error = "neznámá chyba"
+    for attempt in range(RSS_MAX_ATTEMPTS):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=RSS_TIMEOUT_SECONDS) as resp:
+                status = resp.status
+                final_url = resp.geturl()
+                content_type = resp.headers.get("Content-Type", "?")
+                encoding = resp.headers.get("Content-Encoding", "").lower()
+                raw = resp.read()
+            if encoding == "gzip":
+                raw = gzip.decompress(raw)
+
+            feed = feedparser.parse(raw)
+            bozo_exc = getattr(feed, "bozo_exception", None)
+            print(
+                f"   RSS pokus {attempt + 1}/{RSS_MAX_ATTEMPTS}: "
+                f"HTTP {status}, {len(raw)} B, {content_type}, "
+                f"entries={len(feed.entries)}, bozo={feed.bozo}"
+                + (f" ({bozo_exc})" if bozo_exc else "")
+            )
+            if final_url != url:
+                print(f"   (Finální URL po přesměrování: {final_url})")
+
+            if feed.entries:
+                return feed
+            last_error = f"RSS vrátil 0 položek (HTTP {status}, {content_type}, finální URL: {final_url})"
+        except urllib.error.HTTPError as e:
+            last_error = f"HTTP {e.code} {e.reason}"
+            print(f"   ⚠️ RSS pokus {attempt + 1}/{RSS_MAX_ATTEMPTS} selhal: {last_error}")
+        except Exception as e:
+            last_error = f"{type(e).__name__}: {e}"
+            print(f"   ⚠️ RSS pokus {attempt + 1}/{RSS_MAX_ATTEMPTS} selhal: {last_error}")
+
+        if attempt < RSS_MAX_ATTEMPTS - 1:
+            wait = 5 * (attempt + 1)
+            print(f"   ⏳ Zkusím RSS znovu za {wait} s...")
+            time.sleep(wait)
+
+    raise SystemExit(f"❌ Nepodařilo se načíst RSS feed po {RSS_MAX_ATTEMPTS} pokusech: {last_error}")
+
 # --- HLAVNÍ LOGIKA ---
 
 base_query = '(site:e15.cz OR site:ceskenoviny.cz OR site:vtm.zive.cz OR site:irozhlas.cz OR site:cc.cz OR site:forbes.cz) AND (úspěch OR investice OR "nová továrna" OR vynález OR startup OR vědci OR lék) -krimi -soud'
@@ -223,11 +280,14 @@ existing_links = get_existing_links(db_articles)
 print(f"   Máme v paměti {len(db_articles)} starších článků.")
 
 print("📡 Stahuji RSS feed...")
-feed = feedparser.parse(rss_url)
+feed = fetch_rss_feed(rss_url)
 print(f"   Ve feedu je {len(feed.entries)} článků ke kontrole.")
 print("-" * 50)
 
 processed_count = 0
+dup_count = 0
+filtered_count = 0
+ai_checked_count = 0
 new_articles_count = 0
 
 try:
@@ -247,14 +307,17 @@ try:
         if link in existing_links:
             # print(f"   (Známé) {original_title[:30]}...") # Odkomentuj pro debug
             processed_count += 1
+            dup_count += 1
             continue # Přeskakujeme, už to máme
 
         # PYTHON FILTR
         if not is_worth_checking(original_title):
             processed_count += 1
+            filtered_count += 1
             continue 
 
         processed_count += 1
+        ai_checked_count += 1
         
         # AI ANALÝZA (pouze pokud prošlo všemi filtry)
         if processed_count > 1:
@@ -299,6 +362,10 @@ finally:
     else:
         print("ℹ️ Žádné nové články – database.json ani index.html neměním.")
 
-    print(f"📊 Nové články: {new_articles_count}, selhání AI: {ai_failures}")
+    print(
+        f"📊 Prohledáno: {processed_count} "
+        f"(duplicity: {dup_count}, filtr: {filtered_count}, AI: {ai_checked_count}), "
+        f"nové články: {new_articles_count}, selhání AI: {ai_failures}"
+    )
     if ai_failures >= MAX_AI_FAILURES and ai_failures >= new_articles_count:
         raise SystemExit(f"❌ AI selhala u {ai_failures} článků – run označuji jako neúspěšný.")
