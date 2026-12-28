@@ -1,12 +1,102 @@
 [
     {
         "category": "Byznys",
+        "title": "Fidurock rozšiřuje fond o 48 brněnských bytů",
+        "summary": "Realitní fond Fidurock rozšiřuje své portfolio o dalších 48 bytů v Brně. Zpráva přichází v době, když nájemné v moravské metropoli rostlo rychleji než v Praze. Informace o expanzi fondu přinesl server E15.cz.",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObFk2Z0M1RHhEQ2hQeXRVNE1JQTNFU0VhdXhOUjFtQTdCZmc5TkpBTzhsVm9LNW9SSE81LXBfWVBEb1lrbjVJbVNaNE5wQnlJN2M5ZE1WTDZMZjBfUHdTQzZNNFlrcjRvX1E4SDBoQWdrbTVWTkQwZlB4QWVkN1VGd2d2RnVlUUkySkRtSFFSWUIxUDFOd0FrTUtBVGVBdVRNd3JXQ2pIZGdsTkpEWDZiZl95SlVVZG55ZXBHMlY5X1pwSVpnTVRxSkZIaGRPbkdE?oc=5",
+        "timestamp": "2026-12-28T11:26:00",
+        "timestamp_display": "28. 12. 2026 11:26",
+        "is_new": true
+    },
+    {
+        "category": "Společnost",
+        "title": "Olomoucký kraj staví urgenty a hvězdárnu",
+        "summary": "Olomoucký kraj plánuje příští rok zahájit stavbu urgentů a hvězdárny. Celkové investice by měly dosáhnout téměř čtyř miliard korun. Projekty mají zlepšit zdravotní péči a rozvíjet vědu a vzdělávání v regionu.",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTREVVZscVAwem9UU0tUUGcwV2Z4eFY5aHdVLTdYeWoyT2c5aTUtSnZKS2RNLTFVR1dLbTRBcGtPU0pLUjB6VXAybzROMlJodWlaWUdYcW1acldlZEFIWnJ0VHVCZWdTVnBpVjJPYXZxeTVtUlpmNkxHOVFEMEVnWVJua0VwVnFWRGgyakNGemh2TW5oRDlLZ2ZHNldnUk1rNGhYNDVGQlpxSE5jMWVobFhNLVNaVTB3WnFVazJXRHpDY2xsQjIyclBEUi0?oc=5",
+        "timestamp": "2026-12-28T10:45:00",
+        "timestamp_display": "28. 12. 2026 10:45",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Začněte investovat co nejdříve, radí experti",
+        "summary": "Podle expertů ze společnosti VIG Asset Management je klíčem k úspěšnému investování včasný začátek. Článek na Forbes Česko nabízí obecné rady, kam směřovat finance a proč není vhodné s investováním otálet. Zdůrazňuje důležitost času při budování majetku.",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSG1WQUtrcmEyTWs3LWQ4aGhiMG9tQUkxX3BJak9NVDYwUHdkT0otTllrZDBJQTZRd3o1V0hvNWM1dnNqa3FvRUhkLWFKZDVNbnU4SktZOTdIblQtUXNhU1Znc2FUVUlCS3JHNWQxbUFQUFMyVTVZWjcxY1dEZGU1SG5GS2RoRlpjcTZKZGlfNDlTQTlrSjYzT1FvQUJLQ0JQWnRsZw?oc=5",
+        "timestamp": "2026-12-28T07:21:12",
+        "timestamp_display": "28. 12. 2026 07:21",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Z teologie do IT: řídí tržiště s 115tisíci",
+        "summary": "Příběh ženy, která studovala teologii a později se přesunula do oboru IT. Před čtyřicítkou změnila kariéru a nyní vede tržiště s 115 tisíci agentů. Jedná se o úspěšný příklad přechodu z jiného oboru do technologického byznysu.",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYTBOeUN4WjdvLWp0MzNrSE5SOXVRMXBPOTZ6V0lrUmkxeEdiZWVEd3BjVVRZaU10QTE5Mkl0aFJHbFJGNWJ1UjJlVlFlem9BdFlOM1I2UUt2MC1vZGg5bGlieWdyWEYydzkwcTlJVEVYdTl4aUFSMHBOeDB4SHlNNGx3UEFWQk1yX2hIT255Z1REMGc1QkNzMm1tRGpLTWlPREVrRHBGVmI4UUdMejYwVTBpakxYeWNvQ3RjZk93?oc=5",
+        "timestamp": "2026-12-28T05:12:34",
+        "timestamp_display": "28. 12. 2026 05:12",
+        "is_new": true
+    },
+    {
+        "category": "Medicína",
+        "title": "Střevní bakterie ovlivňují výživu i imunitu",
+        "summary": "Zpráva se zabývá vlivem střevních bakterií na lidskou výživu. Tyto mikroorganismy ovlivňují vstřebávání živin a fungování imunitního systému. Článek na iROZHLAS přibližuje, jak bakterie v trávicím traktu „udávají tempo“ naší stravě a zdraví.",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdkhRSkJNYklVYl92a3BNM2NrblA2OFhqM3d5THdSMGpkTzdySFRSdHNRZ3VuZUdwYThKb1U3V2N4dzZKcjhCVDl3Qmc1bHBaUEVJQURHMTJsM3ZqX0c5eWVCLW9IVlBQWFdORlB1aHFFS05sUUJiOV8ydWVJQlZWTWlxb00tQXMyLUhNUXJYTU5mS0pESTdEYlVwNzRXTW44QmRZeGpOVHlHaG9VQUFzbGJNTTBsVHhRNTRYVWtFcVRjQXhIWUtIWGsxbDN2Y2hXdVJDZThR?oc=5",
+        "timestamp": "2026-12-27T21:31:00",
+        "timestamp_display": "27. 12. 2026 21:31",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Bratři z knoflíků v žlabu oblékají svět",
+        "summary": "Příběh bratrů, kteří začali se špinavými knoflíky ze žlabu a dnes jejich město obléká miliardy lidí po celém světě. Forbes Česko popisuje jejich podnikatelský úspěch a růst oděvního byznysu z nečekaného začátku.",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObWw1MFd6T29oRnZKSGJyZldiX1pGSkxmVW8zWVlnNGt1MW0wZVFHUlNUOXBQd2hqakdnWE9XWXR5Q2hISUxhTEpXOV9Pa3h6RkJWcUw2clNFdGdWcUR4enJnU1VvcHNqa2pnVmpTVDRPRXFZRzk0ZTVJR1NOU1VaMWZMbXlrbHFmcVR3cV9GdGxEeGREQlRudS1GTHN0Q3M?oc=5",
+        "timestamp": "2026-12-27T20:18:46",
+        "timestamp_display": "27. 12. 2026 20:18",
+        "is_new": true
+    },
+    {
+        "category": "Společnost",
+        "title": "Obnova hospodářského dvora u zámku Zákupy pokračuje",
+        "summary": "U zámku Zákupy pokračuje obnova hospodářského dvora. Západní křídlo objektu bude po dokončení sloužit jako depozitář. Zpráva informuje o pokračování prací na obnově historického areálu, avšak neuvádí konkrétní termín dokončení ani výši investic.",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRHJCd09ZRXV2Y0VEN3d0RFJReTRwTjh4aDE4Qi14YTl4b2tXeFl4bFR4TGtyY1lWLW1WQjJOeFpqYkVPRERRNHI4TU9ZdXZ2WG43SFRPbVM4Um9yRGFZZGhqTlIwU09JeGc5bkFYMElaeGpmWE5nb0hFR3lKNWJCVEIyb002Y1czeDNPTHZVTWNMZEg3SkRFRDlXUWQyeXFtbk9tUlhWU3c4Z05aT056dHVFZ3RKVHNCMTN4am1nYWdkYTF3NHRfY0dQUQ?oc=5",
+        "timestamp": "2026-12-27T12:10:00",
+        "timestamp_display": "27. 12. 2026 12:10",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "CPI stahuje akcie z burzy za tři miliardy",
+        "summary": "Společnost CPI může stáhnout své akcie z burzy a ukončit veřejné obchodování na akciovém trhu. Za tento krok zaplatí tři miliardy. Informaci o možném odchodu z trhu přináší Forbes Česko.",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUY4ZHd0OFlEV01lVHUzU3IyV2xyUDFSandFOUFsUllwRFJMWWdjTXFFQUtJNTlmOXJrVGFqc0xOMUdyNUgwSTJ1M0dvMlAxUmMtbW8zSEtMRkp6bmNNRm80Z2wxV2dXMTlPWTRkMlcwUElqVWsxTUo3N21SUTh2NXRrcmN0emg0VUo1b2U2d21lM2ZITGc?oc=5",
+        "timestamp": "2026-12-26T17:53:48",
+        "timestamp_display": "26. 12. 2026 17:53",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "České pražírny posbíraly medaile v Bordeaux",
+        "summary": "České regionální pražírny uspěly v mezinárodní soutěži ve francouzském Bordeaux a posbíraly medaile. Výsledek potvrzuje rostoucí kvalitu české kávy a pozici Česka jako kávové velmoci. Zpráva o úspěchu přináší server E15.cz.",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnlYOFdtNDZaTHdGZW1hR0pCa2cwWWs1TTNiQ3MxWFhVMjRzUlNXZkZFWjlnTXhjbkR3N1hBeTNLTlpsUWhhY2M5dVVkczNqak9NMGg1VERubm5ZX1Noa1c5bmhKV3U0a3BtTjEwSkJuaHlqMFJuZFNSWnNBTGJvOThOZ2Q4WXNQSnVwMlp2cGJ1OHBPdzJsbEx0WV9NVEtlQnBMVFNveGFwRnZBaTV0enBkUWtPTThm?oc=5",
+        "timestamp": "2026-12-25T04:30:00",
+        "timestamp_display": "25. 12. 2026 04:30",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "Evropa má nadějné technologie pro AI díky Čechům",
+        "summary": "Evropa disponuje nadějnými technologiemi pro umělou inteligenci, přičemž k rozvoji tohoto odvětví přispívají i Češi. Titulní otázka poukazuje na skepticismus k výrokům Macrona a vedení EU v kontextu soutěže v oblasti AI.",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX3NCcHo4eU5EeDd4cG4tdlNwczFVM2tSbDBRSTZyY2JKbE90U1QyM1RSNExKaWlkal9tbndmTDBMOGFqRy15SHBDRURITWNFUTBJMEdjbmhhdzR0QjVHZ3d4cGgzM09MeFVCZFZrSWRYM05GR2hfYUtGNHpkZnBvS2FUWkpCQjRFc2t6aHNkVnpNaEprQzBXQTZxYmRRMm9uSjE0Sk0wamhOTUlBc0NLZWFucjAxNEp3dVJCRENuc21JVHI3TVZfeFZWRk1TejF3dDA1Rw?oc=5",
+        "timestamp": "2026-12-22T16:00:00",
+        "timestamp_display": "22. 12. 2026 16:00",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
         "title": "Trigema probouzí Rokytnici, plánuje největší skiareál",
         "summary": "Společnost Trigema spojená se jménem Soural rozvíjí lokalitu Rokytnice. Cílem je vytvořit největší skiareál v České republice. Zpráva popisuje probouzení tohoto horského střediska a jeho směřování k významnému rekreačnímu projektu. Jde o investiční záměr, který má oživit danou lokalitu a přinést nový rozvoj.",
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYzk0cEh2SzVTM01TbERxMkVUSktCR0VDQm9pVW81LTgzSER6NjljTFJEZGlpMjlEZkpMVmU0bnI2c3lCczMzSTYzTlpPUmVXZjRPYUFpaXBWdUhfNThaMWpRYUk4S3FuLTVzWGRyYktsU2RXMExpaWo0ZTl0cGttWnZSSDRsNThUdUc2TjdmVjRPRkZwTUVoXzVSbDNIbTBHVUNWUTZ3aTBUQ3BTLU1LenBob2pCSTZ3LXJzSTBoeGotRVdGdzBBOGdHUGlNZw?oc=5",
         "timestamp": "2026-12-27T04:00:00",
         "timestamp_display": "27. 12. 2026 04:00",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Věda",
@@ -15,7 +105,7 @@
         "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNelFVNm95X3pNblh2bVJROGs2TmpBVkZiMkk1LUdVTDdMdG9rT1JLcG1ESGJOS2lya2J2S1NqalN6UXdHRjlCdjNZT0hJcFR2UHFueW1COHNzZjlzeVQzUzlkUHo5VHJlUVFfM0xfYnpqZU04TW1oc0lqRHVRZlZlYklidWlxTkVBSEs3X1JNYTZWX1BucmdfaFBjbGJzVVYzTFpKOHFMdGVTUGdFNG5mZEdaSTlwNHI4NlRieTNZSmRVVU5FdFk0WVJLaDZvSUxjZEpnek9LMF8wb1RQSkk3NEFsOWZFN2Y4U2k3SHBhQXNHSWg1bGg1Zw?oc=5",
         "timestamp": "2026-12-26T15:15:56",
         "timestamp_display": "26. 12. 2026 15:15",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -24,7 +114,7 @@
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVU12eUdDR25ucXFlUzRnUnpRZ3JTa2FFeFF5T0V1YmRuUkhHM3N6aENZMkx3U0JjOTUyMDE1RUYtX1VhYUZUcUdvUWtobFl0TjFXdFZ1REZOc0pHNHZ4YzhsVTZiTFI5QS1BSVVYNEwzYWFLTTlOX0FrcWJqZWtfNGVhN1ZxZWZnVTctUmZFSllZX0llODNQZWxvT2h4cjdpOGlTTmlBOGdkNUp1WjlZbTNoUE04amplbXdZNG9EcjM?oc=5",
         "timestamp": "2026-12-26T14:57:53",
         "timestamp_display": "26. 12. 2026 14:57",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Věda",
@@ -33,7 +123,7 @@
         "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcDlIRkpSZkxTNjNrdFRhdkdwcXpFanhIeGpDV0JHV0ZneThtSzhWY2tJd2l2T25QY01lNktJZDhNdlRMblBOUFFVMGJaX2c3clg5UWwwTTFVWG1nY2poeUZfTEp3OWlpWlJhTWI4S0hHSDMwV3VzN3NSbHlPMXQ1YVQxMEI3OGJFV3ppZzVnblBxUmdXLXdDam90Z05wV21zOFZFU2FabmNLUWZSLUdQSEt1cnJLWk45TlBNeVRYQ3lSOXU4b0QwbGIzRTdnRnJmbGVPdmpyMUxWOERjMklEYzBjblRKdw?oc=5",
         "timestamp": "2026-12-26T14:45:00",
         "timestamp_display": "26. 12. 2026 14:45",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Společnost",
@@ -42,7 +132,7 @@
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZkJteFRkaWh0MWtXdkFfWG1UVjVwVy1mQXp3X0lhM2RzdVFXX3FNTXM1eFdtR1RYTnJaQzVrSWJGSG9GcmttZnQ1dWZLeVpTd2twQVc3YTA5dURkaGpOa2RSMkdiekdJSXd4SUFDV0UtS1JjSzlMUW1yZmFSN3lEcjQxNkpZRjBpM0FNNTNaWER3S0FQRkFBOHBpRDJrb1p3NHpncTlTYVlwTGJ3ZHVHX3FYSGtxcFQ1aWpTV3VYc3JDNWlpVTlPbHQtenhtYmpEWjVtaXV1MA?oc=5",
         "timestamp": "2026-12-26T11:49:00",
         "timestamp_display": "26. 12. 2026 11:49",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Společnost",
@@ -51,7 +141,7 @@
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX21GQ0VfOW5kb1A4TmRZLTBQYXN3VHUyVmd5UXloazh4WldWUU5WZEZBbldBSTc1YzhDZ1RoZ3FUWTdXenhzZUVralhZRWd3dGtINTJHQ3A0YWIwVjFScnJKRzBTUVlkc0JPblNHcXJGSDlEZFBKZjM0ZGJZOE91aXpvZUJvekpWOS0wLVRzZ2VQQmNCMXJuNXpzT0RXRkxJSWRzYWFvTHp0U0I4XzM0TXdCcllESS1rSmZETXhCZlR4cmtoV2dB?oc=5",
         "timestamp": "2026-12-26T10:29:00",
         "timestamp_display": "26. 12. 2026 10:29",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Technologie",
@@ -60,7 +150,7 @@
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUC1qWGdnRE1xdnEyMEtzUVprZVdMeW03RzJqeXhwekM4VnBpSUljMllTcnJiZE0wcmUtNXI0QUZrUFgtNS01R0FETVJBZGhja0wyejJzRWZFQjMxZlNKSk0tTlBTb2paMTNOUGpRemQ2cV9GWHdjRlAwdEVXUTIwQzRpeGVnRWZ6bjBhOXgxWlNRODhXMDZXaDlBUERxcmt1Yk9EVlBXU2RkbVJXX2VWZWpuRHBYWS1yWURtbndoTDBZX1VuLWZB?oc=5",
         "timestamp": "2026-12-26T07:35:00",
         "timestamp_display": "26. 12. 2026 07:35",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Věda",
@@ -69,25 +159,7 @@
         "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVWVuVmx5QjVqUG1OeGRMYUdrNUtma2tDdGk3bWdjNk9YSjlibkxqY3JhUGtTalc5UGhRTU82S1Z4VFYzZVFSektGLVZIaENBbVJ4UjRhZmJjTUZkOUxQZ0s3eDYxSGp1WVNIYVhwQmhsQ1VZdkhIYTNudlpjQTZ1ckt0VGNEczNMUURqYTAxeWxzMHEtV2hUOVBCWktvNjZTeTRzLW1nRUdiN0JlM1NDZzdXSU53cE9wbXNDX0lLUEZZVVJrLWdrOGh6M2tTRmwxRG1wT05ObmtQTXY4?oc=5",
         "timestamp": "2026-12-25T18:23:00",
         "timestamp_display": "25. 12. 2026 18:23",
-        "is_new": true
-    },
-    {
-        "category": "Byznys",
-        "title": "Čeští dolaroví milionáři drží majetek doma",
-        "summary": "Alena Tkáčová z J&T Banky uvádí, že čeští dolaroví milionáři nebalí kufry a jejich majetek zůstává v České republice. Těžiště jejich majetku tak zůstává doma. Informace pochází z webu E15.cz.",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQkdYRWhNWEhNUjA5NmUtelZwT0ZHdEczRTlTN3gxWnloUVpsM1pWZFVhbm9TbDZmV1B3a2luV1FSUHYtY2JmYnVicWo3c2dndGI4d1lVX2xHX1J1UTd1UlkzU3N5eGJCRUFISUhpZWpOc1Zhc1AzVXBxbzViMmEzNHJKRlhHWnh2bFRFMFVHdWpkT09GM25ncHFlZ3FrNDQ3c0ZoM3l2aGMxdmpibm5DMVp4NUJ6OWlPUzNDbzA1SDRsdHlCMkJiT1JDeWd0UWhiLUM0SzYxUjBOQ21rNTF3clk3amZCdw?oc=5",
-        "timestamp": "2026-12-22T14:00:00",
-        "timestamp_display": "22. 12. 2026 14:00",
-        "is_new": true
-    },
-    {
-        "category": "Byznys",
-        "title": "Musk splnil slib: akcie SpaceX na účtech",
-        "summary": "První akcie společnosti SpaceX byly připsány na účty s názvem Trump Accounts. Elon Musk tak podle Forbes Česko plní svůj dřívější slib. Zpráva se týká obchodního úspěchu a dodržení závazku vůči držitelům účtů.",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVGZ5T3A0SXU3VWgyUTdFbkdEbTdRTlo3V2x1OVRaaHhGMGU1RW9NZFRZTkxQRzJaMTF0YXN1MktGMERCdGxMeHRfUmVwLVJ1U3RhRmREN084V2VYRFYxTG5WeEc0QVFMVGhRNm9yWExWUWgwclBtM2lWTkxIMllHWFNLUXJRQm5hMVY1bFZJMkhWaG8?oc=5",
-        "timestamp": "2026-12-21T17:56:33",
-        "timestamp_display": "21. 12. 2026 17:56",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Společnost",
@@ -168,6 +240,15 @@
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ0c0enJSZjA4ZmNfUlVNZzJQbjJZT09iRHNiRXhTendmNHhLQmM4b0loSlRYbHVETHRQYkhMVjlRX2stR0poN1RxLUFtaWZGVDNyNW12WHVZWVdJQW9XM2gwNUJ0bTNCLWZEd1N6Q1l6Tk9HT1V5MUthRFUxSllyMmRMRWZFRk1FLWhydDZ0aTRqUmtfRVJ0Sk9oSU8tY3FoalNtUDFpaEZXM21PdmkxVjVuTW1TZ1FhdW1WNWR5QXpGUFJBQnZsY0dNaw?oc=5",
         "timestamp": "2026-12-22T19:18:00",
         "timestamp_display": "22. 12. 2026 19:18",
+        "is_new": false
+    },
+    {
+        "category": "Byznys",
+        "title": "Čeští dolaroví milionáři drží majetek doma",
+        "summary": "Alena Tkáčová z J&T Banky uvádí, že čeští dolaroví milionáři nebalí kufry a jejich majetek zůstává v České republice. Těžiště jejich majetku tak zůstává doma. Informace pochází z webu E15.cz.",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQkdYRWhNWEhNUjA5NmUtelZwT0ZHdEczRTlTN3gxWnloUVpsM1pWZFVhbm9TbDZmV1B3a2luV1FSUHYtY2JmYnVicWo3c2dndGI4d1lVX2xHX1J1UTd1UlkzU3N5eGJCRUFISUhpZWpOc1Zhc1AzVXBxbzViMmEzNHJKRlhHWnh2bFRFMFVHdWpkT09GM25ncHFlZ3FrNDQ3c0ZoM3l2aGMxdmpibm5DMVp4NUJ6OWlPUzNDbzA1SDRsdHlCMkJiT1JDeWd0UWhiLUM0SzYxUjBOQ21rNTF3clk3amZCdw?oc=5",
+        "timestamp": "2026-12-22T14:00:00",
+        "timestamp_display": "22. 12. 2026 14:00",
         "is_new": false
     },
     {
@@ -258,6 +339,15 @@
         "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR1V3c1VWQV82SXlpTl9ESTVieDZyQ2VIWllEMmdOUWZyWkNXVV96dXdGcGtlOWJGUE1ram10alFOM2Jja0ZwQUItVkprSUtTaHloRklKajQyT0hTRG16dGJwTFN3X1hjb1E2dDBnNVowdVQ4LVBJUDZhaG9vbzMtbzQtREV3ZHN0TXBuMk1fTmFfRmFCTEVQc1QzUmQtYUVzM1N0N1lIdVI3blpXcm0wUzZTaVpLRm1CLXIxaXhIVUVoc2xndW92QVlmb3U?oc=5",
         "timestamp": "2026-12-21T19:08:00",
         "timestamp_display": "21. 12. 2026 19:08",
+        "is_new": false
+    },
+    {
+        "category": "Byznys",
+        "title": "Musk splnil slib: akcie SpaceX na účtech",
+        "summary": "První akcie společnosti SpaceX byly připsány na účty s názvem Trump Accounts. Elon Musk tak podle Forbes Česko plní svůj dřívější slib. Zpráva se týká obchodního úspěchu a dodržení závazku vůči držitelům účtů.",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVGZ5T3A0SXU3VWgyUTdFbkdEbTdRTlo3V2x1OVRaaHhGMGU1RW9NZFRZTkxQRzJaMTF0YXN1MktGMERCdGxMeHRfUmVwLVJ1U3RhRmREN084V2VYRFYxTG5WeEc0QVFMVGhRNm9yWExWUWgwclBtM2lWTkxIMllHWFNLUXJRQm5hMVY1bFZJMkhWaG8?oc=5",
+        "timestamp": "2026-12-21T17:56:33",
+        "timestamp_display": "21. 12. 2026 17:56",
         "is_new": false
     },
     {
