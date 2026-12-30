@@ -1,12 +1,84 @@
 [
     {
+        "category": "Společnost",
+        "title": "Nošovice vítají nové obyvatele, plánují investice",
+        "summary": "Malé Nošovice díky dopravní dostupnosti a nižším cenám nemovitostí zaznamenávají příliv obyvatel. Obec v reakci na růst populace plánuje další investice. Zpráva popisuje pozitivní rozvoj malé komunity a její atraktivitu pro nové obyvatele.",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMS03UEFKbXJQalV2ejE1ZkMxRllIVmMySms3YldPSi1wRk92XzBFejY2VzNoaGdTNGNHMGNXYXF6Z0JwRllIZm5QWjV2TC1OZXV1aW9ZdzFSdXZNamhRdThCVG5LMlYxbUFGNmlNSXpFVVBxMzRqSWwwNzE2TlBSdWNfbjRoTUNoWmZKa3luUGxxLV9nLUFzWW9qTThWY21Ed1lxRlZaUnlzWFJqZVNuSEFwQWp6SGs2dERaU2dyQ1Z2UQ?oc=5",
+        "timestamp": "2026-12-30T12:10:00",
+        "timestamp_display": "30. 12. 2026 12:10",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "Tísňová data z iPhonu bez aplikace",
+        "summary": "Česká záchranná služba patří ke světové špičce v zpracování tísňových dat z iPhonů. Nově tyto informace získá i bez nutnosti instalace speciální aplikace. Inovace zlepšuje rychlost a efektivitu záchranných zásahů, informuje Forbes Česko.",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmpqLTRwdGltNGlKVjJLcVM0VURxTzZjc0dvMklTMXRHMmJKT0JZTGk2VkhTblpUWGc3MlgtZHJVUmI1QVZQUGtpWUVoR3hDRU1qQXZMR0Rua0t0LTZIbFVjUGJGaHVPLWY5WEZsMXlvVlVNWXVxZXNfTXlCa2RLTmxmQzJVYzJOc1BaWmlRTjZRZERiNUgyRllsZlpmUXM?oc=5",
+        "timestamp": "2026-12-30T11:00:56",
+        "timestamp_display": "30. 12. 2026 11:00",
+        "is_new": true
+    },
+    {
+        "category": "Technologie",
+        "title": "Američané plánují výrobu 5000 autonomních miniponorek ročně",
+        "summary": "Američané oznámili plány na výrobu 5000 autonomních miniponorek ročně. Jde o technologický projekt zaměřený na bezpilotní podvodní vozidla. Zpráva také zmiňuje, že aktuálně veškeré investice směřují spíše k dronům. Tento krok představuje významný rozvoj autonomní námořní techniky.",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUmxhVEl2dFZHRGNoemUwbXI5dE5IVUltZ0x3UXBCWXFOdzUxQldLUTBmd3ZYVzNCQUdyTnVTclloMzY3aUlLQ0V1UXFnb0NNM0VLMlltSUhBcVc2Ti1BRmJkclFBWHJyUUFqeW11Q241YTRZT2JQRU9veHduUWZ5d2dNX2Z1T2RsNE9Cak9nZi0xXzdSVFg2bUY1b1JPeWFCVm5DeGtiNFAyRGswOTE2MGxBZS10STFNb0NlUXBUNWhadHZyR0UyamYzUjZHcE9xU2RCb19udmhLei1SejdsTkcxT21XRm9XTmdtR1lhdm16OHRibGtPNlNB?oc=5",
+        "timestamp": "2026-12-30T10:45:00",
+        "timestamp_display": "30. 12. 2026 10:45",
+        "is_new": true
+    },
+    {
+        "category": "Věda",
+        "title": "Objevili třetí skupinu magnetických látek",
+        "summary": "Šmejkal chtěl pracovat s uznávaným fyzikem. Společně objevili třetí skupinu magnetických látek. Jedná se o důležitý vědecký objev v oblasti magnetismu. Nové zařazení látek rozšiřuje stávající znalosti o jejich magnetických vlastnostech. Objev představuje pokrok v pochopení magnetických jevů a struktury látek.",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUUZYMjAyblZqWmpFMHBtR0tSVnJwYmtzd0d6bHFIelkxd1NKWW4zQV9PRmYzZW9XLWl2SVliY2pDLWF5aGhrQ2ZhMWF5X005Z09NOFpNNmxhYzVrSXQyc2dzMEhtUm9yY2RuMEFKZEpiZWhraXVHek9VS3Jtcmd0ZExyOEE4OFFnQkh1QUtYaFVUQWRRWXFyUkxCNEg2Wm5Dd0RyX3F6cjVlMFh3SmhGSW5SWkM2czFRb0htTHhqd1ZwTXZxYkY0cFFhN0l6Njc1U1FzdVZmeXc?oc=5",
+        "timestamp": "2026-12-29T16:30:00",
+        "timestamp_display": "29. 12. 2026 16:30",
+        "is_new": true
+    },
+    {
+        "category": "Společnost",
+        "title": "Návsí investuje do škol, láká přespolní děti",
+        "summary": "Obec Návsí investuje do svých škol kvůli nízké porodnosti. Cílem je přilákat přespolní děti a udržet tak vzdělávání v místě. Investice do školství má podpořit rozvoj a atraktivitu škol pro rodiny z okolí.",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa1gxRGk5Z2RtSFZBOGcyMWFtTFo2SE5wVHl1RkFGdWQxeGpyLU56ZmIyT29oUEhQS2ZnQTFNN0tXa0s5NVYxTE1DcFNMMmFybGVtUlRYNlk3WnNteWYtTHhndEZ1bXVmR1VySnZ1TkNWVFU4R210RGNPNVMwajNOU1NIeTBpVmJ5UzFwU1Z4OXVtUUpZVW5EeWFybFdsVUluSUdHT0MzV3ZfX2hCMVFDMkZCZ0E1ZkJCZG1SSGZFNHl5QWhTQlFV?oc=5",
+        "timestamp": "2026-12-29T15:42:00",
+        "timestamp_display": "29. 12. 2026 15:42",
+        "is_new": true
+    },
+    {
+        "category": "Věda",
+        "title": "Kávoví pijáci mají ve střevech bakteriální civilizace",
+        "summary": "Speciální sonda odhalila ve střevech pravidelných pijáků kávy celé bakteriální civilizace. Objev souvisí s konzumací kávy a střevní mikrobiotou. Text dále neuvádí konkrétní podrobnosti o metodologii, rozsahu zjištění ani o možných dopadech na lidské zdraví.",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNekh4elZzSmVKRVRUWFlZM1ROQlFfRy1pM0VzaFY0NHZ1dExXNFhFWEgwcTFWNXlDcnBZaTZnbm4zVy1PeHBkX0wyVFR6ajJFWmJUbzhLZ3ZkRUF0WlZpc2JaZ0ttRXN6MnZEcE1fNHcyZURMU2xJSFZTTjZKNG5UdExLUlRuQXdPVjQ2cE1zc3RmRncweHpKbE9XSkFlMFh2RWZhdEIwdVlJZUppSU1iQU8wQVJXdkRaaWFFUTRqMkxSLUxSNUlWOTN6RG15TEw4RHA5NmkwY3RHTmZIYWRLS3VReXR5dw?oc=5",
+        "timestamp": "2026-12-29T14:45:00",
+        "timestamp_display": "29. 12. 2026 14:45",
+        "is_new": true
+    },
+    {
+        "category": "Věda",
+        "title": "Žena s hibernací dává vědcům naději pro nemocné",
+        "summary": "Žena v zimě jevila známky hibernace. Vědci v ní vidí naději pro nemocné. Tento poznatek by mohl otevírat nové cesty ve vědě a medicíně pro pomoc pacientům. Konkrétní detaily však zprávy neobsahují.",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV9yN1BtZVJNSVNQODZOMm9DNWdwVl9wQkE1bnpJcDk0cnZMZENvWVpkWk5uOWt6RXp5cE1qeUVEVDU3WFZJbWxKczk4aUNyaGtpdllnaDFVaWpyWl92RHZEbjY4QkN4Y25tVDloQThNcFJ1YnVfQ21UQWo4QmhUS1lGLVM4SjdGblJZWjJFZnR5X2JlMHlzcXdRQ1Z0SzBPQ2o3SWx1MnhLdUhQVXNFQUF3?oc=5",
+        "timestamp": "2026-12-29T03:57:00",
+        "timestamp_display": "29. 12. 2026 03:57",
+        "is_new": true
+    },
+    {
+        "category": "Společnost",
+        "title": "Elpida vrací seniorům radost ze života",
+        "summary": "Organizace Elpida pomáhá seniorům najít znovu smysl a radost ze života. Podle Forbes Česko tak lidem v seniorském věku vrací motivaci vstávat a aktivně se zapojovat do dnů. Projekt se zaměřuje na podporu starší generace a zlepšení jejich psychické pohody.",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNakVLUGp6QjB6REJyUmx2NTlaeTFRUE1JLXJmRDVuWkNaZlN3bFNoT2xaOXFrUjVYVVhvcDdqOXFaeE5XTkpNbmJGb2F6aWR0MUFGRm1YZXJiYVgwY29kUGVCOHVNQ3dBM1hRQTlmYTlTRXN0NWRGQl9IazFXRFRVZGtVYV9nZjdyRWV1TlhKelZTUzBsd01j?oc=5",
+        "timestamp": "2026-12-27T17:14:52",
+        "timestamp_display": "27. 12. 2026 17:14",
+        "is_new": true
+    },
+    {
         "category": "Byznys",
         "title": "Vinohradská 12 slaví 100 milionů stažení a ceny",
         "summary": "Projekt Vinohradská 12 zažil úspěšný rok a překonal hranici 100 milionů stažení. Mezi oceněními figuruje Křišťálová lupa a křepelka pro Matěje Skalického. Projekt tak dosáhl významného milníku v oblasti digitálního obsahu.",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa2xkcWNvQjJMVndvclhzbXB4MHhhb3lnczN2UnoxMHk5aC1leDZWQ2hfcTRYZVYxY0VYVVIzTnBlcUpPd0hBUUZTX0d4Mm93NEdVWl9OY2VRSVJDdWl6VnJBeGdFRzVvWUJmVmExLWN3Qm1PWGJSaVBaOHlGRFBWbWZGZm1mR1RDeTd1Mi1qd0JMWVU?oc=5",
         "timestamp": "2026-12-29T11:00:00",
         "timestamp_display": "29. 12. 2026 11:00",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Věda",
@@ -15,7 +87,7 @@
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RY3hmelJmUVluZzNvMHpXRXIwakUxTnNMSGM2cVVhcHdpRU94aTI4Z2x4V0ZrNUY5WDVfNWRZSHZQbHNVeDRRNjM4bkN0Vk8xbkc0?oc=5",
         "timestamp": "2026-12-29T03:57:00",
         "timestamp_display": "29. 12. 2026 03:57",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Společnost",
@@ -24,70 +96,7 @@
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYmtmRzNhNjZKTVNpall2VlpOcDB1eDZCS0Q2Mk81dlRUbmVIUlVEdlNTbkFTLU1nTkVLWmtXemQ2SV9CdWR2bUtnbHlFblBVN1NYM2RNS1ItX0pqaVllZ3VTbFI3TUNTZnBTTWRDaEQyV2Y2TmhGSEdZeE5JdzRjVDQwRWxnOEhpLU1YQVM5VGpTM1Utb1JXbHdIa2sxUjB3dUV0dmtic3ppeHZJLUVXeGpKN1BrMGNWblhZWC14Q0VxRmM?oc=5",
         "timestamp": "2026-12-28T16:22:00",
         "timestamp_display": "28. 12. 2026 16:22",
-        "is_new": true
-    },
-    {
-        "category": "Byznys",
-        "title": "Antonín Kokeš dobývá svět mluvící tužkou",
-        "summary": "Antonín Kokeš založil společnost Albi a oblíbené pekařství. Nyní rozšiřuje své podnikání do světa s mluvící tužkou. Článek na E15.cz popisuje jeho podnikatelskou cestu a úspěchy v různých oborech. Zdůrazňuje rozvoj firem a mezinárodní ambice.",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb3FrbXFlSkFQUjlfZC1QM3Voa3NUdDlVeVVRaEliQVo1a0dGdnZSZEpRbUdKa1Zadzg4V3lsclBnMVlMNll1eGk4c1BGeGZPNGF2VDdGdHVMVVFDczBPb0dZZjBpekxpYjR6dUNZeDhOS3ZsSUdLelMtclBRemlsbFVlejJEMzRUUmRTdEdfRW5TRGFxUUdpLWtNVXRnbHVIeU15a201VnYyZlFnQU84SG9oNUp4MjJORVNLQW1xQUVqNjlLamdFdUF1dThxY1pjTlJkb3FVZnhPSk1IRFE?oc=5",
-        "timestamp": "2026-12-28T04:00:00",
-        "timestamp_display": "28. 12. 2026 04:00",
-        "is_new": true
-    },
-    {
-        "category": "Byznys",
-        "title": "Miliardáři pod 30 zbohatli díky AI",
-        "summary": "Článek představuje nejmladší miliardáře do třiceti let, kteří dosáhli obrovského bohatství díky umělé inteligenci. Všichni opustili školu, aby se věnovali vlastním projektům. Text zkoumá, kdo tito mladí podnikatelé jsou a jakým způsobem AI přispěla k jejich finančnímu úspěchu.",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMEFSYUNlaHRoRkwwRXpPbk8ydGVkVFJWc2JSakh1Z1JocV9vYWJvcnBjdkluXzBwWFNBYXl0MmdSZW1QSzVVMXJwQjBpODVjQ0ZyakZIdGt2eFpkV2xpcHJ6OHRlb0FudmFNNmRxUFZoWGQxRmM2NDEzZ0pGanhlaUpUOGF2c1h4T2pwU3lCb2ljb2l3V0FwcmRQVl9QRlRMV1QtYUstcmdkdw?oc=5",
-        "timestamp": "2026-12-27T12:35:08",
-        "timestamp_display": "27. 12. 2026 12:35",
-        "is_new": true
-    },
-    {
-        "category": "Medicína",
-        "title": "Normální BMI není zárukou zdraví",
-        "summary": "Výzkum ukazuje, že normální BMI samo o sobě není dostatečným ukazatelem zdraví. U osob s normální hmotností je větší obvod pasu spojen s vyšší úmrtností. Výsledky zdůrazňují nutnost zaměřit se na distribuci tukové tkáně v těle, nikoliv pouze na celkovou hmotnost.",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNY2RwSVI1TWlpOGtKRmM0Zm9yXzhzdklkLVRpc3BmQmJlTWNZeEpkSWF1TktZMDlBSXdHQ200czlTYzhsM2I1SDNLRXhqSUJLUC0wSTNqdktFU1VyUnV6Y3VKSzZpbDJZa0EyeGQ4SjlLSm96ZTJlOVFfamkzdVBNam9yY2xMbS03MS1Wcjhabk5ZTVVaMm4xVlBJOENqcVZueGdzaWxKdlozWEZ3dW83X014cXdJWURYX2tXejZMR0JHb3dfcEhJakxPQWRONDRDVVI2dGpMRFJvRjNVR3FqT05KTWVjUVdoRTZN?oc=5",
-        "timestamp": "2026-12-25T10:45:00",
-        "timestamp_display": "25. 12. 2026 10:45",
-        "is_new": true
-    },
-    {
-        "category": "Medicína",
-        "title": "Špičkoví lékaři zachraňují děti",
-        "summary": "Špičkoví lékaři zachraňující dětské životy hovoří pro Forbes Česko o své práci. Uznávají, že zázraky neumí, ale občas se přesto povedou. Text poukazuje na úspěchy medicíny při léčbě nejmladších pacientů a nasazení zdravotníků.",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMl9IOHJRYndtdVhuTGNLM2NEdVVldE5DNHZWMUZZeE5USHZKR3djTFdsVFNSd2NkZ2hjUXg4azJGZ0d5M2VPbGlRQ1FsNHJsQ195RmRhQkw0Z1JVVHdxRWR6bGp2ZmpEYWk3TU9jX2xRYWhwbUk2YnNuMjZBdE1pS2g3S3BJUEVFemRYQnZiazVyYUIwZEtldHpfQTF4cDU4bUE?oc=5",
-        "timestamp": "2026-12-24T07:12:26",
-        "timestamp_display": "24. 12. 2026 07:12",
-        "is_new": true
-    },
-    {
-        "category": "Věda",
-        "title": "Jmelí má největší dosud známý genom",
-        "summary": "Genom jmelí je dosud největším přečteným genomem. Je třicetkrát větší než genom člověka. Tento objev přináší nové informace o velikosti genetické informace v rostlinách. Zpráva pochází z webu České noviny.",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUkpONFoyUkVCNFZHb2FWWkNDdmtqQXFjVFBuekg4MlpRcUhKZ01LNWh4SzNlWXNqRVJUeEhoZjZjMnpNV3Zsak9iTDJoOHUtQ2RUSXhFZGpNRXNsVEtQTUFXQ0gwV29KZUN4OG5QcGtTYnlHYXd0LVVzT1lYbEZQLTFzMWRfSjRjQVpDcE8zWmx1VktXenVzZUVnZC1ldEY1WFpjTnprNW1WeDN6bl84Zg?oc=5",
-        "timestamp": "2026-12-23T13:42:00",
-        "timestamp_display": "23. 12. 2026 13:42",
-        "is_new": true
-    },
-    {
-        "category": "Byznys",
-        "title": "Medián mezd 111 tisíc i bez univerzity",
-        "summary": "Obor nabízí medián mezd přes 111 tisíc korun i bez vysoké školy. I když komplexní výcvik může stát přes milion korun, do profese je možné vstoupit i za pár tisíc. Jde o pozitivní zprávu o dostupnosti dobře placeného zaměstnání bez univerzitního vzdělání.",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPb3d3Z0R2a1JOdUtub0RFbS1lTU9oaC1aTVpTdlltMTdsX2xlaHpPejgtMEhtckgwVFNUWXRFMDlfdXJxU2pfb1lNck9iSG12S3dwNmRIV1NsOXc2MFhvd0huQXl0YllxQlU1d2tFcjRwU2JFUnNUSl94NFBscEV5QWFJVVo4WmQzWF9HRmh3YmVwNWNOcERRSzlRaThoOXluY3dhUUdWRDRpblQ0VGZlMEdNMGVvWmdxMEdOdkhwT2tjM1BacHNiQ01rUlZza1hPZVMyc3V2REpsRWJTUFFEbVBFaE1qTndXVEIwakdR?oc=5",
-        "timestamp": "2026-12-22T14:30:00",
-        "timestamp_display": "22. 12. 2026 14:30",
-        "is_new": true
-    },
-    {
-        "category": "Byznys",
-        "title": "Elon Musk daruje akcie SpaceX americkým dětem",
-        "summary": "Elon Musk plní svůj slib a začal distribuovat akcie společnosti SpaceX. Podle zprávy obdržely miliony amerických dětí akcie v celkové hodnotě přes 60 miliard korun. Jde o rozsáhlý dar zaměřený na podporu mladé generace ve Spojených státech.",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQkZ0N0RfNWctalFma3hEX214QjdGTUlVazYzX1hKNEpQR29USzJwcjhJNTlpOHJGYWxHMTdGS0x6UnNwS0JJN3JSRkVJaHktejhVY1JTWnVoZXNLWUVORGh5RkVJVUJZTGdyNXRFWGt5R3JjMFBudm5yY2RBS1M1elNnVE1kQU1KanV5QUlxMlEyRXFBTlFGZ1VDWWthc1VFUDd3bExSbzF1R2Jyc3hJalRVQVJHMHdtb3c?oc=5",
-        "timestamp": "2026-12-22T07:44:15",
-        "timestamp_display": "22. 12. 2026 07:44",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -126,6 +135,15 @@
         "is_new": false
     },
     {
+        "category": "Byznys",
+        "title": "Antonín Kokeš dobývá svět mluvící tužkou",
+        "summary": "Antonín Kokeš založil společnost Albi a oblíbené pekařství. Nyní rozšiřuje své podnikání do světa s mluvící tužkou. Článek na E15.cz popisuje jeho podnikatelskou cestu a úspěchy v různých oborech. Zdůrazňuje rozvoj firem a mezinárodní ambice.",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb3FrbXFlSkFQUjlfZC1QM3Voa3NUdDlVeVVRaEliQVo1a0dGdnZSZEpRbUdKa1Zadzg4V3lsclBnMVlMNll1eGk4c1BGeGZPNGF2VDdGdHVMVVFDczBPb0dZZjBpekxpYjR6dUNZeDhOS3ZsSUdLelMtclBRemlsbFVlejJEMzRUUmRTdEdfRW5TRGFxUUdpLWtNVXRnbHVIeU15a201VnYyZlFnQU84SG9oNUp4MjJORVNLQW1xQUVqNjlLamdFdUF1dThxY1pjTlJkb3FVZnhPSk1IRFE?oc=5",
+        "timestamp": "2026-12-28T04:00:00",
+        "timestamp_display": "28. 12. 2026 04:00",
+        "is_new": false
+    },
+    {
         "category": "Medicína",
         "title": "Střevní bakterie ovlivňují výživu i imunitu",
         "summary": "Zpráva se zabývá vlivem střevních bakterií na lidskou výživu. Tyto mikroorganismy ovlivňují vstřebávání živin a fungování imunitního systému. Článek na iROZHLAS přibližuje, jak bakterie v trávicím traktu „udávají tempo“ naší stravě a zdraví.",
@@ -141,6 +159,15 @@
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObWw1MFd6T29oRnZKSGJyZldiX1pGSkxmVW8zWVlnNGt1MW0wZVFHUlNUOXBQd2hqakdnWE9XWXR5Q2hISUxhTEpXOV9Pa3h6RkJWcUw2clNFdGdWcUR4enJnU1VvcHNqa2pnVmpTVDRPRXFZRzk0ZTVJR1NOU1VaMWZMbXlrbHFmcVR3cV9GdGxEeGREQlRudS1GTHN0Q3M?oc=5",
         "timestamp": "2026-12-27T20:18:46",
         "timestamp_display": "27. 12. 2026 20:18",
+        "is_new": false
+    },
+    {
+        "category": "Byznys",
+        "title": "Miliardáři pod 30 zbohatli díky AI",
+        "summary": "Článek představuje nejmladší miliardáře do třiceti let, kteří dosáhli obrovského bohatství díky umělé inteligenci. Všichni opustili školu, aby se věnovali vlastním projektům. Text zkoumá, kdo tito mladí podnikatelé jsou a jakým způsobem AI přispěla k jejich finančnímu úspěchu.",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMEFSYUNlaHRoRkwwRXpPbk8ydGVkVFJWc2JSakh1Z1JocV9vYWJvcnBjdkluXzBwWFNBYXl0MmdSZW1QSzVVMXJwQjBpODVjQ0ZyakZIdGt2eFpkV2xpcHJ6OHRlb0FudmFNNmRxUFZoWGQxRmM2NDEzZ0pGanhlaUpUOGF2c1h4T2pwU3lCb2ljb2l3V0FwcmRQVl9QRlRMV1QtYUstcmdkdw?oc=5",
+        "timestamp": "2026-12-27T12:35:08",
+        "timestamp_display": "27. 12. 2026 12:35",
         "is_new": false
     },
     {
@@ -234,6 +261,15 @@
         "is_new": false
     },
     {
+        "category": "Medicína",
+        "title": "Normální BMI není zárukou zdraví",
+        "summary": "Výzkum ukazuje, že normální BMI samo o sobě není dostatečným ukazatelem zdraví. U osob s normální hmotností je větší obvod pasu spojen s vyšší úmrtností. Výsledky zdůrazňují nutnost zaměřit se na distribuci tukové tkáně v těle, nikoliv pouze na celkovou hmotnost.",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNY2RwSVI1TWlpOGtKRmM0Zm9yXzhzdklkLVRpc3BmQmJlTWNZeEpkSWF1TktZMDlBSXdHQ200czlTYzhsM2I1SDNLRXhqSUJLUC0wSTNqdktFU1VyUnV6Y3VKSzZpbDJZa0EyeGQ4SjlLSm96ZTJlOVFfamkzdVBNam9yY2xMbS03MS1Wcjhabk5ZTVVaMm4xVlBJOENqcVZueGdzaWxKdlozWEZ3dW83X014cXdJWURYX2tXejZMR0JHb3dfcEhJakxPQWRONDRDVVI2dGpMRFJvRjNVR3FqT05KTWVjUVdoRTZN?oc=5",
+        "timestamp": "2026-12-25T10:45:00",
+        "timestamp_display": "25. 12. 2026 10:45",
+        "is_new": false
+    },
+    {
         "category": "Společnost",
         "title": "Vlček po prodeji Aisle mluví o evropské AI",
         "summary": "Ondřej Vlček na konferenci Money Maker popsal prodej startupu Aisle a vysvětlil, proč se s nástupem umělé inteligence dostala bezpečnost kódu do popředí. Mluvil také o své představě, že by Evropa měla vyvinout vlastní modely schopné konkurovat Anthropicu.",
@@ -258,6 +294,15 @@
         "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMzBsQW8wWkpCM1BpSG5fZWNlUlFGakNDem9Naks1c2dWamktd29WRHpxSHRGcVpDUWdhQlNGeUNnUTNFU002RDUwakduZGtNQzZGTVIwS3FFbzJ0eVN3ZVpkQkdTM0ZGTHlLMWVUeV93d3h6S0JUb0lHTGlzb1dmNndOYXZSWmY4QnpTd0pwcjJDd2Y2LWZtWDZCN1JyckNSXzFBZjE0eUZuSTViVENETGY2V3VzNEh6b0c5dUZCbTh6b19rQ2hFUFNCZzA3M1lyanFVT0lpbXlFdw?oc=5",
         "timestamp": "2026-12-24T09:00:00",
         "timestamp_display": "24. 12. 2026 09:00",
+        "is_new": false
+    },
+    {
+        "category": "Medicína",
+        "title": "Špičkoví lékaři zachraňují děti",
+        "summary": "Špičkoví lékaři zachraňující dětské životy hovoří pro Forbes Česko o své práci. Uznávají, že zázraky neumí, ale občas se přesto povedou. Text poukazuje na úspěchy medicíny při léčbě nejmladších pacientů a nasazení zdravotníků.",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMl9IOHJRYndtdVhuTGNLM2NEdVVldE5DNHZWMUZZeE5USHZKR3djTFdsVFNSd2NkZ2hjUXg4azJGZ0d5M2VPbGlRQ1FsNHJsQ195RmRhQkw0Z1JVVHdxRWR6bGp2ZmpEYWk3TU9jX2xRYWhwbUk2YnNuMjZBdE1pS2g3S3BJUEVFemRYQnZiazVyYUIwZEtldHpfQTF4cDU4bUE?oc=5",
+        "timestamp": "2026-12-24T07:12:26",
+        "timestamp_display": "24. 12. 2026 07:12",
         "is_new": false
     },
     {
@@ -294,6 +339,15 @@
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSzJqQnRyMVpXMGkzQ0RKY3dNU1VYSVY3b3REYWs2ek5pU1dQUGNDblEwVXg2SS1FWkJvV1hsZHd0TG45bW85bmhlNFMxMm8yTUE3eXhWdWYxdTVZM2NJc3Vfd1lXd1c4VVdMcGxFbUxtLXJQTllYWXc3MjBXQXk5ZW1lU3VOcHNPTzNDRC14dkJBQnlCNEwzaQ?oc=5",
         "timestamp": "2026-12-23T14:57:01",
         "timestamp_display": "23. 12. 2026 14:57",
+        "is_new": false
+    },
+    {
+        "category": "Věda",
+        "title": "Jmelí má největší dosud známý genom",
+        "summary": "Genom jmelí je dosud největším přečteným genomem. Je třicetkrát větší než genom člověka. Tento objev přináší nové informace o velikosti genetické informace v rostlinách. Zpráva pochází z webu České noviny.",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUkpONFoyUkVCNFZHb2FWWkNDdmtqQXFjVFBuekg4MlpRcUhKZ01LNWh4SzNlWXNqRVJUeEhoZjZjMnpNV3Zsak9iTDJoOHUtQ2RUSXhFZGpNRXNsVEtQTUFXQ0gwV29KZUN4OG5QcGtTYnlHYXd0LVVzT1lYbEZQLTFzMWRfSjRjQVpDcE8zWmx1VktXenVzZUVnZC1ldEY1WFpjTnprNW1WeDN6bl84Zg?oc=5",
+        "timestamp": "2026-12-23T13:42:00",
+        "timestamp_display": "23. 12. 2026 13:42",
         "is_new": false
     },
     {
@@ -334,6 +388,15 @@
     },
     {
         "category": "Byznys",
+        "title": "Medián mezd 111 tisíc i bez univerzity",
+        "summary": "Obor nabízí medián mezd přes 111 tisíc korun i bez vysoké školy. I když komplexní výcvik může stát přes milion korun, do profese je možné vstoupit i za pár tisíc. Jde o pozitivní zprávu o dostupnosti dobře placeného zaměstnání bez univerzitního vzdělání.",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPb3d3Z0R2a1JOdUtub0RFbS1lTU9oaC1aTVpTdlltMTdsX2xlaHpPejgtMEhtckgwVFNUWXRFMDlfdXJxU2pfb1lNck9iSG12S3dwNmRIV1NsOXc2MFhvd0huQXl0YllxQlU1d2tFcjRwU2JFUnNUSl94NFBscEV5QWFJVVo4WmQzWF9HRmh3YmVwNWNOcERRSzlRaThoOXluY3dhUUdWRDRpblQ0VGZlMEdNMGVvWmdxMEdOdkhwT2tjM1BacHNiQ01rUlZza1hPZVMyc3V2REpsRWJTUFFEbVBFaE1qTndXVEIwakdR?oc=5",
+        "timestamp": "2026-12-22T14:30:00",
+        "timestamp_display": "22. 12. 2026 14:30",
+        "is_new": false
+    },
+    {
+        "category": "Byznys",
         "title": "Čeští dolaroví milionáři drží majetek doma",
         "summary": "Alena Tkáčová z J&T Banky uvádí, že čeští dolaroví milionáři nebalí kufry a jejich majetek zůstává v České republice. Těžiště jejich majetku tak zůstává doma. Informace pochází z webu E15.cz.",
         "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQkdYRWhNWEhNUjA5NmUtelZwT0ZHdEczRTlTN3gxWnloUVpsM1pWZFVhbm9TbDZmV1B3a2luV1FSUHYtY2JmYnVicWo3c2dndGI4d1lVX2xHX1J1UTd1UlkzU3N5eGJCRUFISUhpZWpOc1Zhc1AzVXBxbzViMmEzNHJKRlhHWnh2bFRFMFVHdWpkT09GM25ncHFlZ3FrNDQ3c0ZoM3l2aGMxdmpibm5DMVp4NUJ6OWlPUzNDbzA1SDRsdHlCMkJiT1JDeWd0UWhiLUM0SzYxUjBOQ21rNTF3clk3amZCdw?oc=5",
@@ -366,6 +429,15 @@
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjFoZjJqWVhOdWh2RWMycHJJMk9TdWJ0aVZLOExCOTBXTFBTdk5KMHl4d2lROFdpRWRYU3B2azBwOHlSTlNfam5XQWJxcDJlLXlYY2ptdVhRTGdlYjEtRmt3ODJpd1dYeTV4NXBELXJaR0JBbHlQeDFaeHdvZnZobi1DZS1rUlJaUkR4ajZrcFpXTUtpZlAzQk5KZXJ2d25YZWNPTW8zOE1tWUFTQTEwakxZLUVkdw?oc=5",
         "timestamp": "2026-12-22T11:25:00",
         "timestamp_display": "22. 12. 2026 11:25",
+        "is_new": false
+    },
+    {
+        "category": "Byznys",
+        "title": "Elon Musk daruje akcie SpaceX americkým dětem",
+        "summary": "Elon Musk plní svůj slib a začal distribuovat akcie společnosti SpaceX. Podle zprávy obdržely miliony amerických dětí akcie v celkové hodnotě přes 60 miliard korun. Jde o rozsáhlý dar zaměřený na podporu mladé generace ve Spojených státech.",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQkZ0N0RfNWctalFma3hEX214QjdGTUlVazYzX1hKNEpQR29USzJwcjhJNTlpOHJGYWxHMTdGS0x6UnNwS0JJN3JSRkVJaHktejhVY1JTWnVoZXNLWUVORGh5RkVJVUJZTGdyNXRFWGt5R3JjMFBudm5yY2RBS1M1elNnVE1kQU1KanV5QUlxMlEyRXFBTlFGZ1VDWWthc1VFUDd3bExSbzF1R2Jyc3hJalRVQVJHMHdtb3c?oc=5",
+        "timestamp": "2026-12-22T07:44:15",
+        "timestamp_display": "22. 12. 2026 07:44",
         "is_new": false
     },
     {
