@@ -1,12 +1,48 @@
 [
     {
+        "category": "Medicína",
+        "title": "Varovné signály infarktu a mrtvice se objevují včas",
+        "summary": "Varovné signály infarktu a mrtvice se objevují až třicet let předem. Význam mají i drobné rozdíly v tlaku. Tyto poznatky mohou pomoci lidem včasně identifikovat riziko a přispět k prevenci srdeční a mozkové příhody.",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdkxlc3J2RW9uamFEcndkT3pnczVFNmo0UXlzYzdjM1pXVW1UdmZ1OFpyQVZDNWJMLThwUGNLM2QzT2FmamVwYUF5V09Uc1FRVEVscWRTcmpkS2FmWTU3emk2XzY3QTFpWGlGeVJlUE5lZzlza3hIZG1vakxMSEFzMC1BS2VlT1ZDdWt3LXEyeTdTQWhlYUR0WXc4ZzBLaE02NW9obDJzRHdKdlNrR0pGMmRCYk5IXzZrS21zcWZKbzU4YUdDOFg1TnRXV1c0aXVnd29aQ09ybTU2cE1YRVUwNC02NnJoODBwZWdZbW9aelJDZw?oc=5",
+        "timestamp": "2027-01-01T10:45:00",
+        "timestamp_display": "01. 01. 2027 10:45",
+        "is_new": true
+    },
+    {
+        "category": "Medicína",
+        "title": "Jablunkovské sanatorium nově pod nemocnicí ve Frýdku-Místku",
+        "summary": "Jablunkovské sanatorium bylo začleněno pod nemocnici ve Frýdku-Místku. Změna organizace zajišťuje zachování stávající péče pro pacienty v regionu. Jde o dokončenou restrukturalizaci zdravotnického zařízení, která má přinést stabilitu a kontinuitu poskytovaných zdravotních služeb obyvatelům Jablunkovska.",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY2ZSN19COWRhdDAxeGZtcUhlRXNVMEJLUFowanhFbTN0ZDVRbHlnZFB0c0J3Z2pnWk5Eal9ockhNYmJMdEdZYk5uM0V3ajh5SE1aOVBFbHN5dEFLRVRqM2ZqZzY5bUctUlJRckR0S1NNLVZZc2E0MVh3S2c2TlpqSzJwYUo5LVpzTUhvY0U2SXh3bkpQQWYyVlBxRnRVUmhDSzZQLWZteDYwcHBESHA3OUtpRXRSVEtCVFI2QUxJQ3dWbG1jOXdYby16am82dw?oc=5",
+        "timestamp": "2027-01-01T04:05:00",
+        "timestamp_display": "01. 01. 2027 04:05",
+        "is_new": true
+    },
+    {
+        "category": "Medicína",
+        "title": "Pilulka proti plešatění, akcie +750 procent",
+        "summary": "Firma dvou dermatologů pracuje na pilulce proti plešatění inspirované úspěchem Ozempicu. Akcie společnosti vzrostly o 750 procent. Zpráva poukazuje na rostoucí zájem o inovativní řešení vypadávání vlasů a související investiční příležitost.",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUVRpQUUzZ1ZDZkItSmU3RXdLWlhDWmNOQkszazFoQzdjRGNEd3NndGNxSXlQdjNXMzgtWWJWcnlWX052Si1NQTVMSnFLc20wZmJqS3paa2FtRDVfVXlOLTlwTzBWWlRIRFRhTUluQl9MbXJGbnhOTUE3R1Z1aHNkdHl2X2tGUFBhREpIRmZPc2VTRFljUnNNMzdONWZoNF94N24wSlVYMk5wMHNCeG03QXQwVEtQNU1EdUpGaGJB?oc=5",
+        "timestamp": "2026-12-31T15:49:41",
+        "timestamp_display": "31. 12. 2026 15:49",
+        "is_new": true
+    },
+    {
+        "category": "Byznys",
+        "title": "Nový seriál o Harrym Potterovi zvedá prodeje knih",
+        "summary": "Nový seriál o Harrym Potterovi zvýšil zájem o knihy v Česku. Prodeje rostou a jeden kupec zaplatil za jednu knihu více než 23 tisíc. Jedná se o pozitivní vývoj na knižním trhu.",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeU9lTkM4VkxURzU0MU56QjkyNmloODRrS2NZN1JtbzgxbEdLY1FscTRzZzJkWUFDVTN1UUdzdnVoX3AzZTRxT3ptejl1NUY3RWdGQ21lZDZqS3o4b3NJNTdnYURTVlN3ZS0yckVObjJIYXptYzc0QWcway1QekhUZW5tRWFNZWNLSm5NTWdla292YkdFTjVsVXZnajRTZWdRWFZnLVhDYlI3XzhYR3NmTU51anBYR0EzMXpzc19URTRnWHdFSVlmNGFUUm05QQ?oc=5",
+        "timestamp": "2026-12-31T14:30:00",
+        "timestamp_display": "31. 12. 2026 14:30",
+        "is_new": true
+    },
+    {
         "category": "Byznys",
         "title": "Biotech a americký operátor vedou růst akcií",
         "summary": "Podle Forbes Česko nejsou nejrychleji rostoucí akcie roku v oblasti umělé inteligence, ale v biotechnologiích a u zvláštního amerického operátora. Článek se zaměřuje na byznysové úspěchy a růst na akciovém trhu mimo sektor AI.",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaWhEdXUtZ3lReXRVYkctSzE5M09RVWlwaG1fR19tTlpPaGo4cmM2dHlUN1NkZHFZSTdOY1pBZFB2a0h4VnRKUjRiakFTaFB0UjEtZjFyY0lBeGpxcnltSEdRcXJPeF9DeUVWZXcyZnRBdm1zb0daa0JQbDNQRlFVYTZhTjdkQ3R2UXYxVFhoczRDMHZqeEIwTTJWNG5NQQ?oc=5",
         "timestamp": "2026-12-31T11:21:25",
         "timestamp_display": "31. 12. 2026 11:21",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -15,7 +51,7 @@
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUnVyOHFhTmJrdHRBN1RlQnBfUHpsalpHZkI0NG5LcUFoVWpMSkhKSl92dHJsWDh1WWdXa1EwdGswcEFmVEo3c3hzd2RaTzJPTWtfQ3Yyd09PRy1CS3hwM2tfTDdERUpWLTB3S0d6OEJKV0NrSWl5eFFSNlBmeXBMNFZNUUxHTU9pNkRNeHVZMGs1OTZqdW00?oc=5",
         "timestamp": "2026-12-31T05:07:55",
         "timestamp_display": "31. 12. 2026 05:07",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Technologie",
@@ -24,7 +60,7 @@
         "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNcDdpZkZ6ajRQQVl3QlhmVmdBU3J1V1VCSDFHamhyTGF6UUFBZ0RoRlZNN0lxeVdYbWdEVFNlYlFibFY2Wndic0ItckNDTWdiUExPS0lTMW9wR2k5bVRDOU9zNWRZaHlWWjAyTVlLbDd6dVZnb0JVY2QxRS1FRWtnWDBEWkVpOW12ZEYxWUJHZTNqN3hYOVgtUU1sWURBYmh1MDFWSEdwUkRFZkU1aDlfWXBLXzhQZFFWRnFFR1FPRHJ4T3ZUTlRHTTB3WHlHa0NMT25ONXFrRWt1T21NNlZ2U0I1OTNhcC0tbVhVSl9YazdDeTBXQ21qV1VNbFN3emItMmh3LXEyNVdkc0pi?oc=5",
         "timestamp": "2026-12-30T23:03:00",
         "timestamp_display": "30. 12. 2026 23:03",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Společnost",
@@ -33,7 +69,7 @@
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONFZEbHhHRHlvRXIxZW1lZ1NHby12eEVCS3I3QWFoYVhaYkhObGNrVVdPd3Jmb2UwSnByRFliSkdsNTFyQ3ZfUHdnSkhDczJIQjhxTm96UmdyLUlLMDZjS093bDdxdGxpWG91dGRacldLWC1VZktYUFk1ZmM5bktFclVFaWx4UWdYZEZqVURnVEdmNGJreU9GLUduRWphWEdFbHZ0TlFKQzFBbFdYbXV4a2l2ZUE4UHRaaTZMcGlMOXRNNy11dDVpbA?oc=5",
         "timestamp": "2026-12-30T19:19:00",
         "timestamp_display": "30. 12. 2026 19:19",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Byznys",
@@ -42,7 +78,7 @@
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNODk4Y0liNmxnNkhPelBQLU1XTnI4RDFPanpiTXNfTWF5UGkyNjI0SXllNmc0bG5RZnJrc0xlMnA1SWR1YWJwY0h0RlZic1luR3RValVhNzRqdnN4eTY1aDlwY29GYWV3bUNmNEdsSVZFZ21Kc0h0dHZxTVhIWk1WSV9wd0xWaWlvMEZ1NFRYM191ckhLMktIcnYwWGRZbV9OUGkwNlF5X29vdlJEZWEwdm1fdEJ3X2U4RThCcQ?oc=5",
         "timestamp": "2026-12-30T15:31:21",
         "timestamp_display": "30. 12. 2026 15:31",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Společnost",
@@ -51,25 +87,7 @@
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdFhfSWI0OFB5bzNqc0hJRWg5SktsOW9scWZfUEpZZ2xERkhFSXRXWG5NdEllc0xsdUJRdnFZMkRYZjVwNW9UNjNUME9USEJYX0EwTUxWQkd0elJSbUZqMFg0amRscnVkZFlSaUZxTkQxSy1JblhJbkstYV9TZ1A0ZEcydmFCRERhZmE3TmVlUDlLY3RGcEJCbHQyeVkwU2dVbVo3WXJtNlRkLUVQZDlTRGVoSlluS1BzMjlOUFhXS0l3WnFH?oc=5",
         "timestamp": "2026-12-30T14:50:00",
         "timestamp_display": "30. 12. 2026 14:50",
-        "is_new": true
-    },
-    {
-        "category": "Byznys",
-        "title": "Harry Potterův seriál trhá rekordy sledovanosti",
-        "summary": "Nový seriál podle Harryho Pottera na platformě HBO zaznamenal za první tři dny téměř 47 milionů diváků. Podle Forbes Česko tak láme dosavadní rekordy sledovanosti. Jde o významný úspěch streamovací služby a potvrzuje obrovský zájem diváků o tento fenomén.",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZDd1dUp2ZVkxN3BIV1ZiZHdyclcxMnVJT3BaUHVjZ3djaldrZE5aRDk3Mm9nU1VCNjFTam5DT0tmRUZhM2NtTGxyWlJ4M3JFeUlHX1dONGtqWURESmN4UEdza3J5T3RlNFVWLWxvc3VjYVE1ZFFtRHRWd2pyR1JXY0N0MHpUOGVWSlo4NWJTb1IxZXlPcHJncUlYczV1R2h5RkE?oc=5",
-        "timestamp": "2026-12-29T08:54:13",
-        "timestamp_display": "29. 12. 2026 08:54",
-        "is_new": true
-    },
-    {
-        "category": "Byznys",
-        "title": "Družstevní model nabízí bydlení bez hypotéky",
-        "summary": "Článek z Forbes Česko se věnuje družstevnímu modelu bydlení jako cestě k bytu bez vlastní hypotéky. Rozebírá, proč toto řešení dává v současné době smysl a jak může pomoci při získání bydlení.",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOU03SWxldkxqZXZ3UHp1QkZHX3NjZ1J2RGZ4S01uMTZMZU1iRUtDQjY4SlZNRjcza2xHeTMtVW8tTXZRZVMyV2lMLVl6Qm84SmhiTEdTTUtDZGY3SXJia1I4NjA3ckg0N2VWUE1WS19kLUplcy1ZYWxJSjFFTWVoUHBqWFVqaVpkZHhhR20zTQ?oc=5",
-        "timestamp": "2026-12-26T06:05:54",
-        "timestamp_display": "26. 12. 2026 06:05",
-        "is_new": true
+        "is_new": false
     },
     {
         "category": "Společnost",
@@ -132,6 +150,15 @@
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa2xkcWNvQjJMVndvclhzbXB4MHhhb3lnczN2UnoxMHk5aC1leDZWQ2hfcTRYZVYxY0VYVVIzTnBlcUpPd0hBUUZTX0d4Mm93NEdVWl9OY2VRSVJDdWl6VnJBeGdFRzVvWUJmVmExLWN3Qm1PWGJSaVBaOHlGRFBWbWZGZm1mR1RDeTd1Mi1qd0JMWVU?oc=5",
         "timestamp": "2026-12-29T11:00:00",
         "timestamp_display": "29. 12. 2026 11:00",
+        "is_new": false
+    },
+    {
+        "category": "Byznys",
+        "title": "Harry Potterův seriál trhá rekordy sledovanosti",
+        "summary": "Nový seriál podle Harryho Pottera na platformě HBO zaznamenal za první tři dny téměř 47 milionů diváků. Podle Forbes Česko tak láme dosavadní rekordy sledovanosti. Jde o významný úspěch streamovací služby a potvrzuje obrovský zájem diváků o tento fenomén.",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZDd1dUp2ZVkxN3BIV1ZiZHdyclcxMnVJT3BaUHVjZ3djaldrZE5aRDk3Mm9nU1VCNjFTam5DT0tmRUZhM2NtTGxyWlJ4M3JFeUlHX1dONGtqWURESmN4UEdza3J5T3RlNFVWLWxvc3VjYVE1ZFFtRHRWd2pyR1JXY0N0MHpUOGVWSlo4NWJTb1IxZXlPcHJncUlYczV1R2h5RkE?oc=5",
+        "timestamp": "2026-12-29T08:54:13",
+        "timestamp_display": "29. 12. 2026 08:54",
         "is_new": false
     },
     {
@@ -321,6 +348,15 @@
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUC1qWGdnRE1xdnEyMEtzUVprZVdMeW03RzJqeXhwekM4VnBpSUljMllTcnJiZE0wcmUtNXI0QUZrUFgtNS01R0FETVJBZGhja0wyejJzRWZFQjMxZlNKSk0tTlBTb2paMTNOUGpRemQ2cV9GWHdjRlAwdEVXUTIwQzRpeGVnRWZ6bjBhOXgxWlNRODhXMDZXaDlBUERxcmt1Yk9EVlBXU2RkbVJXX2VWZWpuRHBYWS1yWURtbndoTDBZX1VuLWZB?oc=5",
         "timestamp": "2026-12-26T07:35:00",
         "timestamp_display": "26. 12. 2026 07:35",
+        "is_new": false
+    },
+    {
+        "category": "Byznys",
+        "title": "Družstevní model nabízí bydlení bez hypotéky",
+        "summary": "Článek z Forbes Česko se věnuje družstevnímu modelu bydlení jako cestě k bytu bez vlastní hypotéky. Rozebírá, proč toto řešení dává v současné době smysl a jak může pomoci při získání bydlení.",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOU03SWxldkxqZXZ3UHp1QkZHX3NjZ1J2RGZ4S01uMTZMZU1iRUtDQjY4SlZNRjcza2xHeTMtVW8tTXZRZVMyV2lMLVl6Qm84SmhiTEdTTUtDZGY3SXJia1I4NjA3ckg0N2VWUE1WS19kLUplcy1ZYWxJSjFFTWVoUHBqWFVqaVpkZHhhR20zTQ?oc=5",
+        "timestamp": "2026-12-26T06:05:54",
+        "timestamp_display": "26. 12. 2026 06:05",
         "is_new": false
     },
     {
